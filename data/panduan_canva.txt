@@ -1,0 +1,39 @@
+PANDUAN PENGGUNA APLIKASI CANVA
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+CANVA - ARTIKEL 1 - MEMBUAT DESAIN BARU
+Klik tombol "Create a design" di sudut kiri atas beranda Canva untuk memulai desain kosong. Canva menyediakan pilihan ukuran seperti "Presentation", "Poster", "Instagram Post", dan "Facebook Post" yang langsung membuka kanvas dengan ukuran standar. Setelah kanvas terbuka, elemen dapat langsung ditarik dari panel "Elements" di sisi kiri. Untuk menutup desain, tekan tombol "X" di pojok kiri atas, dan desain otomatis tersimpan di bagian "Recent designs".
+
+CANVA - ARTIKEL 2 - TEMPLAT DAN MAGIC DESIGN
+Klik menu "Templates" di navigasi utama untuk menelusuri ribuan desain siap pakai berdasarkan kategori. Pilih satu template lalu tekan tombol "Customize this design" untuk membukanya di kanvas, dan seluruh elemennya dapat diganti. Fitur "Magic Design" tersedia pada menu "Design": ketik deskripsi singkat tentang tampilan yang diinginkan, lalu pilih salah satu konsep yang muncul untuk dijadikan dasar desain. Hasil yang dipilih dapat langsung disunting tanpa perlu membuat dari nol.
+
+CANVA - ARTIKEL 3 - MENAMBAHKAN DAN MENGUBAH TEKS
+Tambahkan teks melalui panel "Text" di tab "Elements" pada sisi kiri, lalu pilih gaya "Add a heading", "Add a subheading", atau "Add body text". Untuk mengubah gaya teks yang sudah ada, klik elemen teks lalu gunakan dropdown "Font" dan "Font size" pada toolbar di atas kanvas. Warna teks diatur lewat tombol "Text color" pada toolbar yang sama. Perataan, rotasi, dan jarak antarbaris dapat diubah lewat tombol "Position" dan "Spacing".
+
+CANVA - ARTIKEL 4 - MENGUNGGAH ASET
+Klik tab "Uploads" di panel kiri untuk melihat seluruh berkas yang pernah diunggah. Untuk menambahkan berkas baru, tekan tombol "Upload files" lalu pilih berkas dari komputer, atau tarik dan lepas berkas langsung ke dalam kanvas. Folder di dalam tab "Uploads" dapat dibuat lewat tombol "New folder" sehingga aset lebih mudah dikelompokkan. Menghapus gambar dari kanvas tidak menghapus berkas aslinya di tab "Uploads".
+
+CANVA - ARTIKEL 5 - MENGGANTI WARNA
+Klik elemen yang warnanya ingin diganti, lalu tekan tombol "Element color" pada toolbar atas untuk membuka palet warna. Warna dapat dipilih dari palet bawaan, lewat eyedropper, atau dengan mengetik kode warna pada kolom hexadecimal. Untuk mengganti warna latar kanvas, tekan "Background color" pada toolbar bagian bawah. Pilihan warna dapat disimpan melalui opsi "Add to brand kit" yang muncul di dalam palet.
+
+CANVA - ARTIKEL 6 - MENGELOLA LIBRARY DAN FOLDER
+Semua desain dan aset dapat diakses kembali melalui menu "Library" di navigasi atas. Di dalam Library, gunakan tombol "Folders" untuk membuat folder baru dan mengelompokkan desain berdasarkan tema atau proyek. Desain dapat dimasukkan ke folder dengan menekan tombol "More" pada kartu desain lalu memilih "Add to folder". Menu "Recents" menampilkan desain yang terakhir kamu buka untuk melanjutkan pekerjaan.
+
+CANVA - ARTIKEL 7 - BRAND KIT
+Brand Kit menyimpan logo, warna, dan font yang konsisten untuk seluruh desain. Buka panel "Brand" di sisi kiri untuk menampilkan isi Brand Kit milikmu. Logo dapat diunggah melalui tombol "Upload logo", sedangkan warna dan font baru ditambahkan lewat tombol "Add color" dan "Add font". Elemen brand dapat dipakai pada kanvas dengan menyeret logo, warna, atau font dari panel tersebut ke dalam desain.
+
+CANVA - ARTIKEL 8 - MEMBUAT PRESENTASI
+Untuk membuat presentasi, pilih "Presentation" pada halaman "Create a design" sehingga kanvas dengan rasio layar lebar terbuka. Setiap slide dapat ditambah dengan tombol "Add page" di bawah kanvas, dan tata letak siap pakai tersedia pada tab "Layouts" di panel kiri. Mode pembicara diaktifkan dengan menekan tombol "Present" lalu memilih "Presenter view". Perpindahan slide dapat diatur melalui tab "Animations" di bagian atas.
+
+CANVA - ARTIKEL 9 - KOLABORASI DAN KOMENTAR
+Tekan tombol "Share" di pojok kanan atas untuk mengundang rekan kerja lewat email atau menyalin tautan. Setiap peserta dapat diberi peran "Can edit", "Can view", atau "Can comment" pada panel berbagi. Komentar pada elemen atau garis ditambahkan dengan menekan tombol "Comment" pada toolbar dan menulis pesan di panel kanan. NotifikasiMention dan komentar dapat dipantau lewat menu "Notifications" di pojok kiri atas.
+
+CANVA - ARTIKEL 10 - MENGUNDUH DAN MENCETAK
+Desain dapat diunduh melalui tombol "Download" di pojok kanan atas. Pilih format PNG, JPG, atau PDF sesuai kebutuhan, dan pada PNG tersedia opsi "Transparent background" untuk latar yang tembus pandang. Untuk mencetak, gunakan tombol "Share" lalu "Print" lalu atur ukuran kertas dan jumlah salinan pada dialog cetak peramban. Unduhan berkas besar berjalan di latar belakang dan pemantauannya muncul lewat notifikasi di pojok kiri bawah.
+
+CANVA - ARTIKEL 11 - MENYALIN DESAIN
+Desain yang sudah jadi dapat disalin melalui tombol "More" pada thumbnail desain lalu memilih "Copy" untuk menyalin isinya ke papan klip. Untuk membuat salinan utuh yang dapat disunting terpisah, pilih "Make a copy" pada menu yang sama. Folder tujuan salinan dapat ditentukan langsung ketika proses itu dijalankan. Menyimpan desain sebagai "Template" membuat elemennya dapat dipakai ulang di proyek lain.
+
+CANVA - ARTIKEL 12 - LATAR BELAKANG TRANSPARAN
+Latar yang transparan hanya tersedia pada format PNG saat mengunduh desain. Aktifkan opsi "Transparent background" pada panel unduhan, dan area gambar yang benar-benar kosong akan dihapus dari berkas hasil. Untuk berkas JPG atau PDF, latar transparan tidak dapat digunakan dan latar warna akan tetap dipertahankan. Hasil Cetak menggunakan format PDF karena PDF tidak mendukung latar transparan.

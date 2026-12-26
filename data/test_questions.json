@@ -1,0 +1,242 @@
+[
+  {
+    "id": "Q01",
+    "question": "gimana cara bikin halaman baru di Notion?",
+    "type": "in_scope",
+    "topic": "NOTION - ARTIKEL 1 - MEMBUAT DAN MENYUSUN DOKUMEN BARU",
+    "expected_keywords": ["New page", "Ctrl+N", "Untitled"],
+    "reference_answer": "Tekan tombol \"New page\" di sidebar kiri atau gunakan pintasan Ctrl+N, lalu klik kata \"Untitled\" di bagian atas halaman untuk memberi judul dokumen."
+  },
+  {
+    "id": "Q02",
+    "question": "bagaimana kalau mau bikin slide presentasi di Notion, tombolnya dimana?",
+    "type": "in_scope",
+    "topic": "NOTION - ARTIKEL 4 - SLIDE DAN PRESENTASI",
+    "expected_keywords": ["New slide", "Present", "blok media Slide"],
+    "reference_answer": "Slide dibuat lewat tombol \"New slide\" di sisi database atau dengan menambahkan blok media Slide, lalu ditampilkan lewat tombol \"Present\" di pojok kanan atas."
+  },
+  {
+    "id": "Q03",
+    "question": "ada shortcut keyboard apa aja di Notion buat buka pencarian cepat?",
+    "type": "in_scope",
+    "topic": "NOTION - ARTIKEL 14 - PINTASAN KEYBOARD PENTING",
+    "expected_keywords": ["Ctrl+Shift+P", "Ctrl+/", "Ctrl+Shift+D"],
+    "reference_answer": "Ctrl+Shift+P membuka panel perintah, Ctrl+/ menampilkan daftar pintasan, dan Ctrl+Shift+D menyalin blok duplikat."
+  },
+  {
+    "id": "Q04",
+    "question": "boleh dong jelasin cara pakai template dan Magic Design di Canva",
+    "type": "in_scope",
+    "topic": "CANVA - ARTIKEL 2 - TEMPLAT DAN MAGIC DESIGN",
+    "expected_keywords": ["Magic Design", "Templates", "Customize this design"],
+    "reference_answer": "Buka menu \"Templates\" lalu pilih \"Customize this design\" untuk memakai template siap pakai, atau pakai fitur \"Magic Design\" pada menu \"Design\" dengan mengetik deskripsi singkat."
+  },
+  {
+    "id": "Q05",
+    "question": "gimana cara ganti warna teks sama warna latar di Canva?",
+    "type": "in_scope",
+    "topic": "CANVA - ARTIKEL 5 - MENGGANTI WARNA",
+    "expected_keywords": ["Element color", "Background color", "hexadecimal"],
+    "reference_answer": "Klik elemennya lalu tekan \"Element color\" pada toolbar atas untuk mengganti warnanya, sedangkan \"Background color\" di toolbar bawah mengubah warna latar kanvas. Kode warna dapat diketik pada kolom hexadecimal."
+  },
+  {
+    "id": "Q06",
+    "question": "dimana tombol buat unduh desain Canva, bisa PNG atau PDF?",
+    "type": "in_scope",
+    "topic": "CANVA - ARTIKEL 10 - MENGUNDUH DAN MENCETAK",
+    "expected_keywords": ["Download", "Transparent background", "PNG"],
+    "reference_answer": "Tekan tombol \"Download\" di pojok kanan atas lalu pilih format PNG, JPG, atau PDF. Pada PNG tersedia opsi \"Transparent background\" untuk latar tembus pandang."
+  },
+  {
+    "id": "Q07",
+    "question": "cara bikin tulisan tebal sama miring di Word itu gimana ya?",
+    "type": "in_scope",
+    "topic": "WORD - ARTIKEL 3 - FORMAT TEKS BOLD ITALIC DAN GARIS BAWAH",
+    "expected_keywords": ["Ctrl+B", "Italic", "Ctrl+Shift+U"],
+    "reference_answer": "Teks tebal memakai tombol \"Bold\" atau Ctrl+B, teks miring memakai \"Italic\" atau Ctrl+I, dan garis bawah memakai \"Underline\" atau Ctrl+U. Ctrl+Shift+U memberi garis bawah bergaya ganda."
+  },
+  {
+    "id": "Q08",
+    "question": "bagaimana kalau mau masukin tabel ke dokumen Word?",
+    "type": "in_scope",
+    "topic": "WORD - ARTIKEL 6 - MEMBUAT TABEL",
+    "expected_keywords": ["Insert Table", "Draw Table", "Convert Text to Table"],
+    "reference_answer": "Buka tab \"Insert\" lalu tombol \"Table\" dan tentukan jumlah kolom serta baris pada \"Insert Table\". Tabel juga bisa digambar dengan \"Draw Table\" atau dibuat dari teks lewat \"Convert Text to Table\"."
+  },
+  {
+    "id": "Q09",
+    "question": "kalau mau kunci dokumen Word biar ga bisa diubah orang lain, caranya gimana?",
+    "type": "in_scope",
+    "topic": "WORD - ARTIKEL 12 - MENYIMPAN PDF PROTEKSI DAN RIWAYAT VERSI",
+    "expected_keywords": ["Encrypt with Password", "Restrict Editing", "Version History"],
+    "reference_answer": "Buka menu \"File\" lalu \"Info\" lalu \"Protect Document\", lalu pilih \"Encrypt with Password\" atau \"Restrict Editing\". Menu \"Version History\" menyimpan salinan otomatis yang dapat dipulihkan lewat tombol \"Restore\"."
+  },
+  {
+    "id": "Q10",
+    "question": "gimana cara nulis formula penjumlahan di Excel?",
+    "type": "in_scope",
+    "topic": "EXCEL - ARTIKEL 3 - FORMULA DAN REFERENSI RELATIF",
+    "expected_keywords": ["SUM", "$A$1", "AutoSum"],
+    "reference_answer": "Formula diawali tanda sama dengan, misalnya =A1+B1, dan fungsi dasar seperti SUM sering dipakai. Referensi absolut dikunci dengan tanda dolar seperti $A$1, sedangkan tombol \"AutoSum\" mengisi rumus penjumlahan otomatis."
+  },
+  {
+    "id": "Q11",
+    "question": "dimana tombol buat bikin grafik atau chart di Excel?",
+    "type": "in_scope",
+    "topic": "EXCEL - ARTIKEL 8 - MEMBUAT CHART",
+    "expected_keywords": ["Recommended Charts", "Chart Title", "Add Chart Element"],
+    "reference_answer": "Sorot datanya lalu pilih jenis chart di tab \"Insert\", atau gunakan tombol \"Recommended Charts\" yang membuka dialog \"Insert Chart\". Judul ditambahkan lewat \"Chart Title\" dan label data lewat \"Add Chart Element\"."
+  },
+  {
+    "id": "Q12",
+    "question": "bagaimana kalau mau lindungi sheet Excel sama cetak cuma area tertentu?",
+    "type": "in_scope",
+    "topic": "EXCEL - ARTIKEL 12 - PROTEKSI SHEET IMPORT CSV DAN AREA CETAK",
+    "expected_keywords": ["Protect Sheet", "Import Text", "Print Area"],
+    "reference_answer": "Lembar kerja dilindungi lewat tab \"Review\" lalu tombol \"Protect Sheet\". Area cetak dibatasi dengan menyorot range lalu \"Print Area\" pada menu \"Page Layout\", sedangkan CSV diimpor lewat \"From Text/CSV\" yang membuka \"Import Text\"."
+  },
+  {
+    "id": "Q13",
+    "question": "cara share file Google Drive biar orang lain bisa edit, gimana ya?",
+    "type": "in_scope",
+    "topic": "GOOGLE DRIVE - ARTIKEL 5 - BERBAGI TAUTAN DAN HAK AKSES",
+    "expected_keywords": ["Anyone with the link", "Viewer", "Editor"],
+    "reference_answer": "Tekan tombol \"Share\" lalu pada \"General access\" pilih \"Anyone with the link\" dan salin tautannya. Peran pengguna diatur lewat tombol \"Change\", yaitu \"Viewer\", \"Commenter\", atau \"Editor\"."
+  },
+  {
+    "id": "Q14",
+    "question": "kalau file Drive kehapus, gimana cara balikin versi lamanya?",
+    "type": "in_scope",
+    "topic": "GOOGLE DRIVE - ARTIKEL 7 - RIWAYAT VERSI DAN PEMULIHAN",
+    "expected_keywords": ["Version history", "Restore this version", "Delete"],
+    "reference_answer": "Buka tombol \"More\" lalu \"Version history\" untuk melihat daftar versi lama, pilih entri yang diinginkan lalu tekan \"Restore this version\" untuk memulihkannya. Entri versi dapat dihapus lewat tombol \"Delete\"."
+  },
+  {
+    "id": "Q15",
+    "question": "dimana sih tempat sampah Google Drive, bisa dipulihkan lagi gak?",
+    "type": "in_scope",
+    "topic": "GOOGLE DRIVE - ARTIKEL 8 - SAMPAH DAN PEMULIHAN BERKAS",
+    "expected_keywords": ["Trash", "Restore", "Empty trash"],
+    "reference_answer": "Berkas yang dihapus masuk ke folder \"Trash\" dan dapat dipulihkan dengan klik kanan lalu \"Restore\". Menghapus permanen dilakukan lewat \"Delete forever\", sedangkan \"Empty trash\" mengosongkan folder sampah."
+  },
+  {
+    "id": "Q16",
+    "question": "gimana cara bikin heading dan daftar bullet di Google Docs?",
+    "type": "in_scope",
+    "topic": "GOOGLE DOCS - ARTIKEL 3 - HEADING DAFTAR DAN KOLOM",
+    "expected_keywords": ["Heading 1", "Bulleted list", "Numbered list"],
+    "reference_answer": "Pilih gaya \"Heading 1\" sampai \"Heading 6\" dari dropdown \"Styles\" di toolbar untuk judul dan subjudul. Daftar berbutir memakai tombol \"Bulleted list\" dan penomoran memakai \"Numbered list\"."
+  },
+  {
+    "id": "Q17",
+    "question": "bedanya mode editing sama suggesting di Google Docs apa ya?",
+    "type": "in_scope",
+    "topic": "GOOGLE DOCS - ARTIKEL 6 - KOMENTAR DAN MODE SARAN",
+    "expected_keywords": ["Insert comment", "Suggesting", "Accept"],
+    "reference_answer": "Komentar dibuat lewat tombol \"Insert comment\", dan mode usulan diaktifkan dengan tombol \"Mode\" lalu memilih \"Suggesting\". Usulan dapat diterima lewat tombol \"Accept\" pada komentar."
+  },
+  {
+    "id": "Q18",
+    "question": "download dokumen Google Docs jadi PDF atau Word gimana caranya?",
+    "type": "in_scope",
+    "topic": "GOOGLE DOCS - ARTIKEL 8 - UNDUH SEBAGAI PDF DAN DOCX",
+    "expected_keywords": ["PDF (.pdf)", "Microsoft Word (.docx)", "Print"],
+    "reference_answer": "Buka menu \"File\" lalu \"Download\" lalu pilih \"PDF (.pdf)\" atau \"Microsoft Word (.docx)\". Ekspor PDF juga bisa dilakukan lewat tombol \"Print\" dengan memilih \"Save as PDF\" pada dialog cetak."
+  },
+  {
+    "id": "Q19",
+    "question": "ganti tata letak slide di Google Slides itu lewat mana?",
+    "type": "in_scope",
+    "topic": "GOOGLE SLIDES - ARTIKEL 2 - MENGATUR LAYOUT SLIDE",
+    "expected_keywords": ["Layout", "Title and two columns", "Duplicate"],
+    "reference_answer": "Tata letak diubah lewat tombol \"Layout\" pada toolbar dengan pilihan seperti \"Title slide\" dan \"Title and two columns\". Slide bisa disalin dengan tombol \"Duplicate\" di panel slide sebelah kiri."
+  },
+  {
+    "id": "Q20",
+    "question": "cara nambah animasi sama transisi slide di Google Slides gimana?",
+    "type": "in_scope",
+    "topic": "GOOGLE SLIDES - ARTIKEL 6 - MENAMBAHKAN ANIMASI DAN TRANSISI",
+    "expected_keywords": ["Animation", "Slide transition", "Duration"],
+    "reference_answer": "Animasi objek ditambahkan lewat menu \"Insert\" lalu \"Animation\", dengan durasi diatur lewat kotak \"Duration\". Transisi antar slide dipilih melalui tab \"Slide transition\" pada toolbar."
+  },
+  {
+    "id": "Q21",
+    "question": "buat presentasi di Google Slides harus pencet tombol apa?",
+    "type": "in_scope",
+    "topic": "GOOGLE SLIDES - ARTIKEL 7 - MENJALANKAN PRESENTASI",
+    "expected_keywords": ["Present", "Notes", "Esc"],
+    "reference_answer": "Tekan tombol \"Present\" di pojok kanan atas atau gunakan tombol \"Slide show\" lalu \"Start from current slide\". Catatan pembicara dibuka lewat tombol \"Notes\", dan tombol \"Esc\" menghentikan presentasi."
+  },
+  {
+    "id": "Q22",
+    "question": "gimana cara nulis email baru terus kirim di Gmail?",
+    "type": "in_scope",
+    "topic": "GMAIL - ARTIKEL 1 - MENULIS DAN MENGIRIM PESAN",
+    "expected_keywords": ["Compose", "Send", "Discard"],
+    "reference_answer": "Tekan tombol \"Compose\" di pojok kiri atas, isi kolom \"To\", \"Subject\", dan \"Body\", lalu kirim dengan tombol \"Send\". Tombol \"Discard\" membuang draf yang sedang disusun."
+  },
+  {
+    "id": "Q23",
+    "question": "ada operator pencarian Gmail buat cari mail yang ada lampirannya?",
+    "type": "in_scope",
+    "topic": "GMAIL - ARTIKEL 6 - MENCARI SURAT DENGAN OPERATOR",
+    "expected_keywords": ["has:attachment", "newer_than:7d", "Advanced search"],
+    "reference_answer": "Di kolom \"Search Mail\" gunakan operator \"has:attachment\" untuk pesan berlampiran dan \"newer_than:7d\" untuk tujuh hari terakhir. Pencarian lanjutan dibuka lewat tombol \"Advanced search\"."
+  },
+  {
+    "id": "Q24",
+    "question": "kalo mau atur tanda tangan sama undo send di Gmail gimana?",
+    "type": "in_scope",
+    "topic": "GMAIL - ARTIKEL 8 - DRAFT TANDA TANGAN DAN UNDO SEND",
+    "expected_keywords": ["Drafts", "Signature", "Undo send"],
+    "reference_answer": "Tanda tangan diatur lewat tombol \"Settings\" lalu \"See all settings\" lalu \"General\" lalu bagian \"Signature\", sedangkan draf dilanjutkan lewat tombol \"Drafts\". Opsi \"Undo send\" memungkinkan pengiriman dibatalkan selama durasi yang ditentukan."
+  },
+  {
+    "id": "Q25",
+    "question": "berapa biaya langganan Notion per bulan?",
+    "type": "out_of_scope",
+    "topic": "langganan dan harga paket",
+    "expected_keywords": [],
+    "reference_answer": "Maaf, informasi tersebut tidak ditemukan dalam dokumen panduan yang tersedia."
+  },
+  {
+    "id": "Q26",
+    "question": "tolong tulisin program Python buat baca file CSV dong",
+    "type": "out_of_scope",
+    "topic": "pemrograman Python",
+    "expected_keywords": [],
+    "reference_answer": "Maaf, informasi tersebut tidak ditemukan dalam dokumen panduan yang tersedia."
+  },
+  {
+    "id": "Q27",
+    "question": "besok pagi cuaca di Jakarta gimana ya?",
+    "type": "out_of_scope",
+    "topic": "prakiraan cuaca",
+    "expected_keywords": [],
+    "reference_answer": "Maaf, informasi tersebut tidak ditemukan dalam dokumen panduan yang tersedia."
+  },
+  {
+    "id": "Q28",
+    "question": "resep nasi goreng ayam paling sederhana yang enak gimana?",
+    "type": "out_of_scope",
+    "topic": "resep memasak",
+    "expected_keywords": [],
+    "reference_answer": "Maaf, informasi tersebut tidak ditemukan dalam dokumen panduan yang tersedia."
+  },
+  {
+    "id": "Q29",
+    "question": "kapan jadwal liga sepak bola season berikutnya dimulai?",
+    "type": "out_of_scope",
+    "topic": "jadwal liga sepak bola",
+    "expected_keywords": [],
+    "reference_answer": "Maaf, informasi tersebut tidak ditemukan dalam dokumen panduan yang tersedia."
+  },
+  {
+    "id": "Q30",
+    "question": "harga bitcoin hari ini berapa ya?",
+    "type": "out_of_scope",
+    "topic": "harga cryptocurrency",
+    "expected_keywords": [],
+    "reference_answer": "Maaf, informasi tersebut tidak ditemukan dalam dokumen panduan yang tersedia."
+  }
+]

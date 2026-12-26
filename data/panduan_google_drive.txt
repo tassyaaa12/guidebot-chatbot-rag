@@ -1,0 +1,33 @@
+PANDUAN PENGGUNA APLIKASI GOOGLE DRIVE
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GOOGLE DRIVE - ARTIKEL 1 - MENGUNGGAH BERKAS
+Berkas diunggah melalui tombol "New" di pojok kiri atas lalu memilih "File upload" dan memilih berkas dari komputer. Beberapa berkas dapat dipilih sekaligus dengan menekan tombol Ctrl saat menandai berkas. Cara lain adalah menyeret berkas dari desktop ke jendela Google Drive. Setelah selesai, berkas langsung muncul di "My Drive" dan dapat dibuka dengan klik ganda. Folder baru yang menerima unggahan dapat dipilih lewat tombol "New folder" pada dialog.
+
+GOOGLE DRIVE - ARTIKEL 2 - MY DRIVE DAN SHARED DRIVES
+Bagian "My Drive" adalah ruang penyimpanan pribadi milik pengguna, sedangkan "Shared drives" adalah ruang yang dimiliki bersama oleh tim. Untuk membuat shared drive, klik tombol "New" lalu "Shared drive" dan beri nama. Folder di dalam shared drive dikelola dengan tombol "New folder" yang muncul ketika shared drive dipilih di sidebar kiri. Item yang dipindahkan ke shared drive menjadi milik tim, sedangkan file di "Shared with me" tetap milik pemiliknya.
+
+GOOGLE DRIVE - ARTIKEL 3 - MEMBUAT DAN MENGATUR FOLDER
+Folder dibuat lewat tombol "New" lalu "New folder" yang membuka dialog untuk mengisi nama folder. Folder dapat diseret ke dalam folder lain pada tampilan "My Drive" untuk dipindahkan. Melihat isi folder dilakukan dengan klik ganda pada folder tersebut, dan tombol "Back" mengembalikan tampilan sebelumnya. Urutan tampilan dapat diubah lewat menu "View" lalu "Sort by" dengan pilihan Name, Last modified, atau Last opened by me. Folder dapat dihapus lewat tombol "More" lalu "Move to trash".
+
+GOOGLE DRIVE - ARTIKEL 4 - MENGUBAH NAMA DAN MEMINDAHKAN BERKAS
+Nama berkas diubah dengan klik kanan pada berkas lalu memilih "Rename" dan mengetik nama baru. Berkas dapat dipindahkan dengan menyeretnya ke folder tujuan pada tampilan "My Drive", atau melalui tombol "More" lalu "Move" lalu "Move to" untuk memilih lokasi. Menu "Organize" pada tombol "More" menyediakan jalan pintas "Add shortcut" dan "Add to folder". Penyesuaian seperti "Details" dapat menampilkan ukuran berkas dan tanggal perubahan.
+
+GOOGLE DRIVE - ARTIKEL 5 - BERBAGI TAUTAN DAN HAK AKSES
+Tombol "Share" di pojok kanan atas membuka panel berbagi berkas atau folder. Pada bagian "General access" pilih "Anyone with the link" lalu salin tautannya lewat tombol "Copy link". Hak akses pengguna lain diatur dengan tombol "Change" yang memunculkan pilihan "Viewer", "Commenter", dan "Editor". Hanya pengguna dengan peran Editor yang dapat menghapus atau memindahkan berkas. Mode "Restricted" hanya mengizinkan orang tertentu yang ditambahkan secara manual.
+
+GOOGLE DRIVE - ARTIKEL 6 - MENCARI BERKAS DI GOOGLE DRIVE
+Pencarian dilakukan lewat kolom "Search in Drive" di bagian atas, atau dengan pintasan Ctrl+Alt+F atau Cmd+Alt+F. Hasil pencarian dapat disaring dengan operator seperti "type:spreadsheet" atau "owner:me" di dalam kolom pencarian. Tombol "Filters" pada panel hasil menampilkan refine lebih lanjut seperti jenis file, pemilik, dan lokasi. Berkas yang sering dibuka dapat ditandai bintang melalui tombol "Star" lalu "Add star" pada "More". Recently used files diatur melalui tombol "Action" atau dari menu "Tools" lalu "Preferences".
+
+GOOGLE DRIVE - ARTIKEL 7 - RIWAYAT VERSI DAN PEMULIHAN
+Versi lama berkas disimpan otomatis dan dapat dilihat lewat tombol "More" lalu "Version history". Setiap entri riwayat menampilkan tanggal, waktu, dan nama pengguna yang melakukan perubahan. Untuk mengembalikan berkas ke versi sebelumnya, klik entri versi tersebut lalu tekan tombol "Restore this version". Borrower berkas dapat mengembalikan ke versi yang tersimpan tanpa mengunduh. Riwayat versi dapat dihapus oleh pemilik berkas melalui tombol "Delete" pada entri versi.
+
+GOOGLE DRIVE - ARTIKEL 8 - SAMPAH DAN PEMULIHAN BERKAS
+Berkas yang dihapus masuk ke folder "Trash" dan masih dapat dipulihkan selama tiga puluh hari. Pemulihan dilakukan dengan klik kanan pada berkas di dalam "Trash" lalu memilih "Restore". Penghapusan permanen dilakukan lewat tombol "More" lalu "Delete forever" setelah masuk ke "Trash". Folder "Trash" dapat dikosongkan dengan tombol "Empty trash" di pojok kanan atas. Berkas yang dihapus otomatis dari "Shared with me" dapat diminta ulang lewat tombol "Notify me".
+
+GOOGLE DRIVE - ARTIKEL 9 - SHORTCUT DAN BERKAS BINTANG
+Shortcut membuat akses cepat ke berkas atau folder tanpa menyalin isinya. Shortcut dibuat dengan tombol "More" lalu "Add shortcut" lalu memilih lokasi penyimpanan shortcut. Shortcut dapat dipatahkan ke berkas aslinya lewat tombol "More" lalu "Remove shortcut", dan berkas aslinya dapat dipindahkan tanpa kehilangan shortcut. Penandaan bintang dilakukan lewat tombol "Star" lalu "Add star" yang menandai berkas agar mudah ditemukan. Daftar berkas berbintang dapat dibuka lewat tombol "Starred" di sidebar kiri.
+
+GOOGLE DRIVE - ARTIKEL 10 - KOMENTAR DAN NOTIFIKASI
+Komentar pada berkas ditambahkan lewat tombol "Comment" di pojok kanan atas lalu menulis pesan pada panel yang muncul. Setiap orang juga dapat replied melalui tombol "Reply" di dalam utas komentar yang sama. Notifikasi aktivitas berkas, komentar, dan berbagi diatur lewat tombol "Settings" di pojok kanan atas lalu "Notifications". Anak berkas dapat diberi tahu lewat checkbox "Notify people" pada panel "Share". Arsip komentar lama tersedia lewat tombol "More" lalu "Show comments" pada berkas tertentu.

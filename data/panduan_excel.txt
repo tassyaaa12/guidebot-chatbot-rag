@@ -1,0 +1,39 @@
+PANDUAN PENGGUNA APLIKASI EXCEL
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+EXCEL - ARTIKEL 1 - MEMBUAT WORKBOOK DAN MENAMAI SHEET
+Workbook baru dimulai dari tombol "New" pada halaman awal Excel atau lewat pintasan Ctrl+N. Setiap workbook berisi lembar kerja yang ditandai tab di bagian bawah, dan tab baru dapat ditambah dengan tombol "New sheet" atau pintasan Shift+F11. Tab itu dapat diganti namanya dengan klik ganda pada nama sheet lalu mengetik nama baru. Untuk menyusun ulang posisi sheet, seret tabnya ke posisi yang diinginkan. Penghapusan sheet dilakukan lewat klik kanan pada tab lalu memilih "Delete".
+
+EXCEL - ARTIKEL 2 - ALAMAT SEL DAN RANGE
+Setiap sel punya alamat yang terdiri dari nama kolom dan nomor baris, misalnya A1 adalah kolom A baris pertama dan B2 adalah kolom B baris kedua. Sekumpulan sel berurutan ditulis sebagai B2:C5, sedangkan sel yang terpisah ditulis dengan tanda koma seperti A1,B3,C7. Alamat sel ditampilkan pada "Name Box" di pojok kiri atas area formula. Jumlah baris dan kolom dapat diketahui lewat fungsi COUNTA pada sel kosong. Absolut ditambahkan dengan tanda dolar seperti $A$1.
+
+EXCEL - ARTIKEL 3 - FORMULA DAN REFERENSI RELATIF
+Formula selalu diawali tanda sama dengan, misalnya =A1+B1 untuk menjumlahkan dua sel. Fungsi dasar yang sering dipakai antara lain SUM, AVERAGE, MIN, MAX, dan COUNT. Referensi relatif berubah saat formula disalin ke sel lain, sedangkan referensi absolut dikunci dengan tanda dolar pada kolom maupun baris seperti $A$1. Rujukan ke sheet lain ditulis dengan format =Sheet2!A1. Tombol "AutoSum" pada tab "Formulas" mengisi rumus penjumlahan secara otomatis.
+
+EXCEL - ARTIKEL 4 - AUTOFILL DAN PENGISIAN RANGKAP
+Isian diturunkan dengan menarik gagang kleine di pojok kanan bawah sel yang telah dipilih. Tombol "Fill" pada tab "Home" lalu "Series" mengisi deret angka, tanggal, atau teks berulang secara berurutan. Daftar yang sudah disiapkan dapat disalin ke bawah dengan tombol "Flash Fill" pada tab "Data" yang mengenali pola isian. Opsi "Transpose" pada dialog Paste mengubah arah pengisian dari baris menjadi kolom. Untuk mengisi seluruh baris atau kolom, klik dan seret gagang autofill sampai kotak birunya mencapai sel tujuan.
+
+EXCEL - ARTIKEL 5 - SORTIR DAN FILTER
+Pengurutan data dilakukan lewat tombol "Sort & Filter" pada tab "Data", lalu pilih "Sort A to Z", "Sort Z to A", atau "Custom Sort". Kolom pengurutan dan jenis data pada dialog "Sort" dapat disesuaikan, termasuk Criteria dan nilai "My data has headers". Penyaringan cepat memakai tombol "Filter" yang memunculkan panah dropdown di setiap header kolom. Kriteria filter dapat dibuat ulang melalui "Reapply" pada tab "Data". Menyaring berdasarkan warna sel dilakukan lewat opsi "Filter by Color".
+
+EXCEL - ARTIKEL 6 - FORMAT SEL DAN MEMBUAT TABEL
+Format sel diatur lewat tombol "Format Cells" pada tab "Home" yang membuka dialog "Format Cells" dengan kategori Number, Alignment, Font, Border, dan Fill. Pemformatan cepat tersedia melalui tombol "Number Format" untuk mata uang, persentase, dan tanggal. Tombol "Format as Table" pada tab "Home" mengubah range data menjadi tabel dengan baris filter dan gaya bergaris. Lebar kolom disesuaikan dengan menyeret batas kolom atau memakai tombol "AutoFit Column Width". Format sel bisa disalin ke sel lain lewat tombol "Format Painter".
+
+EXCEL - ARTIKEL 7 - CONDITIONAL FORMATTING
+Conditional Formatting diterapkan lewat tombol "Conditional Formatting" pada tab "Home". Pilihan "Highlight Cells Rules" menyorot sel berdasarkan nilai, misalnya "Greater Than" atau "Duplicate Values". Aturan berbasis formula dibuat dengan opsi "New Rule" lalu "Use a formula to determine which cells to format". Format kustom dibuat lewat tombol "New Rule" dan "Format", dan urutan prioritas aturan diatur lewat tombol "Manage Rules". Aturan yang aktif dapat dihentikan sementara dengan kotak centang "Stop If True".
+
+EXCEL - ARTIKEL 8 - MEMBUAT CHART
+Grafik dibuat dengan menyorot range data lalu memilih jenis chart pada tab "Insert", misalnya "Column", "Line", atau "Pie". Tombol "Recommended Charts" membuka dialog "Insert Chart" dengan pilihan tabaran di bawah "All Charts". Setiap elemen grafik dapat diubah lewat tombol "Chart Design" dan "Format" pada saat grafik dipilih. Judul grafik ditambahkan lewat tombol "Chart Title" dan label data melalui "Add Chart Element". Sumbu nilai diubah skalanya pada "Format Axis" di panel kanan.
+
+EXCEL - ARTIKEL 9 - PIVOT TABLE
+Pivot table dibuat dengan menyorot data lalu menekan tombol "PivotTable" pada tab "Insert". Dialog "Create PivotTable" menentukan lokasi tabel baru dan sumber datanya. Field dapat diseret ke area "Rows", "Columns", "Values", dan "Filters" di panel PivotTable Fields. Perhitungan nilai diubah lewat tombol "Value Field Settings" dengan pilihan Summarize Values By seperti Sum, Count, dan Average. Pivot table dapat diperbarui otomatis saat data berubah lewat opsi "Refresh data when opening the file" di tab "PivotTable Analyze".
+
+EXCEL - ARTIKEL 10 - FREEZE PANES DAN VIEW
+Baris dan kolom atas serta kiri dapat dikunci dengan memilih sel lalu menu "View" lalu "Freeze Panes" lalu "Freeze Panes". Opsi "Freeze Top Row" hanya mengunci baris pertama, sedangkan "Freeze First Column" mengunci kolom A. Untuk menahan tampilan sebagian sheet, gunakan tombol "Split" pada tab "View" yang membagi area kerja menjadi dua panel. Zoom diatur lewat tombol "Zoom" pada pojok kanan bawah jendela Excel. Mode tampilan lembar kerja dapat dipilih lewat "Page Layout" atau "Page Break Preview" pada tab "View".
+
+EXCEL - ARTIKEL 11 - DATA VALIDATION DAN KOMENTAR
+Pembatasan input dibuat dengan menyorot sel lalu tombol "Data Validation" pada tab "Data" yang membuka dialog "Data Validation". Pada tab "Allow" pilih jenis aturan seperti "Whole number", "List", atau "Text length", lalu isi kolom "Formula" untuk sumber datanya. Pesan kesalahan ditulis pada tab "Error Alert" dengan pilihan "Stop", "Warning", atau "Information". Komentar pada sel ditambahkan lewat tombol "New Comment" pada tab "Review" atau lewat klik kanan lalu "New Comment" pada "New Note".
+
+EXCEL - ARTIKEL 12 - PROTEKSI SHEET IMPORT CSV DAN AREA CETAK
+Lembar kerja dilindungi lewat tab "Review" lalu tombol "Protect Sheet" dengan kata sandi opsional, sedangkan workbook dilindungi melalui tombol "Protect Workbook". Berkas CSV diimpor lewat menu "Data" lalu "From Text/CSV" yang membuka jendela "Import Text" untuk menentukan pemisah kolom dan tipe data. Berkas CSV dapat disimpan dari Excel melalui "Save As" lalu pilih tipe "CSV UTF-8". Area cetak dibatasi dengan menyorot range lalu menu "Page Layout" lalu "Print Area". Judul baris pada setiap halaman disetel lewat tombol "Print Titles".

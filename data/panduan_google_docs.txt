@@ -1,0 +1,27 @@
+PANDUAN PENGGUNA APLIKASI GOOGLE DOCS
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GOOGLE DOCS - ARTIKEL 1 - MEMBUAT DOKUMEN BARU
+Dokumen baru dibuat lewat tombol "File" di pojok kiri atas lalu memilih "New" lalu "Document", atau lewat tombol "Blank document" di halaman beranda Google Dokumen. Dokumen juga dapat dibuat dari berkas Google Drive dengan klik kanan lalu "New" lalu "Google Docs". Beri nama dokumen dengan klik "Untitled document" di pojok kiri atas lalu ketik judul yang diinginkan. Penyimpanan otomatis berjalan di latar belakang sehingga tombol "Save" jarang diperlukan.
+
+GOOGLE DOCS - ARTIKEL 2 - FORMAT TEKS DAN GAYA
+Teks tebal memakai tombol "Bold" atau pintasan Ctrl+B, sedangkan miring memakai tombol "Italic" atau Ctrl+I. Garis bawah ditambahkan lewat tombol "Underline" atau Ctrl+U. Warna teks dipilih dari tombol "Text color" dan ukuran huruf diatur pada kotak "Font size" di toolbar. Menu "Format" pada toolbar berisi "Bold", "Italic", "Underline", dan "Strikethrough" untuk mencoret. Pintasan Ctrl+Shift+X berlaku untuk teks bergaris bawah bergaya ganda.
+
+GOOGLE DOCS - ARTIKEL 3 - HEADING DAFTAR DAN KOLOM
+Judul dan subjudul dibuat dengan memilih gaya "Heading 1" sampai "Heading 6" dari dropdown "Styles" di toolbar. Gaya "Title" untuk judul utama dan "Subtitle" untuk judul tambahan. Daftar berbutir disisipkan lewat tombol "Bulleted list" dan penomoran dengan tombol "Numbered list", sedangkan daftar bertingkat memakai tombol "Checklist". Tabel isi otomatis ditambahkan lewat menu "Insert" lalu "Table of contents". Layout kolom diatur melalui menu "Format" lalu "Columns" atau "Page break".
+
+GOOGLE DOCS - ARTIKEL 4 - MENYISIPKAN TABEL
+Tabel disisipkan lewat menu "Insert" lalu "Table" dengan pilihan jumlah kolom dan baris, atau tombol "Insert table" pada toolbar. Menu "Insert" lalu "Table" juga menyediakan "Merged cells" untuk menggabungkan sel. Baris dan kolom dapat ditambah lewat tombol "Insert row" atau "Insert column" di pojok tabel. Table border diubah lewat tombol "Borders" pada toolbar tabel, sedangkan warna latar memakai tombol "Table properties". Baris baru otomatis dapat diaktifkan lewat opsi "Automatically insert rows" pada "Table properties".
+
+GOOGLE DOCS - ARTIKEL 5 - MENYISIPKAN GAMBAR DAN TAUTAN
+Gambar disisipkan lewat menu "Insert" lalu "Image" lalu "Upload from computer" atau "Search the web". Posisi gambar diatur memakai tombol "Wrap text" yang punya opsi "In line with text" dan "Wrap text". Tautan ditambahkan dengan menyorot teks lalu menekan tombol "Link" atau Ctrl+K, lalu menempelkan alamat pada kolom "URL". Tautan otomatis terbentuk ketika alamat web ditempel langsung ke dalam dokumen. Simbol khusus dapat ditambahkan melalui menu "Insert" lalu "Special characters".
+
+GOOGLE DOCS - ARTIKEL 6 - KOMENTAR DAN MODE SARAN
+Komentar ditambahkan dengan menyorot teks lalu menekan tombol "Insert comment" atau klik ikon komentar di margin kanan. Panel komentar berada di sisi kanan dokumen dan setiap utas dapat dijawab lewat tombol "Reply". Mode saran diaktifkan melalui tombol "Mode" pada toolbar dengan memilih "Suggesting", sehingga perubahan muncul sebagai usulan. Pada mode "Editing" perubahan langsung diterapkan, sedangkan "Viewing" hanya menampilkan dokumen tanpa mengedit. Perubahan usulan dapat diterima lewat tombol "Accept" atau ditolak lewat tombol "Reject" pada komentar.
+
+GOOGLE DOCS - ARTIKEL 7 - BERBAGI DOKUMEN DAN RIWAYAT VERSI
+Tombol "Share" di pojok kanan atas membuka dialog berbagi yang memungkinkan mengundang orang lain untuk bekerja bersama. Hak akses diatur dengan tombol "Change" yang memunculkan peran "Viewer", "Commenter", atau "Editor". Salinan dapat dibuat melalui tombol "Make a copy" di dalam dialog "Share". Riwayat versi dibuka lewat menu "File" lalu "Version history" lalu "See version history". Versi lama dapat dipulihkan dengan memilih entri versi lalu tekan tombol "Restore this version". Menu "File" lalu "Rename" mengganti nama dokumen.
+
+GOOGLE DOCS - ARTIKEL 8 - UNDUH SEBAGAI PDF DAN DOCX
+Dokumen diunduh melalui menu "File" lalu "Download" lalu memilih format "PDF (.pdf)" atau "Microsoft Word (.docx)". Ekspor PDF juga bisa dilakukan lewat tombol "Print" pada menu "File" dengan memilih "Save as PDF" pada dialog cetak. Ekspor ke berkas Word mempertahankan struktur paragraf dan tabel secara dasar. Konten bisa disalin ke aplikasi lain melalui pintasan Ctrl+C dan Ctrl+V. Format berkas dapat diubah lewat menu "File" lalu "Download" lalu "Microsoft Word (.docx)" agar bisa diedit di aplikasi pengolah kata.

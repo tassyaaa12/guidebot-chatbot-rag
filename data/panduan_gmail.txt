@@ -1,0 +1,27 @@
+PANDUAN PENGGUNA APLIKASI GMAIL
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GMAIL - ARTIKEL 1 - MENULIS DAN MENGIRIM PESAN
+Surat baru ditulis dengan menekan tombol "Compose" di pojok kiri atas, yang membuka jendela pesan dengan kolom "To", "Subject", dan "Body". Email penerima ditulis pada kolom "To" dengan dipisahkan koma bila lebih dari satu. Tombol "Send" mengirim pesan, sedangkan tombol "Discard" membuang draf yang sedang disusun. Lampiran ditambahkan lewat ikon klip di bawah kolom "Subject" sebelum pesan dikirim.
+
+GMAIL - ARTIKEL 2 - MENAMBAHKAN CC DAN BCC
+Kolom "Cc" dan "Bcc" dapat dibuka lewat tombol "Cc" dan "Bcc" di bagian bawah kolom "To". penerima pada kolom "Cc" tetap terlihat oleh penerima lain, sedangkan penerima pada kolom "Bcc" tidak terlihat oleh siapa pun selain pengirim. Pengaturan untuk menampilkan atau menyembunyikan kedua kolom tersebut dapat diubah lewat tombol "Settings" di pojok kanan atas lalu "See all settings" lalu "General". Kopi pesan dapat ditambahkan juga lewat tombol "More" di pojok bawah jendela pesan.
+
+GMAIL - ARTIKEL 3 - MEMBALAS DAN MENERUSKAN SURAT
+Balasan ditulis dengan menekan tombol "Reply" di bawah pesan yang diterima, sedangkan "Reply all" membalas kepada seluruh penerima dan cc. Tombol "Forward" meneruskan pesan kepada penerima baru, dan pada pesan asli dapat ditambahkan catatan melalui kolom pesan tambahan. Balasan cepat dilakukan lewat tombol "Snooze" yang memindahkan pesan keluar dari kotak masuk, atau "Add to tasks" untuk menjadikannya tugas. Tautan ke pesan asli disertakan secara otomatis pada pesan yang dibalas.
+
+GMAIL - ARTIKEL 4 - MENYISIPKAN LAMPIRAN DAN TAUTAN DRIVE
+Berkas ditambahkan lewat ikon Attachment (klip) di bawah kolom "Subject" pada jendela pesan. Berkas dari Google Drive dapat disisipkan lewat tombol "Drive" di bagian bawah jendela pesan yang membuka pemilih berkas. Tautan otomatis ke berkas Drive muncul setelah lampiran diunggah. Batas ukuran lampiran umumnya 25 MB dan berkas yang lebih besar perlu dibagikan lewat tautan. Lampiran dapat dihapus sebelum pesan dikirim lewat tombol "Remove" di sebelah nama berkas.
+
+GMAIL - ARTIKEL 5 - LABEL DAN FILTER
+Label dibuat lewat tombol "Labels" di sidebar kiri, atau dengan tombol "Create new" pada bagian label. Label bawaan seperti "Starred", "Sent Mail", "Drafts", dan "Spam" dapat diatur ulang lewat "Manage labels". Pesan diberi label dengan menyeretnya ke nama label pada sidebar kiri. Filter otomatis dibuat melalui tombol "Filter messages" di bawah tombol "Labels", lalu setting kondisi, label, dan kriteria pada dialog "Filter". Filter yang sudah ada dapat diubah lewat tombol "Edit" di sebelah filter dan diaktifkan atau dinonaktifkan dengan tombol "Turn on" atau "Turn off".
+
+GMAIL - ARTIKEL 6 - MENCARI SURAT DENGAN OPERATOR
+Pencarian dilakukan lewat kolom "Search Mail" di bagian atas, atau pintasan Ctrl+F atau Cmd+F. Operator pencarian yang berguna antara lain "from:", "to:", "subject:", dan "has:attachment". Rentang waktu dicari dengan "newer_than:7d" untuk tujuh hari terakhir dan "older_than:1y" untuk lebih dari setahun lalu. Pencarian dalam lampiran memakai "in:anywhere", sedangkan "is:starred" menelusuri pesan berbintang. Filter lanjutan dibuka lewat tombol "Advanced search" di bawah kolom pencarian.
+
+GMAIL - ARTIKEL 7 - SPAM SAMPAH DAN STARRED
+Pesan yang_FLAG "Spam" dan folder "Trash". Melihat isi kedua folder dilakukan lewat tombol "More" di pojok kiri bawah lalu memilih "Spam" atau "Trash". Pesan yang salah diklasifikasikan dipulihkan lewat tombol "Not spam" atau "Move to inbox" pada pesan terkait. Pesan dihapus permanen dengan menekan tombol "Delete forever" pada pesan di dalam "Trash". Menandai pesan penting dilakukan lewat tombol "Star" pada baris pesan, dan pesan berbintang bisa dicari dengan operator "is:starred".
+
+GMAIL - ARTIKEL 8 - DRAFT TANDA TANGAN DAN UNDO SEND
+Draf disimpan otomatis saat jendela pesan ditutup, dan draf dapat dilanjutkan lewat tombol "Drafts" di sidebar kiri. Tanda tangan ditambahkan lewat tombol "Settings" di pojok kanan atas lalu "See all settings" lalu "General" lalu bagian "Signature". Teks tanda tangan dapat dibuat secara acak lewat tombol "Create new signature" pada panel tanda tangan. Opsi Undo send diatur lewat tombol "Settings" lalu "General" lalu bagian "Undo send" dengan pilihan durasi waktu. Pada jendela "Send" tersedia pilihan "Undo Send" selama periode tersebut untuk membatalkan pengiriman.

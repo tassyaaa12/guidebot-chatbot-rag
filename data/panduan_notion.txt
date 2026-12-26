@@ -1,0 +1,48 @@
+PANDUAN PENGGUNA APLIKASI NOTION
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+NOTION - ARTIKEL 1 - MEMBUAT DAN MENYUSUN DOKUMEN BARU
+Di Notion, dokumen baru dapat dibuat dengan menekan tombol "New page" di sidebar kiri. Pintasan keyboard Ctrl+N atau Cmd+N juga tersedia untuk membuat halaman baru secara langsung. Setiap dokumen dapat berisi teks, gambar, tabel, dan media lainnya. Untuk memberi judul, klik kata "Untitled" di bagian atas halaman dan ketik nama dokumen yang diinginkan. Halaman dapat dipindahkan dengan menyeret tabnya di sidebar.
+
+NOTION - ARTIKEL 2 - FORMAT TEKS DAN PENANDAAN
+Untuk tebal gunakan Ctrl+B (Cmd+B), untuk miring gunakan Ctrl+I (Cmd+I). Tanda coret dapat ditambahkan melalui Ctrl+Shift+X. Sorotan (highlight) dapat dibuat dengan tombol menu "Text" di toolbar mengambang. Tautan ke halaman lain dibuat dengan mengetik "@" lalu memilih nama halaman. Warna latar dapat diatur dengan menyorot teks lalu memilih menu warna di toolbar.
+
+NOTION - ARTIKEL 3 - MENYUSUN DOKUMEN DENGAN BLOCK
+Semua konten Notion tersusun atas unit yang disebut block. Setiap paragraf, daftar, gambar, dan tabel adalah sebuah block. Block baru dapat ditambahkan dengan menekan Enter atau dengan menekan tombol "+" yang muncul saat kursor berada di sebelah kiri block. Untuk membuat daftar berurutan, ketik "1." atau "1)" lalu tekan spasi. Untuk membuat daftar bullet, ketik "-" atau "*" lalu tekan spasi. Block dapat diseret atau dipindahkan dengan handle enam titik yang muncul saat kursor diarahkan ke block.
+
+NOTION - ARTIKEL 4 - SLIDE DAN PRESENTASI
+Notion menyediakan fitur Slide yang dapat ditambahkan ke dalam database. Slide dapat dibuat melalui tombol "New slide" yang muncul di sisi database, atau dengan menambahkan blok media Slide. Setiap slide dapat berisi teks, gambar, video, dan file. Dalam mode presentasi, tekan tab untuk berpindah slide. Tampilan presentasi dapat diakses lewat tombol "Present" di pojok kanan atas database slide.
+
+NOTION - ARTIKEL 5 - MEMBUAT DATABASE
+Database di Notion membuat data terstruktur dalam bentuk baris dan kolom. Database baru dibuat melalui tombol "New database" atau dengan mengetik "/database" di halaman. Empat tampilan bawaan tersedia: Table, Board, Calendar, dan List. Kolom baru ditambahkan dengan tombol "+" di header tabel, lalu pilih jenis data seperti Text, Number, Select, Multi-select, Date, Person, dan Relation. Baris baru ditambahkan dengan tombol "New" di pojok kiri atas database.
+
+NOTION - ARTIKEL 6 - FILTER, SORTIR, DAN GROUP
+Tampilan database dapat disaring dengan mengeklik ikon Filter lalu menambahkan kondisi. Sortir dilakukan melalui ikon Sort, dengan pilihan menaik atau menurun. Pengelompokan baris dilakukan lewat ikon Group. Filter yang sudah disimpan dapat dijadikan sebagai tampilan baru melalui tombol "Save as new view" setelah mengatur filter dan sort.
+
+NOTION - ARTIKEL 7 - PROPERTI HALAMAN DAN METADATA
+Setiap halaman Notion memiliki properti di bagian paling atas yang dapat ditampilkan atau disembunyikan lewat tombol "..." di pojok kanan atas. Properti yang dapat diatur meliputi Status, Select, Multi-select, Person, Date, dan Relation. Properti Status dapat digunakan untuk menandai progres suatu proyek, misalnya "Not Started", "In Progress", dan "Done". Metadata halaman juga dapat diubah melalui halaman "Manage pages".
+
+NOTION - ARTIKEL 8 - TEMPLAT DAN DASHBOARD
+Templat halaman disimpan dengan cara membuka menu "..." lalu memilih "Save as template" atau "Save as subpage". Template baru dapat ditemukan lewat sidebar "Templates" atau melalui pintasan (Shortcuts). Template bawaan antara lain Meeting Notes, Project Brief, Weekly Report, dan Job Application. Dashboard dapat dibuat dengan membuat database baru lalu menambahkan tampilan Board atau Calendar untuk memonitor proyek.
+
+NOTION - ARTIKEL 9 - KOLABORASI DAN KOMENTAR
+Untuk berbagi halaman dengan rekan, tekan tombol "Share" di pojok kanan atas, lalu pilih orang atau tautan publik. Setiap orang dapat diberi hak akses Read, Comment, atau Edit. Kolaborator real-time dapat mengedit secara bersamaan dan kursor terlihat di dalam halaman. Komentar ditambahkan dengan mengeklik ikon komentar di sisi kanan teks lalu mengetik pesan. Notifikasi komentar dapat diatur melalui Settings > Notifications.
+
+NOTION - ARTIKEL 10 - MENGUNDUH DAN MENCETAK
+Halaman dapat diunduh sebagai PDF melalui tombol "..." lalu "Export" dan memilih format PDF. Konten dapat disalin ke papan klip (clipboard) dengan Ctrl+C setelah menyorot seluruh isi halaman. Halaman dapat dicetak melalui Ctrl+P pada peramban. Ekspor massal tersedia pada paket workspace tertentu dan dapat diakses melalui menu workspace.
+
+NOTION - ARTIKEL 11 - MENGIMPOR DARI APLIKASI LAIN
+Notion mendukung impor dari Notion, Evernote, Confluence, Google Docs, Quip, Word, dan HTML. Untuk mengimpor, buat halaman baru, ketik "/" lalu pilih "Import" dan pilih sumber file. Impor Google Docs mempertahankan struktur judul dan gaya teks dasar. Impor Word mengubah file menjadi dokumen Notion dengan subpage bila terdapat struktur judul.
+
+NOTION - ARTIKEL 12 - PENCARIAN DAN FILTER CEPAT
+Ctrl+P atau Cmd+P membuka pencarian cepat di Notion. Ketik kata kunci untuk mencari judul halaman, konten, dan komentar. Gunakan filter "Search only in" untuk membatasi pencarian pada halaman tertentu. Pencarian juga dapat difilter berdasarkan tag, penulis, dan tanggal pembuatan. Hasil pencarian dapat disimpan sebagai bookmark melalui ikon bookmark di sebelah kanan hasil.
+
+NOTION - ARTIKEL 13 - PENGATURAN AKUN DAN KEAMANAN
+Pengaturan akun diakses lewat avatar di pojok kiri bawah lalu "Settings". Pada menu "Account" pengguna dapat mengubah nama, email, dan kata sandi. Fitur autentikasi dua faktor (two-factor authentication) diaktifkan pada bagian "Security". Perangkat aktif dapat dikelola melalui "Manage sessions" untuk logout perangkat lama. Tagihan langganan diatur di menu "Billing & plans".
+
+NOTION - ARTIKEL 14 - PINTASAN KEYBOARD PENTING
+Ctrl+N membuat halaman baru, sedangkan Ctrl+Shift+M membuat halaman baru di sidebar. Ctrl+P membuka pencarian cepat dan Ctrl+Shift+P membuka panel perintah. Ctrl+/ membuka daftar pintasan yang tersedia. Ctrl+B, Ctrl+I, dan Ctrl+U menerapkan format tebal, miring, dan garis bawah. Ctrl+K membuat tautan ke halaman atau halaman eksternal, sementara Ctrl+Shift+D menyalin blok duplikat.
+
+NOTION - ARTIKEL 15 - MENGATUR RUANG KERJA WORKSPACE
+Pemilik workspace dapat menambahkan anggota melalui Settings > Members. Peran anggota meliputi Guest, Member, dan Admin. Workspace dapat memiliki banyak koleksi yang memisahkan halaman antar tim. Admin dapat mengonfigurasi domain, SAML SSO, dan provisioning SCIM pada menu enterprise. Workspace dapat ditransfer ke organisasi lain melalui Settings > Workspace settings > Transfer workspace.

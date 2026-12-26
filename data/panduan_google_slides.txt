@@ -1,0 +1,27 @@
+PANDUAN PENGGUNA APLIKASI GOOGLE SLIDES
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GOOGLE SLIDES - ARTIKEL 1 - MEMBUAT PRESENTASI BARU
+Presentasi baru dibuat lewat tombol "File" lalu "New" lalu "Presentation", atau lewat tombol "Blank presentation" di halaman beranda Google Slides. Template siap pakai tersedia di galeri "Template gallery" yang dapat dicari lewat kolom pencarian. Beri nama presentasi dengan klik "Untitled presentation" di pojok kiri atas lalu ketik judul. Slide pertama otomatis berupa slide judul yang memuat kotak "Click to add title" dan kotak "Click to add subtitle".
+
+GOOGLE SLIDES - ARTIKEL 2 - MENGATUR LAYOUT SLIDE
+Tata letak tiap slide diubah lewat tombol "Layout" pada toolbar yang menampilkan pilihan "Title slide", "Title and body", "Title and two columns", dan "Title only". Kotak placeholder pada slide dapat diklik lalu diisi teks secara langsung. Slide dapat disalin melalui tombol "Duplicate" pada panel slide di kiri. Urutan slide diubah dengan menyeret thumbnailnya, dan slide dapat dihapus lewat klik kanan lalu "Delete slide". Menu "Slide" pada toolbar membuat slide baru dari tata letak kosong.
+
+GOOGLE SLIDES - ARTIKEL 3 - MENAMBAHKAN KOTAK TEKS
+Kotak teks ditambahkan lewat menu "Insert" lalu "Text box" lalu klik dan seret di area slide. Teks yang diklik dapat diubah dengan mengetik langsung di dalam kotak tersebut. Font, ukuran, dan warna diatur lewat tombol "Font", "Font size", dan "Text color" pada toolbar bagian atas. Ukuran kotak diatur memakai tombol "Format" lalu "Size and position". Kotak teks dapat diputar melalui tombol "Rotate" pada toolbar.
+
+GOOGLE SLIDES - ARTIKEL 4 - MENYISIPKAN GAMBAR VIDEO DAN BENTUK
+Gambar ditambahkan lewat menu "Insert" lalu "Image" lalu "Upload from computer" atau "Search the web". Bentuk dasar tersedia di tab "Shapes" pada toolbar, sedangkan diagram memakai tombol "Diagram" di tab "Insert". Video dapat disisipkan lewat menu "Insert" lalu "Video" lalu "Search" atau "By URL". Ikon dan grafik tersedia melalui tab "Icons" dan "Charts" pada toolbar. Opsi "Crop image" di tab "Picture Format" memotong bagian gambar yang tidak diperlukan.
+
+GOOGLE SLIDES - ARTIKEL 5 - MENGGANTI THEME DAN LATAR
+Tampilan keseluruhan presentasi diganti melalui tombol "Theme" di sidebar kanan yang menampilkan pilihan theme siap pakai. Latar slide dapat diganti lewat tombol "Background" di sidebar kanan, baik dengan warna, gradien, gambar, atau pola. Perubahan latar hanya pada satu slide dilakukan lewat tombol "Apply to selected slides" di panel Background. Tab "Layout" di sidebar kanan mengatur tata letak placeholder pada tema. Menyimpan tema sendiri dilakukan lewat tombol "Save current theme" di panel Theme.
+
+GOOGLE SLIDES - ARTIKEL 6 - MENAMBAHKAN ANIMASI DAN TRANSISI
+Animasi objek ditambahkan lewat menu "Insert" lalu "Animation" yang menampilkan galeri efek pada panel kanan. Durasi animasi diatur lewat kotak "Duration" dan urutan pemutaran dapat diubah dengan tombol "Start". Transisi antar slide dipilih lewat tab "Slide transition" pada toolbar dengan pilihan seperti "Slide", "Fade", atau "Flip". Kecepatan transisi diatur lewat tombol "Transition speed". Umpan balik animasi dapat diperiksa dengan tombol "Play" pada panel Animation.
+
+GOOGLE SLIDES - ARTIKEL 7 - MENJALANKAN PRESENTASI
+Presentasi dimulai dengan tombol "Present" di pojok kanan atas, atau tekan tombol "Slide show" lalu "Start from current slide". Penanda pembicara dicatat melalui presenter notes yang dapat dibuka lewat tombol "Notes" di bagian bawah. Navigasi saat presentasi memakai tombol "Slide show" pada toolbar yang menyediakan "Next slide", "Previous slide", dan "Present to audience". Tombol "Esc" menghentikan presentasi dan mengembalikan tampilan edit. Kontrol presentasi jarak jauh tersedia melalui tombol "Present" lalu "Presenter console".
+
+GOOGLE SLIDES - ARTIKEL 8 - KOLABORASI DAN BERBAGI PRESENTASI
+Tombol "Share" di pojok kanan atas membuka dialog berbagi yang dapatudiantuk undangan, menambahkan email, atau menyalin tautan. Kolaborator diberi peran "Viewer", "Commenter", atau "Editor" melalui tombol "Change". Komentar ditambahkan dengan menekan tombol "Comment" lalu memilih slide dan kotak yang dimaksud. Presentasi dapat disiarkan lewat tombol "Present" lalu "Present to a new window" untuk peserta yang menerima tautan. Menu "File" lalu "Version history" menyimpan riwayat perubahan yang dapat dipulihkan.

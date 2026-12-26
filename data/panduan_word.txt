@@ -1,0 +1,39 @@
+PANDUAN PENGGUNA APLIKASI WORD
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+WORD - ARTIKEL 1 - MEMBUAT DOKUMEN BARU
+Dokumen baru dibuka lewat menu "File" lalu "New" yang menampilkan pilihan "Blank document" dan berbagai template siap pakai. Menu "New" pada panel kiri juga membuat dokumen kosong baru. Setelah dokumen terbuka, ketik langsung pada halaman dan simpan hasilnya dengan tombol "Save" atau pintasan Ctrl+S. Dokumen dapat ditutup tanpa keluar dari aplikasi melalui tombol "X" di pojok kanan atas jendela dokumen.
+
+WORD - ARTIKEL 2 - MENGGUNAKAN TAB RIBBON HOME INSERT LAYOUT REVIEW DAN VIEW
+Ribbon Word dikelompokkan menjadi tab "Home", "Insert", "Layout", "Review", dan "View". Tab "Home" berisi format teks dasar, tab "Insert" untuk objek seperti tabel dan gambar, tab "Layout" untuk susunan halaman, tab "Review" untuk pemeriksaan tata bahasa dan perubahan terlacak, serta tab "View" untuk zoom dan mode baca. Tab aktif dapat diganti dengan pintasan Alt+Ctrl+1 sampai Alt+Ctrl+9 sesuai nomornya. Susunan tab dapat diatur sendiri lewat "Customize Ribbon" pada menu "File" lalu "Options".
+
+WORD - ARTIKEL 3 - FORMAT TEKS BOLD ITALIC DAN GARIS BAWAH
+Teks tebal dibuat dengan tombol "Bold" pada tab "Home" atau pintasan Ctrl+B. Teks miring memakai tombol "Italic" atau Ctrl+I, sedangkan garis bawah memakai tombol "Underline" atau Ctrl+U. Warna huruf diatur lewat tombol "Font Color" dan ukuran huruf dipilih pada kotak "Font Size". Kotak dialog "Font" yang terbuka dengan pintasan Ctrl+D mengatur semua atribut huruf sekaligus. Pintasan Ctrl+Shift+U memberi garis bawah bergaya ganda.
+
+WORD - ARTIKEL 4 - HEADING DAN STYLE
+Judul dan subjudul dibuat dengan memilih gaya "Heading 1" sampai "Heading 9" dari galeri "Styles" pada tab "Home". Gaya "Title" dipakai untuk judul utama dokumen dan gaya "Subtitle" untuk judul tambahan. Tabel isi otomatis disisipkan lewat tab "References" lalu "Table of Contents". Gaya baru dibuat dengan menyorot teks lalu menekan tombol "New Style" di panel Styles. Gaya bawaan untuk paragraf dapat ditetapkan lewat tombol "Set as Default" pada menu Styles.
+
+WORD - ARTIKEL 5 - DAFTAR BULLET DAN PENOMORAN
+Daftar berbutir disisipkan dengan tombol "Bullets" pada grup Paragraph di tab "Home". Penomoran memakai tombol "Numbering", sedangkan daftar bertingkat dibuat lewat tombol "Multilevel List". Pintasan Shift+F12 menyalakan penomoran otomatis dan Enter pada akhir item otomatis membuat nomor berikutnya. Penomoran dapat dimulai dari nilai tertentu lewat opsi "Set Numbering Value" pada menu "Numbering". Daftar dapat diubah menjadi teks biasa dengan tombol "Convert to Text".
+
+WORD - ARTIKEL 6 - MEMBUAT TABEL
+Tabel disisipkan melalui tab "Insert" lalu tombol "Table" dan menentukan jumlah kolom serta baris lewat tabel pilihan "Insert Table". Menu "Draw Table" menggambar tabel secara manual, sedangkan "Convert Text to Table" mengubah paragraf yang sudah dipisahkan tab. Lebar kolom diatur dengan menyeret batas kolom. Perataan isi sel memakai tombol "Align Left", "Align Center", dan "Align Right". Baris atau kolom dihapus lewat tombol "Delete" pada grup Table Layout.
+
+WORD - ARTIKEL 7 - MEMASUKKAN GAMBAR DAN SHAPE
+Gambar dari komputer disisipkan lewat tab "Insert" lalu "Pictures" lalu "This Device", sedangkan gambar daring memakai tombol "Online Pictures". Objek "Shapes" berisi bentuk dasar seperti kotak, lingkaran, dan panah, sedangkan "SmartArt" dipakai untuk membuat diagram. Teks di dalam shape ditambahkan dengan mengeklik dua kali pada bentuknya. Menu "Wrap Text" menentukan cara gambar atau shape berhenti terhadap teks di sekitarnya. Tombol "Compress Pictures" pada tab "Picture Format" memperkecil ukuran berkas gambar.
+
+WORD - ARTIKEL 8 - TRACK CHANGES DAN PEMERIKSAAN
+Pemantauan perubahan dinyalakan melalui tab "Review" lalu tombol "Track Changes", dan setiap revisi ditandai dengan warna serta garis di margin. Tombol "Accept" dan "Reject" pada tab "Review" menerima atau menolak satu revisi, sedangkan "Accept All Changes" berlaku untuk seluruh dokumen. Tombol "Show Markup" mengatur tampilan revisi dan tombol "Compare" menggabungkan dua versi dokumen untuk melihat perbedaan. Pemeriksaan tata bahasa dilakukan lewat tombol "Editor" atau "Spelling & Grammar" pada tab "Review".
+
+WORD - ARTIKEL 9 - MENAMBAHKAN KOMENTAR
+Komentar ditambahkan dengan menyorot bagian teks lalu menekan tombol "New Comment" pada tab "Review". Panel komentar muncul di sisi kanan dokumen dan setiap komentar dapat dijawab melalui tombol "Reply" di dalam panel tersebut. Menu tiga titik pada tiap komentar menyediakan pilihan untuk mengubah, menghapus, atau mengpecah komentar. Untuk menyembunyikan komentar tanpa menghapus isinya, ubah tombol "Show Comments" pada tab "Review". Catatan untuk diri sendiri ditambahkan lewat tab "Review" lalu "Notes" untuk pengingat tugas.
+
+WORD - ARTIKEL 10 - MARGIN ORIENTASI HALAMAN DAN HEADER FOOTER
+Margin halaman diatur melalui tab "Layout" lalu "Margins" lalu "Custom Margins" yang membuka dialog "Page Setup". Orientasi halaman dipilih lewat tombol "Orientation" dan ukuran kertas memakai tombol "Size" pada tab "Layout". Kolom halaman dibuat dengan memilih "Columns" di tab yang sama. Header dan footer dibuka lewat tab "Insert" lalu tombol "Header" atau "Footer" untuk mengisi teks otomatis pada setiap halaman. Nomor halaman ditambahkan melalui tombol "Page Number" pada grup Header & Footer.
+
+WORD - ARTIKEL 11 - CARI GANTIKAN TEKS DAN CEK EJAAN
+Pencarian teks dilakukan dengan pintasan Ctrl+F yang membuka panel "Navigation", sedangkan penggantian teks memakai Ctrl+H yang membuka dialog "Find and Replace". Pada kolom "Replace with" ketik teks pengganti lalu tekan tombol "Replace All" untuk mengganti seluruh kemunculan. Opsi "Match case" membedakan huruf besar dan huruf kecil, dan tombol "More" lalu "Use wildcards" mengaktifkan pencarian pola. Pemeriksaan ejaan dijalankan melalui tombol "Spelling & Grammar" pada tab "Review" yang menandai kesalahan dengan garis bawah.
+
+WORD - ARTIKEL 12 - MENYIMPAN PDF PROTEKSI DAN RIWAYAT VERSI
+Dokumen disimpan sebagai PDF melalui menu "File" lalu "Export" atau "Save As" lalu memilih tipe berkas "PDF". Tombol "Create PDF Document" memulai proses, dan opsi "Publish what" menentukan apakah isi dokumen saja atau markup perubahan yang ikut. Proteksi dokumen diatur melalui menu "File" lalu "Info" lalu "Protect Document" dengan pilihan "Encrypt with Password" atau "Restrict Editing". Opsi "Mark as Final" mencegah perubahan tidak sengaja dan "Stop Protection" menghapus kunci proteksi. Menu "Version History" menyimpan salinan otomatis dokumen yang dapat dipulihkan lewat tombol "Restore".
