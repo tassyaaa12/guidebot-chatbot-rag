@@ -1,0 +1,27 @@
+PANDUAN PENGGUNA APLIKASI MICROSOFT TEAMS
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+MICROSOFT TEAMS - ARTIKEL 1 - MEMAHAMI TEAMS DAN CHANNELS
+Di Microsoft Teams, "Teams" adalah kumpulan orang, percakapan, berkas, dan alat yang bekerja bersama dalam satu ruang kerja, sedangkan "Channels" adalah sub-ruang di dalam team untuk memisahkan topik atau proyek tertentu. Terdapat tiga jenis channel, yaitu "Standard" (terbuka untuk seluruh anggota team), "Private" (hanya untuk anggota tertentu yang diundang), dan "Shared" (berkolaborasi dengan orang di luar team atau organisasi). Setiap berkas yang dibagikan di channel standar otomatis tersimpan di situs SharePoint milik team tersebut.
+
+MICROSOFT TEAMS - ARTIKEL 2 - CHAT PRIBADI DAN GRUP
+Menu "Chat" di bilah navigasi kiri dipakai untuk mengirim pesan instan satu lawan satu maupun obrolan grup di luar channel. Klik ikon tulis pesan baru (pensil di kotak) di bagian atas daftar chat, ketik nama penerima, lalu tulis pesan di kotak bawah. Pengguna dapat memformat teks, menyisipkan emoji atau GIF, melampirkan berkas dari OneDrive atau komputer, serta memulai panggilan audio atau video langsung dari sudut kanan atas jendela chat.
+
+MICROSOFT TEAMS - ARTIKEL 3 - MENJADWALKAN DAN BERGABUNG KE RAPAT
+Rapat di Microsoft Teams dapat dijadwalkan lewat menu "Calendar" di bilah kiri dengan menekan tombol "New meeting". Isi judul rapat, daftar peserta wajib atau opsional, tanggal, jam, serta pilih channel bila rapat ditujukan untuk seluruh anggota channel tersebut. Untuk rapat mendadak, tekan tombol "Meet now" di menu Calendar atau di dalam channel. Peserta bergabung dengan mengeklik acara di kalender lalu menekan tombol "Join", mengatur kamera serta mikrofon di layar pratinjau, lalu klik "Join now".
+
+MICROSOFT TEAMS - ARTIKEL 4 - BERBAGI LAYAR DAN PRESENTASI
+Selama rapat berlangsung, klik tombol "Share" di bilah kontrol rapat bagian atas atau bawah untuk menampilkan layar kepada peserta lain. Pengguna dapat memilih berbagi seluruh layar ("Screen"), satu jendela aplikasi tertentu ("Window"), papan tulis digital ("Microsoft Whiteboard"), atau presentasi PowerPoint secara langsung ("PowerPoint Live"). Bila ingin memutar video atau materi bersuara, aktifkan sakelar "Include computer sound" sebelum memilih layar yang dibagikan.
+
+MICROSOFT TEAMS - ARTIKEL 5 - BREAKOUT ROOMS UNTUK DISKUSI KELOMPOK
+Penyelenggara rapat atau manajer breakout room dapat membagi peserta menjadi hingga 50 ruang diskusi terpisah sebelum atau selama rapat berlangsung. Klik ikon "Rooms" ("Breakout rooms") di bilah kontrol rapat, pilih jumlah ruangan, dan tentukan pembagian peserta secara otomatis ("Automatically") atau manual ("Manually"). Setiap ruang terpisah memiliki audio, video, chat, dan papan tulis sendiri. Penyelenggara dapat mengirim pengumuman ke semua ruangan dan menutup ruangan untuk mengembalikan seluruh peserta ke rapat utama.
+
+MICROSOFT TEAMS - ARTIKEL 6 - MEREKAM RAPAT DAN TRANSKRIP OTOMATIS
+Rekaman rapat membantu peserta yang berhalangan hadir meninjau kembali isi pembahasan. Selama rapat berlangsung, klik menu "More actions" (ikon titik tiga) di bilah kontrol rapat, pilih "Record and transcribe", lalu klik "Start recording". Pemberitahuan akan muncul di layar semua peserta bahwa perekaman dan transkripsi dimulai. Rekaman rapat non-channel otomatis tersimpan di OneDrive penyelenggara rapat, sedangkan rekaman rapat channel tersimpan di folder Recordings pada SharePoint team. Rekaman dapat diakses kembali melalui tab "Recap" atau "Shared" pada chat dan kalender.
+
+MICROSOFT TEAMS - ARTIKEL 7 - BERBAGI DAN MENGELOLA BERKAS
+Seluruh berkas yang dikirimkan di dalam percakapan channel maupun chat tersimpan terpusat agar mudah ditemukan kembali. Pada channel, buka tab "Files" atau "Shared" di bagian atas untuk melihat daftar dokumen, membuat folder baru, atau mengunggah berkas dari komputer. Berkas Microsoft Word, Excel, dan PowerPoint dapat dibuka dan disunting bersama secara langsung di dalam aplikasi Teams tanpa harus keluar ke jendela browser lain.
+
+MICROSOFT TEAMS - ARTIKEL 8 - STATUS KETERSEDIAAN DAN NOTIFIKASI
+Status ketersediaan (Available, Busy, Do not disturb, Be right back, Appear away) dapat diubah dengan mengeklik foto profil di pojok kanan atas aplikasi Teams. Mode "Do not disturb" menahan notifikasi popup yang masuk selama pengguna sedang presentasi atau fokus bekerja. Pengguna juga dapat mengatur pesan status kustom ("Set status message") serta mengatur preferensi notifikasi pesan, @mention, dan bunyi peringatan melalui menu "Settings" lalu "Notifications and activity".

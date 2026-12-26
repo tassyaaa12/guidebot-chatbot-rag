@@ -19,3 +19,16 @@ Power-Ups adalah pengaya (add-ons) yang menghubungkan board Trello dengan aplika
 
 TRELLO - ARTIKEL 6 - OTOMATISASI ALUR KERJA DENGAN BUTLER
 Trello memiliki mesin otomatisasi bawaan tanpa kode bernama Butler yang diakses melalui tombol "Automation" (ikon petir) di bilah atas board. Dengan Butler, pengguna dapat membuat "Rules" (aturan otomatis berbasis pemicu), "Buttons" (tombol aksi satu klik pada card atau board), serta "Scheduled commands" untuk tugas berkala. Contoh aturan yang sering dipakai adalah: ketika sebuah card dipindahkan ke list "Done", otomatis tandai due date sebagai selesai dan centang seluruh item checklist.
+
+
+TRELLO - ARTIKEL 7 - TAMPILAN CALENDAR TIMELINE DAN TABLE
+Selain tampilan papan Kanban standar, Trello Premium dan Enterprise menyediakan tampilan Calendar, Timeline, dan Table untuk memantau proyek dari berbagai sudut. "Calendar View" menampilkan seluruh card yang memiliki tanggal jatuh tempo dalam kalender mingguan atau bulanan. "Timeline View" memetakan rentang tanggal mulai hingga selesai card secara kronologis seperti Gantt chart, sedangkan "Table View" menyusun card dari satu atau beberapa board ke dalam format baris dan kolom menyerupai spreadsheet.
+
+TRELLO - ARTIKEL 8 - TEMPLATE BOARD DAN CARD
+Trello menyediakan galeri template siap pakai untuk berbagai alur kerja seperti manajemen proyek, kalender konten, atau agenda rapat. Buka menu "Templates" di sidebar kiri untuk memilih template, lalu klik "Use template" untuk menyalinnya ke Workspace Anda. Pengguna juga dapat mengubah card tertentu menjadi template ("Make template") pada menu sebelah kanan card sehingga struktur checklist, label, dan deskripsinya dapat dipakai berulang kali untuk tugas rutin.
+
+TRELLO - ARTIKEL 9 - PENGATURAN IZIN BOARD DAN WORKSPACE
+Hak akses pada setiap board dapat diatur melalui tombol visibilitas di bilah atas board dengan tiga pilihan, yaitu "Private" (hanya anggota yang diundang), "Workspace" (seluruh anggota Workspace dapat melihat dan bergabung), atau "Public" (dapat dilihat siapa saja di internet). Pada tingkat Workspace, admin dapat mengelola daftar anggota ("Members"), menentukan peran Admin atau Normal Member, serta mengatur kebijakan pembuatan dan penghapusan board.
+
+TRELLO - ARTIKEL 10 - MENGARSIPKAN CARD DAN PINTASAN KEYBOARD
+Untuk menjaga board tetap bersih tanpa langsung menghapus riwayat tugas, arahkan kursor ke card lalu tekan tombol C (atau buka menu card lalu pilih "Archive"). Card atau list yang diarsipkan dapat dipulihkan kembali lewat menu board "More" lalu "Archived items" dan menekan "Send to board", atau dihapus permanen dengan memilih "Delete". Pintasan keyboard berguna lainnya meliputi B untuk membuka daftar board, F untuk menyaring card, N untuk membuat card baru, serta Shift+? untuk membuka seluruh daftar pintasan.

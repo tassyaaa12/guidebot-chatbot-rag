@@ -1,0 +1,33 @@
+PANDUAN PENGGUNA APLIKASI GOOGLE SHEETS
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GOOGLE SHEETS - ARTIKEL 1 - MEMBUAT SPREADSHEET BARU DAN MENGATUR SHEET
+Spreadsheet baru dibuat melalui sheets.google.com dengan menekan tombol "Kosong" (+) atau memilih template. Setiap file dapat memiliki beberapa lembar kerja (sheet) yang tampil sebagai tab di bagian bawah layar. Klik tombol "+" di kiri bawah untuk menambah sheet baru, dan klik kanan pada tab sheet untuk mengganti nama ("Rename"), menduplikasi ("Duplicate"), memberi warna tab, atau menghapus sheet.
+
+GOOGLE SHEETS - ARTIKEL 2 - RUMUS DASAR DAN FUNGSI STATISTIK
+Setiap rumus di Google Sheets selalu diawali dengan tanda sama dengan (=). Fungsi dasar yang paling sering digunakan meliputi SUM untuk menjumlahkan rentang sel (misalnya =SUM(A1:A10)), AVERAGE untuk menghitung rata-rata, COUNT untuk menghitung jumlah sel berisi angka, serta MIN dan MAX untuk mencari nilai terkecil dan terbesar. Sel dapat direferensikan secara relatif (A1) atau dikunci secara absolut menggunakan tanda dolar ($A$1) agar tidak bergeser saat rumus disalin ke sel lain.
+
+GOOGLE SHEETS - ARTIKEL 3 - PENCARIAN DATA DENGAN VLOOKUP
+Fungsi VLOOKUP dipakai untuk mencari suatu nilai pada kolom pertama sebuah tabel lalu mengambil nilai dari kolom lain pada baris yang sama. Sintaksnya adalah =VLOOKUP(kunci_pencarian, rentang, indeks, [diurutkan]). Argumen "indeks" menunjukkan nomor urut kolom target di dalam rentang (dimulai dari 1), sedangkan argumen terakhir diisi FALSE agar pencarian mencari kecocokan persis (exact match). Jika nilai tidak ditemukan, rumus akan mengembalikan error #N/A yang bisa ditangani dengan membungkusnya memakai IFERROR.
+
+GOOGLE SHEETS - ARTIKEL 4 - MEMBUAT PIVOT TABLE UNTUK RINGKASAN DATA
+Pivot table membantu meringkas dan menganalisis tabel data berukuran besar secara otomatis tanpa menulis rumus manual. Sorot seluruh rentang data beserta baris judul kolomnya, lalu buka menu "Insert" ("Sisipkan") dan pilih "Pivot table". Pilih apakah ingin menempatkan pivot table di "New sheet" (lembar baru) atau "Existing sheet", lalu klik "Create". Di panel "Pivot table editor" sebelah kanan, tambahkan kolom ke bagian "Rows", "Columns", "Values", dan "Filters" untuk menyusun ringkasan sesuai kebutuhan.
+
+GOOGLE SHEETS - ARTIKEL 5 - VALIDASI DATA DAN DROPDOWN
+Validasi data membatasi jenis nilai yang boleh dimasukkan ke dalam sel agar data tetap konsisten. Sorot sel atau kolom target, klik menu "Data" lalu pilih "Data validation" ("Validasi data"), kemudian klik "Add rule". Pengguna dapat membuat daftar pilihan dropdown ("Dropdown"), membatasi rentang angka, memastikan format tanggal yang valid, atau memvalidasi alamat email. Pada opsi lanjutan, tentukan apakah input yang tidak sesuai hanya diberi peringatan ("Show a warning") atau ditolak sepenuhnya ("Reject the input").
+
+GOOGLE SHEETS - ARTIKEL 6 - FORMAT BERSYARAT ATAU CONDITIONAL FORMATTING
+Conditional formatting mengubah warna latar belakang atau gaya teks sel secara otomatis berdasarkan aturan nilai tertentu. Sorot sel yang diinginkan, klik menu "Format" lalu pilih "Conditional formatting". Pada panel sebelah kanan, tentukan kondisi pemicu seperti "Greater than", "Less than", "Text contains", atau "Custom formula is", lalu pilih gaya warna yang diterapkan. Contohnya, sel dengan nilai di bawah 70 dapat otomatis ditandai berwarna merah muda agar mudah dipantau.
+
+GOOGLE SHEETS - ARTIKEL 7 - TAMPILAN FILTER ATAU FILTER VIEWS
+Saat banyak orang bekerja di spreadsheet yang sama, menyaring data dengan filter biasa akan mengubah tampilan semua kolaborator. Sebagai gantinya, gunakan Filter Views dengan membuka menu "Data" lalu "Filter views" dan pilih "Create new filter view". Tampilan filter pribadi akan muncul dengan bingkai gelap, memungkinkan Anda menyaring dan mengurutkan data tanpa mengganggu tampilan pengguna lain. Filter view juga dapat disimpan dengan nama khusus dan diakses ulang kapan saja.
+
+GOOGLE SHEETS - ARTIKEL 8 - MEMBUAT GRAFIK DAN CHART
+Data angka dapat divisualisasikan menjadi grafik melalui menu "Insert" lalu "Chart". Sorot terlebih dahulu tabel data beserta header kolomnya sebelum menyisipkan grafik agar sumbu dan legenda terbaca otomatis. Pada panel "Chart editor" di sebelah kanan, pilih jenis grafik pada "Chart type" seperti Column chart, Line chart, atau Pie chart, lalu buka tab "Customize" untuk mengubah judul grafik, warna seri, dan label sumbu.
+
+GOOGLE SHEETS - ARTIKEL 9 - MELINDUNGI RENTANG DAN SHEET
+Fitur proteksi mencegah sel berisi rumus penting atau lembar kerja tertentu diubah secara tidak sengaja oleh kolaborator. Buka menu "Data" lalu pilih "Protect sheets and ranges" ("Lindungi sheet dan rentang"). Pilih tab "Range" untuk mengunci sel tertentu atau "Sheet" untuk mengunci seluruh lembar kerja dengan opsi mengecualikan sel tertentu ("Except certain cells"). Klik "Set permissions" untuk menentukan siapa saja yang boleh mengedit bagian tersebut atau sekadar menampilkan peringatan saat diedit.
+
+GOOGLE SHEETS - ARTIKEL 10 - BERBAGI KOLABORASI DAN EKSPOR DATA
+Tekan tombol "Share" di pojok kanan atas untuk mengundang rekan kerja dengan hak akses "Viewer", "Commenter", atau "Editor". Semua perubahan tersimpan otomatis ke Google Drive dan dapat ditinjau atau dikembalikan lewat menu "File" lalu "Version history". Untuk mengunduh spreadsheet ke komputer, buka menu "File" lalu "Download" dan pilih format seperti Microsoft Excel (.xlsx), PDF (.pdf), atau Comma Separated Values (.csv).

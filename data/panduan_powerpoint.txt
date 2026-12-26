@@ -1,0 +1,33 @@
+PANDUAN PENGGUNA APLIKASI POWERPOINT
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+POWERPOINT - ARTIKEL 1 - MEMBUAT PRESENTASI DAN MENAMBAH SLIDE
+Presentasi baru di Microsoft PowerPoint dibuat melalui menu "File" lalu "New" dengan memilih "Blank Presentation" atau salah satu template tema. Untuk menambahkan slide baru, buka tab "Home" lalu klik "New Slide" (atau tekan Ctrl+M), dan klik panah kecil di bawah "New Slide" untuk memilih tata letak seperti "Title Slide", "Title and Content", atau "Two Content". Urutan slide dapat diatur ulang dengan menyeret thumbnail slide pada panel sebelah kiri.
+
+POWERPOINT - ARTIKEL 2 - MENGATUR SLIDE MASTER DAN LAYOUT
+Slide Master mengendalikan desain menyeluruh seperti jenis huruf, warna, logo, dan posisi placeholder pada seluruh slide. Buka tab "View" pada ribbon lalu klik "Slide Master". Thumbnail paling atas adalah Master utama yang memengaruhi semua layout di bawahnya, sedangkan thumbnail yang menjorok ke dalam adalah masing-masing layout individu. Setelah selesai mengubah master, klik tombol "Close Master View" di tab Slide Master. Jika layout slide lama belum berubah, buka tab "Home" lalu tekan "Reset" atau "Layout" untuk menerapkannya ulang.
+
+POWERPOINT - ARTIKEL 3 - TRANSISI ANTAR SLIDE
+Transisi mengatur efek visual saat berpindah dari satu slide ke slide berikutnya selama presentasi. Pilih slide tujuan di panel kiri, buka tab "Transitions", lalu pilih efek seperti "Fade", "Push", "Wipe", atau "Morph". Pada grup "Timing" di sebelah kanan tab Transitions, pengguna dapat mengatur durasi efek ("Duration"), menambahkan suara, atau mencentang "After" agar slide berpindah otomatis setelah beberapa detik. Klik "Apply To All" bila ingin memakai transisi yang sama ke seluruh slide.
+
+POWERPOINT - ARTIKEL 4 - ANIMASI OBJEK DAN ANIMATION PANE
+Animasi mengontrol bagaimana teks, gambar, atau bentuk di dalam satu slide muncul, bergerak, atau menghilang. Pilih objek pada slide, buka tab "Animations", lalu pilih efek dari kategori "Entrance" (masuk), "Emphasis" (penekanan), atau "Exit" (keluar). Untuk mengatur urutan dan waktu kemunculan beberapa animasi sekaligus, buka "Animation Pane" di tab Animations, lalu ubah opsi "Start" menjadi "On Click", "With Previous", atau "After Previous".
+
+POWERPOINT - ARTIKEL 5 - MEMBUAT DIAGRAM DENGAN SMARTART
+SmartArt mengubah poin teks biasa menjadi diagram visual profesional seperti alur proses, hierarki struktur organisasi, atau siklus. Buka tab "Insert" lalu klik "SmartArt", pilih kategori diagram yang sesuai (misalnya "Process" atau "Hierarchy"), lalu tekan OK. Ketik teks langsung pada kotak diagram atau melalui panel teks di sebelah kiri. Saat SmartArt dipilih, tab kontekstual "SmartArt Design" dan "Format" muncul di ribbon untuk mengganti palet warna dan gaya visual diagram.
+
+POWERPOINT - ARTIKEL 6 - MENYISIPKAN TABEL GRAFIK DAN GAMBAR
+Elemen visual ditambahkan melalui tab "Insert" di ribbon atas. Klik "Pictures" untuk memasukkan gambar dari komputer atau stok gambar, "Shapes" untuk menggambar bentuk geometri dan panah, "Table" untuk menyisipkan tabel dengan jumlah baris dan kolom tertentu, serta "Chart" untuk membuat grafik batang, garis, atau lingkaran yang datanya dapat disunting langsung lewat jendela Excel mini.
+
+POWERPOINT - ARTIKEL 7 - CATATAN PEMBICARA DAN PRESENTER VIEW
+Catatan pembicara (Speaker Notes) dapat ditulis di panel "Click to add notes" di bagian bawah area kerja slide, atau dibuka lewat tombol "Notes" di bilah status bawah. Untuk melihat catatan pribadi dan pratinjau slide berikutnya sementara audiens hanya melihat layar presentasi utama, aktifkan opsi "Use Presenter View" pada tab "Slide Show". Tekan tombol F5 untuk memulai presentasi dari awal, Shift+F5 dari slide saat ini, atau Alt+F5 untuk langsung menguji Presenter View.
+
+POWERPOINT - ARTIKEL 8 - MEREKAM PRESENTASI DAN EKSPOR KE VIDEO ATAU PDF
+PowerPoint dapat mengekspor slide menjadi berkas statis maupun video MP4. Untuk menyimpan sebagai PDF yang menjaga tata letak tetap rapi, buka menu "File" lalu "Export" dan pilih "Create PDF/XPS Document". Untuk membuat video presentasi, buka menu "File" lalu "Export" dan pilih "Create a Video", tentukan resolusi video (misalnya Full HD 1080p), pilih apakah menyertakan narasi dan waktu rekaman yang sudah dibuat di tab "Record", lalu klik "Create Video".
+
+POWERPOINT - ARTIKEL 9 - KOLABORASI DAN KOMENTAR REAL TIME
+Presentasi dapat disunting bersama-sama secara real-time apabila berkas disimpan di OneDrive atau SharePoint. Klik tombol "Share" di pojok kanan atas ribbon, masukkan alamat email rekan tim, pilih izin akses "Can edit" atau "Can view", lalu kirim undangan. Penanda berwarna akan menunjukkan slide mana yang sedang diedit kolaborator lain. Untuk berdiskusi tanpa mengubah isi slide, buka tab "Review" lalu klik "New Comment" guna menambahkan komentar atau menyebut rekan kerja dengan @mention.
+
+POWERPOINT - ARTIKEL 10 - PINTASAN KEYBOARD PENTING POWERPOINT
+Beberapa pintasan keyboard mempercepat pembuatan dan penyajian presentasi di PowerPoint. Tekan Ctrl+M untuk menambah slide baru, Ctrl+D untuk menduplikasi slide atau objek terpilih, dan Ctrl+G untuk mengelompokkan (Group) beberapa objek menjadi satu. Saat mode Slide Show berjalan, tekan F5 untuk mulai dari awal, Shift+F5 dari slide aktif, tombol B untuk menggelapkan layar sementara (Black screen), tombol W untuk layar putih, serta Esc untuk mengakhiri presentasi.

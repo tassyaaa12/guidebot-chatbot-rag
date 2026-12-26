@@ -1,0 +1,27 @@
+PANDUAN PENGGUNA APLIKASI FIGMA
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+FIGMA - ARTIKEL 1 - MEMAHAMI FRAME DAN KANVAS DESAIN
+Frame adalah wadah dasar di Figma yang berfungsi seperti artboard untuk menampung elemen desain antarmuka. Berbeda dengan Group biasa, Frame mendukung tata letak grid (Layout grid), aturan Auto Layout, dan pemotongan konten di luar batas (Clip content). Untuk membuat frame baru, tekan tombol F (atau A) pada keyboard lalu seret di kanvas, atau pilih ukuran preset perangkat (seperti Desktop, iPhone, atau Tablet) di panel sebelah kanan.
+
+FIGMA - ARTIKEL 2 - AUTO LAYOUT UNTUK DESAIN RESPONSIF
+Auto Layout adalah properti yang ditambahkan ke frame agar elemen di dalamnya otomatis menyesuaikan posisi dan ukuran saat isi teks berubah atau ukuran layar ditarik. Pilih frame atau elemen yang ingin ditata, lalu tekan Shift+A untuk menerapkan Auto Layout. Pada panel kanan, atur arah susunan (Horizontal atau Vertical), jarak antar elemen (Gap), jarak tepi dalam (Padding), perataan (Alignment), serta perilaku ukuran seperti "Fixed" atau "Fill container".
+
+FIGMA - ARTIKEL 3 - COMPONENTS DAN VARIANTS
+Component adalah elemen antarmuka yang dapat dipakai ulang berkali-kali (seperti tombol, kartu, atau ikon navigasi). Perubahan yang dilakukan pada Main Component otomatis diperbarui ke seluruh Instance turunannya. Untuk membuat component, pilih objek atau frame lalu tekan Ctrl+Alt+K (Windows) atau Cmd+Option+K (Mac). Beberapa component serupa dapat digabung menjadi satu Component Set memakai fitur "Combine as variants" di panel kanan, misalnya untuk membedakan varian tombol Default, Hover, dan Disabled.
+
+FIGMA - ARTIKEL 4 - STYLES DAN LAYOUT GRID
+Styles menyimpan konfigurasi warna, tipografi (Text style), efek bayangan, dan grid agar konsisten di seluruh halaman desain. Pilih elemen yang sudah diberi warna atau jenis huruf, klik ikon empat titik ("Styles") di panel kanan pada bagian Fill atau Text, lalu tekan "+" untuk menyimpannya sebagai style baru. Untuk membantu kerapian tata letak kolom, pilih frame lalu tambahkan "Layout grid" di panel kanan dengan tipe Grid, Columns, atau Rows.
+
+FIGMA - ARTIKEL 5 - MEMBUAT PROTOTYPE INTERAKTIF
+Prototyping menghubungkan antar-frame untuk mensimulasikan alur aplikasi dan animasi tanpa menulis kode. Buka tab "Prototype" di panel sebelah kanan (atau tekan Shift+E untuk berpindah antara tab Design dan Prototype). Arahkan kursor ke tombol atau frame pemicu, tarik titik lingkaran biru (+) ke frame tujuan, lalu atur pemicu interaksi (seperti "On tap" atau "While hovering") serta jenis animasi transisi (seperti "Instant", "Dissolve", atau "Smart Animate"). Klik tombol ikon Play ("Present") di pojok kanan atas untuk menguji prototype.
+
+FIGMA - ARTIKEL 6 - KOMENTAR DAN KOLABORASI TIM
+Figma mendukung pengeditan bersama secara real-time di browser maupun aplikasi desktop. Untuk mengundang rekan tim, klik tombol biru "Share" di pojok kanan atas, masukkan alamat email, lalu atur izin akses sebagai "Can view" atau "Can edit". Untuk memberi masukan langsung di area desain, tekan tombol C pada keyboard untuk mengaktifkan alat komentar, klik titik mana saja di kanvas, tulis catatan atau tandai rekan dengan @mention, dan klik "Resolve" bila revisi sudah selesai.
+
+FIGMA - ARTIKEL 7 - EKSPOR ASET DESAIN PNG SVG DAN PDF
+Elemen desain, ikon, atau seluruh frame dapat diekspor menjadi berkas gambar atau dokumen siap pakai. Pilih layer atau frame yang akan diekspor, gulir ke bagian paling bawah panel sebelah kanan, lalu klik "+" pada bagian "Export". Pilih format yang diinginkan seperti PNG, JPG, SVG (untuk vektor), atau PDF, atur skala resolusi (misalnya 1x, 2x, 3x), lalu tekan tombol "Export". Pintasan Ctrl+Shift+E membuka jendela ekspor massal sekaligus.
+
+FIGMA - ARTIKEL 8 - PINTASAN KEYBOARD PENTING FIGMA
+Menggunakan pintasan keyboard mempercepat alur kerja desain di Figma. Tekan V untuk Move tool, F untuk Frame, R untuk Rectangle, O untuk Ellipse, T untuk Text, dan C untuk Comment. Tekan Shift+1 untuk Zoom to Fit, Shift+2 untuk Zoom to Selection, Shift+A untuk Auto Layout, Ctrl+Alt+K untuk Create Component, serta Ctrl+\ (backslash) untuk menyembunyikan atau menampilkan antarmuka panel samping. Tekan Ctrl+P atau Ctrl+/ untuk membuka pencarian perintah cepat (Quick Actions).

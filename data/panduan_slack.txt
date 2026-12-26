@@ -19,3 +19,16 @@ Kotak pencarian di bagian atas Slack dapat menemukan pesan, berkas, dan channel 
 
 SLACK - ARTIKEL 6 - PENGINGAT PESAN ATAU REMINDERS
 Pengguna dapat menandai pesan atau berkas penting di Slack agar diingatkan kembali di waktu yang ditentukan. Arahkan kursor ke pesan yang diinginkan, klik ikon titik tiga ("More actions"), lalu pilih "Remind me about this". Pilih jeda waktu yang tersedia seperti dalam 20 menit, 1 jam, besok pagi, atau pilih waktu kustom sesuai kebutuhan. Slackbot akan mengirimkan notifikasi pengingat tepat pada waktu yang dipilih.
+
+
+SLACK - ARTIKEL 7 - WORKFLOW BUILDER UNTUK OTOMATISASI TANPA KODE
+Workflow Builder memungkinkan pengguna mengotomatiskan tugas rutin di Slack tanpa menulis kode pemrograman. Pilih pemicu ("Triggers") seperti ketika anggota baru bergabung ke channel, saat tombol diklik, atau berdasarkan jadwal tertentu, lalu tambahkan langkah lanjutan ("Steps") seperti mengirim pesan sambutan otomatis, menampilkan formulir pengumpulan data, atau meneruskan respons ke channel maupun Slack Canvas.
+
+SLACK - ARTIKEL 8 - SLACK CANVASES DAN LISTS
+Slack Canvases adalah ruang dokumen bawaan di dalam Slack untuk mencatat ringkasan proyek, menanamkan tautan, serta berkolaborasi menyunting catatan tim secara langsung di samping percakapan channel. Sementara itu, Slack Lists berfungsi sebagai pelacak tugas terstruktur untuk mencatat daftar pekerjaan, menetapkan penanggung jawab, memantau status progres, dan membahas detail setiap item melalui thread pendamping.
+
+SLACK - ARTIKEL 9 - MENGATUR STATUS DAN NOTIFIKASI
+Pengguna dapat menampilkan status aktivitas terkini (seperti "In a meeting", "Working remotely", atau "On vacation") dengan mengeklik foto profil di kiri bawah lalu memilih "Update your status" (atau tekan Ctrl+Shift+Y). Untuk menghindari gangguan saat fokus bekerja, klik foto profil lalu pilih "Pause notifications" guna mengaktifkan mode Do Not Disturb (DND) selama durasi tertentu. Pengaturan suara dan preferensi notifikasi per channel juga dapat diubah dari ikon profil lalu "Preferences".
+
+SLACK - ARTIKEL 10 - APLIKASI INTEGRASI DAN PINTASAN KEYBOARD
+Slack Marketplace menyediakan ribuan integrasi aplikasi pihak ketiga seperti Google Drive, Zoom, Trello, Jira, dan GitHub agar notifikasi serta tindakan lintas aplikasi berjalan langsung di dalam channel. Untuk navigasi cepat, tekan Ctrl+K (atau Cmd+K di Mac) guna membuka Quick Switcher untuk melompat antar channel dan DM, Ctrl+N untuk menulis pesan baru, Ctrl+Shift+H untuk memulai Huddle, dan Ctrl+/ untuk melihat seluruh daftar pintasan keyboard Slack.
