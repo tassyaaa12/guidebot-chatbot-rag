@@ -1,0 +1,12 @@
+PANDUAN PENGGUNA APLIKASI CHATGPT
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+CHATGPT - ARTIKEL 1 - MENULIS PROMPT EFEKTIF DAN MEMILIH MODEL
+ChatGPT (chatgpt.com) adalah asisten kecerdasan buatan percakapan buatan OpenAI untuk membantu penulisan, ringkasan, analisis data, pengkodean, dan brainstorming. Untuk mendapatkan jawaban paling akurat, tulis prompt yang jelas dengan menyertakan peran, konteks, format keluaran yang diinginkan (misalnya tabel, poin, atau JSON), serta batasan panjangnya. Di pojok kiri atas jendela obrolan, pengguna dapat memilih model yang sesuai kebutuhan (seperti model cepat untuk tugas harian atau model penalaran untuk logika dan pemrograman kompleks), serta menyunting atau mengulang respons ("Regenerate") bila hasil belum sesuai.
+
+CHATGPT - ARTIKEL 2 - MENGUNGGAH FILE ANALISIS DATA DAN CANVAS
+Dengan mengeklik ikon klip atau "+" di kotak pesan, pengguna dapat mengunggah dokumen PDF, gambar tangkapan layar, atau berkas spreadsheet CSV/Excel untuk langsung dirangkum, diekstrak tabelnya, atau dibuatkan grafik analisis Python secara otomatis. Untuk menyunting artikel panjang atau kode program secara kolaboratif tanpa menumpuk salinan di chat, gunakan fitur "Canvas" (ketik atau pilih dari menu alat) yang membuka dokumen di panel samping kanan agar Anda bisa menyorot paragraf tertentu dan meminta perbaikan langsung pada bagian tersebut.
+
+CHATGPT - ARTIKEL 3 - CUSTOM INSTRUCTIONS MEMORY DAN CUSTOM GPTS
+Agar tidak perlu mengulang preferensi yang sama di setiap obrolan baru (misalnya "Selalu jawab dalam bahasa Indonesia formal" atau latar belakang profesi Anda), buka ikon profil di pojok kanan atas -> "Customize ChatGPT" untuk mengisi "Custom Instructions". Di menu "Settings" -> "Personalization", fitur "Memory" memungkinkan ChatGPT mengingat fakta penting di berbagai sesi obrolan. Selain itu, melalui menu "Explore GPTs", pengguna dapat memakai ribuan asisten khusus buatan komunitas maupun membuat "Custom GPT" sendiri lengkap dengan dokumen referensi unggahan.

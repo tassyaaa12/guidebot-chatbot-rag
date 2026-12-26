@@ -1,0 +1,18 @@
+PANDUAN PENGGUNA APLIKASI FRESHDESK
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+FRESHDESK - ARTIKEL 1 - MENGELOLA TIKET SUPPORT INBOX DAN STATUS
+Freshdesk adalah perangkat lunak Helpdesk dari Freshworks untuk melacak dan menyelesaikan pertanyaan pelanggan dari email, portal web, telepon, dan media sosial dalam satu tempat. Setiap permintaan masuk otomatis menjadi "Ticket" di menu "Tickets" dengan nomor ID unik, tingkat prioritas (Low, Medium, High, Urgent), dan status (Open, Pending, Resolved, Closed). Agen dapat menggunakan filter di panel kanan atau tampilan "Ticket Views" untuk melihat tiket belum ditugaskan ("Unassigned") maupun tiket milik sendiri, lalu membalas lewat "Reply", berdiskusi internal lewat "Add note", atau meneruskan ke vendor lewat "Forward".
+
+FRESHDESK - ARTIKEL 2 - CANNED RESPONSES DAN OTOMATISASI TICKET RULES
+Untuk mempercepat balasan atas pertanyaan umum seperti cara pelacakan resi atau reset akun, agen dapat menekan tombol "Canned responses" di bagian bawah editor balasan untuk menyisipkan templat jawaban lengkap dengan placeholder dinamis nama pelanggan. Di menu "Admin" -> "Workflows" -> "Automations", administrator dapat membuat aturan otomatis pada tiga tahap: "Ticket creation" (otomatis menugaskan tiket baru ke grup Billing jika subjek berisi kata "Faktur"), "Time triggers" (mengirim pengingat jika tiket belum dibalas), dan "Ticket updates".
+
+FRESHDESK - ARTIKEL 3 - SLA POLICIES BUSINESS HOURS DAN ESCALATION
+Agar pelanggan selalu menerima balasan sesuai standar waktu layanan, buka "Admin" -> "Workflows" -> "SLA Policies" untuk menentukan batas waktu "First Response" dan "Resolution" berdasarkan tingkat prioritas tiket serta kalender "Business Hours" (jam kerja resmi kantor dan hari libur). Jika sebuah tiket mendekati atau melewati batas waktu SLA, Freshdesk otomatis menandai tiket tersebut sebagai "Overdue" dan menjalankan aturan eskalasi untuk memberi tahu manajer atau supervisor.
+
+FRESHDESK - ARTIKEL 4 - KNOWLEDGE BASE PORTAL MANDIRI DAN FORUMS
+Freshdesk menyediakan portal dukungan mandiri di menu "Solutions" tempat tim menulis artikel panduan dan FAQ yang dikelompokkan dalam "Categories" dan "Folders" (lengkap dengan pengaturan visibilitas untuk semua pengunjung atau khusus pelanggan login). Saat pelanggan mengetik judul tiket baru di portal web, Freshdesk otomatis menyarankan artikel Solutions yang relevan agar masalah bisa langsung teratasi tanpa menunggu agen.
+
+FRESHDESK - ARTIKEL 5 - ANALYTICS REPORTS DAN SURVEI KEPUASAN CSAT
+Menu "Analytics" di sidebar kiri menyediakan laporan bawaan dan laporan kustom untuk memantau tren volume tiket harian, kategori masalah terbanyak, kepatuhan SLA tim, serta kinerja penyelesaian per agen atau per grup. Untuk mengumpulkan umpan balik pelanggan secara otomatis setiap kali tiket diselesaikan, aktifkan "Customer Satisfaction" (CSAT) di menu Admin -> Workflows -> Satisfaction Surveys agar tautan penilaian singkat ikut terkirim pada balasan penutupan tiket.

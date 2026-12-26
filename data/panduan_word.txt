@@ -37,3 +37,16 @@ Pencarian teks dilakukan dengan pintasan Ctrl+F yang membuka panel "Navigation",
 
 WORD - ARTIKEL 12 - MENYIMPAN PDF PROTEKSI DAN RIWAYAT VERSI
 Dokumen disimpan sebagai PDF melalui menu "File" lalu "Export" atau "Save As" lalu memilih tipe berkas "PDF". Tombol "Create PDF Document" memulai proses, dan opsi "Publish what" menentukan apakah isi dokumen saja atau markup perubahan yang ikut. Proteksi dokumen diatur melalui menu "File" lalu "Info" lalu "Protect Document" dengan pilihan "Encrypt with Password" atau "Restrict Editing". Opsi "Mark as Final" mencegah perubahan tidak sengaja dan "Stop Protection" menghapus kunci proteksi. Menu "Version History" menyimpan salinan otomatis dokumen yang dapat dipulihkan lewat tombol "Restore".
+
+
+WORD - ARTIKEL 13 - MAIL MERGE UNTUK SURAT DAN SERTIFIKAT MASSAL
+Fitur "Mail Merge" di Microsoft Word memungkinkan pembuatan ratusan surat undangan, label alamat, atau sertifikat yang dipersonalisasi secara otomatis dari satu dokumen templat dan satu daftar data di Excel. Buka tab "Mailings" -> "Start Mail Merge" -> pilih "Letters" atau "Email Messages", lalu klik "Select Recipients" -> "Use an Existing List" untuk memilih file Excel berisi kolom Nama, Alamat, atau Nomor Sertifikat. Klik "Insert Merge Field" di posisi teks yang ingin diisi otomatis, periksa hasilnya dengan "Preview Results", lalu klik "Finish & Merge" untuk mencetak atau menyimpan dokumen individual.
+
+WORD - ARTIKEL 14 - TRACK CHANGES DAN COMPARE DOCUMENTS
+Saat meninjau naskah bersama editor atau dosen pembimbing, aktifkan "Track Changes" di tab "Review" (pintasan Ctrl+Shift+E) agar setiap penambahan kata, penghapusan, dan perubahan format tercatat dengan warna khusus beserta nama penyuntingnya. Penulis utama dapat memeriksa satu per satu revisi tersebut memakai tombol "Previous" / "Next" lalu menekan "Accept" untuk menerima atau "Reject" untuk menolak, serta menambah catatan pinggir lewat "New Comment". Jika memiliki dua file terpisah tanpa Track Changes, buka tab "Review" -> "Compare" untuk membandingkan perbedaan kedua dokumen secara otomatis.
+
+WORD - ARTIKEL 15 - DAFTAR ISI OTOMATIS DAN CAPTION GAMBAR TABEL
+Agar daftar isi dokumen panjang selalu akurat sesuai nomor halaman terkini, terapkan gaya "Heading 1", "Heading 2", dan "Heading 3" dari tab "Home" -> "Styles" pada seluruh judul bab dan subbab. Letakkan kursor di halaman daftar isi, buka tab "References" -> "Table of Contents", lalu pilih gaya otomatis; bila halaman berubah, cukup klik "Update Table" -> "Update entire table". Untuk membuat Daftar Gambar atau Daftar Tabel otomatis, klik kanan gambar/tabel -> "Insert Caption", lalu buka tab "References" -> "Insert Table of Figures".
+
+WORD - ARTIKEL 16 - SECTION BREAKS PENOMORAN HALAMAN BERBEDA DAN WATERMARK
+Pada penulisan skripsi atau laporan resmi yang membutuhkan nomor halaman Romawi (i, ii) di bagian kata pengantar dan angka Latin (1, 2) di Bab 1, gunakan "Section Breaks" melalui tab "Layout" -> "Breaks" -> "Next Page" di akhir kata pengantar. Klik dua kali footer di bagian Bab 1, matikan tombol "Link to Previous" pada tab "Header & Footer", lalu atur "Page Number" -> "Format Page Numbers" agar dimulai dari angka 1. Untuk menandai dokumen rahasia atau draf, buka tab "Design" -> "Watermark" untuk menyisipkan tulisan transparan di belakang teks.

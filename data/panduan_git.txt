@@ -1,0 +1,27 @@
+PANDUAN PENGGUNA APLIKASI GIT
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GIT - ARTIKEL 1 - INISIALISASI REPOSITORI DAN KONFIGURASI AWAL
+Git adalah sistem kontrol versi terdistribusi untuk melacak setiap perubahan kode secara aman. Sebelum mulai membuat commit pertama di komputer baru, atur identitas nama dan email Anda menggunakan perintah `git config --global user.name "Nama Anda"` dan `git config --global user.email "email@anda.com"`. Untuk memulai repositori Git baru di folder proyek yang sudah ada, buka terminal di folder tersebut lalu jalankan `git init`, atau salin proyek yang sudah ada di server GitHub dengan perintah `git clone <url-repositori>` yang otomatis mengunduh seluruh riwayat commit dan mengatur remote `origin`.
+
+GIT - ARTIKEL 2 - SIKLUS WORKFLOW ADD STATUS DAN COMMIT
+Alur kerja harian di Git berputar pada tiga area utama: Working Directory (berkas lokal), Staging Area (daftar perubahan siap simpan), dan Repository (riwayat commit). Jalankan `git status` kapan saja untuk melihat berkas mana yang baru dibuat, diubah, atau sudah masuk staging, dan jalankan `git diff` untuk melihat rincian baris yang berubah. Tambahkan berkas ke Staging Area dengan `git add <nama-file>` atau `git add .` untuk semua perubahan, lalu simpan permanen ke riwayat proyek dengan `git commit -m "pesan commit yang jelas"` agar setiap tonggak perubahan terdokumentasi rapi.
+
+GIT - ARTIKEL 3 - BEKERJA DENGAN BRANCH DAN MERGE
+Branch memungkinkan pengembangan fitur baru atau perbaikan bug secara terisolasi tanpa mengganggu kestabilan kode utama (`main`). Jalankan `git branch` untuk melihat daftar branch lokal, `git checkout -b nama-fitur` (atau `git switch -c nama-fitur` di Git versi modern) untuk membuat sekaligus berpindah ke branch baru. Setelah pekerjaan di branch fitur selesai dan di-commit, kembali ke branch utama dengan `git switch main` lalu gabungkan perubahan menggunakan `git merge nama-fitur`. Jika branch fitur sudah tidak dibutuhkan, hapus dengan `git branch -d nama-fitur`.
+
+GIT - ARTIKEL 4 - REMOTE PUSH PULL DAN FETCH
+Untuk berkolaborasi dengan tim melalui server seperti GitHub atau GitLab, Git memakai konsep "remote". Periksa tautan remote yang terhubung dengan `git remote -v`. Setelah membuat commit lokal, kirimkan perubahan ke server memakai `git push origin nama-branch` (atau `git push -u origin nama-branch` pada push pertama). Untuk mengambil pembaruan terbaru dari rekan tim di server, gunakan `git fetch` (mengunduh riwayat tanpa mengubah berkas lokal) atau `git pull` (mengunduh sekaligus langsung menggabungkan ke branch aktif Anda).
+
+GIT - ARTIKEL 5 - MENYIMPAN SEMENTARA DENGAN GIT STASH
+Terkadang Anda sedang mengerjakan fitur setengah jadi tetapi harus segera berpindah branch untuk memperbaiki bug mendesak tanpa ingin membuat commit berantakan. Gunakan perintah `git stash` untuk menyimpan seluruh perubahan belum di-commit ke tumpukan sementara dan mengembalikan working directory ke kondisi bersih. Setelah selesai di branch lain dan kembali ke branch awal, jalankan `git stash pop` untuk menerapkan kembali perubahan yang disimpan tadi sekaligus menghapusnya dari daftar stash, atau `git stash list` untuk melihat seluruh stash tersimpan.
+
+GIT - ARTIKEL 6 - MEMBATALKAN PERUBAHAN RESTORE RESET DAN REVERT
+Git menyediakan beberapa cara aman untuk membatalkan kesalahan sesuai tahapnya. Jika baru mengubah berkas di Working Directory dan belum di-stage, kembalikan ke kondisi commit terakhir dengan `git restore <nama-file>`. Jika sudah terlanjur menjalankan `git add`, keluarkan dari Staging Area dengan `git restore --staged <nama-file>`. Untuk membatalkan commit lokal yang belum di-push, gunakan `git reset --soft HEAD~1` (mengembalikan ke staging) atau `--hard` (menghapus perubahan). Namun, bila commit salah sudah di-push ke branch bersama, selalu gunakan `git revert <hash-commit>` agar membuat commit baru pembalik tanpa merusak riwayat tim.
+
+GIT - ARTIKEL 7 - MELIHAT RIWAYAT COMMIT DENGAN GIT LOG DAN GITIGNORE
+Untuk meninjau sejarah perkembangan proyek, jalankan `git log` atau versi ringkas satu baris yang lebih mudah dibaca dengan `git log --oneline --graph --all`. Guna mencegah berkas rahasia (`.env`), folder dependensi (`node_modules/`, `.venv/`), atau hasil kompilasi masuk ke repositori, buatlah berkas teks bernama `.gitignore` di folder utama proyek dan tuliskan pola nama berkas atau folder yang harus diabaikan Git di tiap barisnya sebelum menjalankan `git add .`.
+
+GIT - ARTIKEL 8 - MENYELESAIKAN MERGE CONFLICT DAN REBASE
+Konflik penggabungan ("Merge conflict") muncul ketika dua branch mengubah baris yang sama pada berkas yang sama. Saat `git merge` berhenti dan melaporkan `CONFLICT`, buka berkas terkait di editor, cari penanda `<<<<<<< HEAD`, `=======`, dan `>>>>>>> branch-lain`, pilih atau gabungkan kode yang benar sambil menghapus ketiga penanda tersebut, lalu jalankan `git add <file>` dan `git commit` untuk menyelesaikan merge. Selain merge, perintah `git rebase main` di dalam branch fitur dapat dipakai untuk memindahkan pangkal branch ke ujung terbaru `main` agar riwayat commit tetap lurus tanpa commit penggabungan.

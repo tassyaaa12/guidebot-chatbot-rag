@@ -1,0 +1,18 @@
+PANDUAN PENGGUNA APLIKASI META BUSINESS SUITE
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+META BUSINESS SUITE - ARTIKEL 1 - MENGHUBUNGKAN FACEBOOK PAGE DAN INSTAGRAM
+Meta Business Suite (business.facebook.com) adalah dasbor resmi gratis dari Meta untuk mengelola Halaman Facebook dan akun Bisnis/Kreator Instagram secara bersamaan dalam satu tempat. Setelah login dengan akun Facebook pengelola, buka menu "Settings" -> "Business assets" (atau tautan akun di beranda) untuk menghubungkan Facebook Page dan akun Instagram profesional Anda agar seluruh postingan, komentar, pesan masuk, dan iklan dapat dikelola terpusat tanpa berganti aplikasi.
+
+META BUSINESS SUITE - ARTIKEL 2 - MEMBUAT MENJADWALKAN POSTINGAN REELS DAN STORIES
+Klik tombol biru "Create post" (atau "Create reel" / "Create story") di beranda atau menu "Content" untuk menerbitkan konten ke Facebook dan Instagram sekaligus dalam satu kali kerja. Unggah foto atau video, tulis caption (Anda dapat mengklik "Customize post for Facebook and Instagram" untuk menyesuaikan tagar atau tautan berbeda di tiap platform), lalu tekan "Publish" sekarang atau pilih "Schedule" dan klik "Active times" guna melihat rekomendasi jam tayang saat pengikut paling aktif online. Seluruh jadwal konten terlihat rapi dalam tampilan kalender mingguan/bulanan di menu "Planner".
+
+META BUSINESS SUITE - ARTIKEL 3 - MENGELOLA KOTAK MASUK TERPADU INBOX
+Menu "Inbox" di sidebar kiri mengumpulkan seluruh pesan pribadi Facebook Messenger, Instagram Direct Messages (DM), serta komentar di postingan Facebook dan Instagram ke dalam satu layar terpadu. Tim admin toko online dapat membalas seluruh pesan pelanggan dari komputer dengan cepat, menyaring pesan yang belum dibaca ("Unread"), menandai percakapan sebagai "Done" atau "Follow up", serta mengatur pesan otomatis ("Automations") seperti Instant Reply, Away Message, dan FAQ otomatis ketika pelanggan mengirim DM pertama kali.
+
+META BUSINESS SUITE - ARTIKEL 4 - INSIGHTS ANALITIK JANGKAUAN DAN AUDIENS
+Menu "Insights" di sidebar kiri menyajikan laporan kinerja organik maupun iklan berbayar di kedua platform, meliputi metrik Reach (jumlah akun unik yang melihat konten), Content interactions (like, komentar, bagikan, simpan), serta pertumbuhan pengikut baru. Pada bagian "Audience", pemilik bisnis dapat melihat demografi pengikut berdasarkan rentang usia, jenis kelamin, kota, dan negara teratas untuk membantu menentukan bahasa dan topik konten yang paling tepat sasaran.
+
+META BUSINESS SUITE - ARTIKEL 5 - MENGELOLA IZIN TIM DAN ADS MANAGER
+Agar admin media sosial atau agensi dapat membantu mengelola konten tanpa meminta kata sandi akun pribadi pemilik bisnis, buka "Settings" -> "People" lalu klik "Invite people" untuk memberikan akses terbatas pada aset Page atau Instagram tertentu. Di menu "All tools", pengguna juga dapat langsung membuka "Ads Manager" untuk membuat kampanye iklan tertarget, mengelola "Commerce Manager" untuk katalog toko, dan melihat tagihan pembayaran iklan di "Billing & payments".

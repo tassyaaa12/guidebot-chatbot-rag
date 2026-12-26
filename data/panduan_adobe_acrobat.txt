@@ -1,0 +1,18 @@
+PANDUAN PENGGUNA APLIKASI ADOBE ACROBAT
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+ADOBE ACROBAT - ARTIKEL 1 - MEMBACA MEMBERI KOMENTAR DAN ANOTASI PDF
+Adobe Acrobat (dan Acrobat Reader gratis) adalah aplikasi standar untuk membuka, meninjau, dan mengelola dokumen berformat PDF. Saat membaca dokumen panjang, gunakan panel navigasi kiri untuk membuka "Bookmarks" (daftar isi) atau "Page Thumbnails". Untuk meninjau naskah bersama tim tanpa mengubah teks asli, pilih alat "Comment" (ikon balon bicara) guna menyorot kalimat penting ("Highlight"), menggarisbawahi ("Underline"), mencoret ("Strikethrough"), atau menempelkan catatan tempel ("Sticky Note") lengkap dengan balasan berutas.
+
+ADOBE ACROBAT - ARTIKEL 2 - MENGGABUNGKAN MEMISAHKAN DAN MENATA HALAMAN PDF
+Pada versi Acrobat Pro (atau alat daring Acrobat), menu "Organize Pages" memudahkan pengelolaan struktur halaman dokumen PDF secara visual. Pengguna dapat memutar halaman yang miring ("Rotate"), menghapus halaman kosong, menyeret thumbnail untuk mengubah urutan halaman, menyisipkan halaman dari file PDF lain ("Insert"), serta memecah satu PDF besar menjadi beberapa dokumen terpisah ("Split") per sejumlah halaman atau per bookmark. Untuk menyatukan beberapa berkas Word, gambar JPG, dan PDF menjadi satu PDF utuh, gunakan alat "Combine Files".
+
+ADOBE ACROBAT - ARTIKEL 3 - MENGEDIT TEKS GAMBAR DAN OCR SCAN PDF
+Dengan fitur "Edit PDF" di Acrobat Pro, pengguna dapat mengklik langsung paragraf teks atau gambar di dalam dokumen PDF untuk memperbaiki salah ketik, mengganti jenis huruf, memindahkan posisi gambar, atau menambahkan header/footer dan nomor halaman baru. Apabila dokumen PDF berasal dari hasil pemindai (scanner) atau foto kamera sehingga teksnya tidak bisa diblok atau dicari, jalankan alat "Scan & OCR" -> "Recognize Text" agar Acrobat mengenali seluruh huruf di dalam gambar dan mengubahnya menjadi PDF yang teksnya dapat disalin dan dicari.
+
+ADOBE ACROBAT - ARTIKEL 4 - FILL SIGN DAN TANDA TANGAN ELEKTRONIK
+Ketika menerima formulir kontrak atau surat perjanjian PDF yang perlu diisi dan ditandatangani tanpa mencetak kertas, buka alat "Fill & Sign" (tersedia gratis di Acrobat Reader maupun Acrobat Pro). Klik di kolom kosong mana saja pada dokumen untuk mengetik teks, membubuhkan tanda centang, lalu klik "Sign yourself" -> "Add Signature" untuk menggambar tanda tangan dengan mouse/touchpad atau mengunggah foto tanda tangan, kemudian letakkan di atas kolom tanda tangan. Pada Acrobat Pro, fitur "Request e-signatures" memungkinkan pengiriman dokumen ke beberapa pihak untuk ditandatangani berurutan via email.
+
+ADOBE ACROBAT - ARTIKEL 5 - KOMPRESI UKURAN PDF PROTEKSI SANDI DAN EKSPOR
+Jika berkas PDF terlalu besar untuk dikirim lewat lampiran email atau diunggah ke portal pendaftaran, gunakan menu "File" -> "Compress a PDF" ("Reduce File Size") untuk mengecilkan ukuran gambar di dalamnya tanpa merusak keterbacaan teks. Untuk dokumen rahasia, buka alat "Protect a PDF" guna memasang kata sandi pembuka dokumen atau membatasi izin pencetakan dan penyalinan teks, serta gunakan "Export PDF" untuk mengonversi PDF kembali menjadi dokumen Microsoft Word (`.docx`), Excel (`.xlsx`), atau PowerPoint (`.pptx`).

@@ -1,0 +1,22 @@
+PANDUAN PENGGUNA APLIKASI GOOGLE TAG MANAGER
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GOOGLE TAG MANAGER - ARTIKEL 1 - MEMAHAMI CONTAINER TAGS TRIGGERS DAN VARIABLES
+Google Tag Manager (GTM) di tagmanager.google.com memungkinkan tim pemasaran dan analis memasang serta mengelola skrip pelacakan (seperti Google Analytics 4, Google Ads, dan Meta Pixel) di situs web tanpa harus meminta developer mengubah kode situs setiap saat. Setelah membuat "Account" dan "Container" (bertipe Web), pasang dua cuplikan kode GTM sekali saja ke dalam template `<head>` dan `<body>` situs web Anda. Di dalam GTM terdapat tiga konsep inti: "Tags" (kode apa yang dijalankan, misal GA4 Event), "Triggers" (kapan tag itu berjalan, misal saat tombol diklik), dan "Variables" (nilai dinamis seperti URL halaman atau teks tombol).
+
+GOOGLE TAG MANAGER - ARTIKEL 2 - MEMBUAT TAG GA4 DAN TRIGGER KLIK FORMULIR
+Untuk memasang Google Analytics 4 lewat GTM, buka menu "Tags" -> "New", pilih Tag Configuration -> "Google Analytics" -> "Google Tag", masukkan Measurement ID `G-XXXXXXXXXX`, lalu pilih Trigger bawaan "Initialization - All Pages" agar tag aktif di setiap halaman. Untuk melacak interaksi spesifik seperti klik tombol "Daftar Sekarang" atau pengiriman formulir, aktifkan terlebih dahulu Built-In Variables klik di menu "Variables" -> "Configure", lalu buat Trigger baru bertipe "Click - All Elements" atau "Form Submission" dengan syarat kondisi `Click Text equals Daftar Sekarang` atau `Page URL contains /terima-kasih`.
+
+GOOGLE TAG MANAGER - ARTIKEL 3 - PREVIEW MODE DEBUGGER DAN PUBLISH VERSION
+Sebelum menayangkan perubahan tag ke pengunjung situs yang sesungguhnya, selalu klik tombol "Preview" di pojok kanan atas GTM untuk membuka "Tag Assistant". Masukkan URL situs Anda; jendela baru akan terbuka dan menampilkan panel debug terperinci di setiap klik atau perpindahan halaman ("Tags Fired" vs "Tags Not Fired") agar Anda bisa memastikan pemicu berjalan akurat. Setelah seluruh tag teruji benar, kembali ke GTM lalu klik tombol biru "Submit" -> beri nama versi dan catatan perubahan -> klik "Publish" untuk menerapkan secara langsung.
+
+
+GOOGLE TAG MANAGER - ARTIKEL 4 - DATA LAYER DAN PELACAKAN ECOMMERCE
+Untuk melacak peristiwa bisnis yang kaya data - seperti nilai transaksi belanja, ID produk, atau status login pengguna - jangan hanya mengandalkan pembacaan teks elemen HTML yang mudah berubah saat desain diedit. Minta pengembang mendorong objek terstruktur ke `window.dataLayer.push({ event: 'purchase', value: 250000, currency: 'IDR' })`. Di dalam GTM, buatlah "Data Layer Variable" untuk menangkap nilai `value` dan `currency`, serta Trigger bertipe "Custom Event" bernama `purchase`, lalu kirimkan data tersebut dengan rapi ke Tag GA4 Purchase atau Google Ads Conversion.
+
+GOOGLE TAG MANAGER - ARTIKEL 5 - WORKSPACES ENVIRONMENTS DAN KONVERSI ADS
+Ketika beberapa analis atau agensi bekerja di kontainer GTM yang sama, gunakan fitur "Workspaces" di pojok kiri atas untuk membuat ruang kerja terpisah guna menghindari bentrok penyuntingan tag sebelum siap digabung dan diterbitkan. Untuk melacak efektivitas iklan berbayar, tambahkan Tag "Conversion Linker" (berjalan di All Pages) serta Tag "Google Ads Conversion Tracking" dengan Conversion ID dan Label dari akun Google Ads Anda.
+
+GOOGLE TAG MANAGER - ARTIKEL 6 - CONSENT MODE DAN KEAMANAN KONTAINER
+Untuk mematuhi regulasi privasi data pengguna seperti GDPR, GTM mendukung "Consent Mode" (melalui menu Admin -> Container Settings -> Enable consent overview) yang mengintegrasikan spanduk persetujuan cookie (CMP) sehingga Tag analitik dan iklan otomatis menyesuaikan perilaku pencatatannya berdasarkan izin pengguna. Dari sisi akses, buka "Admin" -> "User Management" untuk memberi izin Read, Edit, Approve, atau Publish hanya kepada anggota tim yang berwenang.

@@ -1,0 +1,34 @@
+PANDUAN PENGGUNA APLIKASI SHOPIFY
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+SHOPIFY - ARTIKEL 1 - MENAMBAH PRODUK KOLEKSI DAN INVENTARIS
+Shopify adalah platform e-commerce lengkap untuk membangun dan mengelola toko daring. Dari panel Shopify Admin, buka menu "Products" -> "Add product" untuk memasukkan judul produk, deskripsi, foto/video produk di bagian "Media", harga jual dan harga coret ("Compare-at price"), SKU, serta jumlah stok ("Inventory"). Jika produk memiliki pilihan ukuran atau warna, gulir ke bagian "Variants" untuk menambahkan opsi seperti Size (S, M, L) dan Color beserta stok masing-masing. Agar pembeli mudah menelusuri toko, kelompokkan produk ke dalam kategori melalui menu "Products" -> "Collections" baik secara manual maupun otomatis berdasarkan tag atau harga.
+
+SHOPIFY - ARTIKEL 2 - MENYESUAIKAN TEMA TOKO ONLINE STORE
+Tampilan depan toko online diatur melalui menu "Online Store" -> "Themes". Shopify menyediakan berbagai tema gratis responsif (seperti Dawn) serta Shopify Theme Store untuk tema berbayar. Klik tombol "Customize" pada tema aktif untuk membuka Theme Editor visual: pengguna dapat menyusun ulang bagian halaman beranda (Slideshow, Featured collection, Image with text, Newsletter), mengunggah logo merek, serta mengatur palet warna dan tipografi di "Theme settings". Menu navigasi utama header dan footer diatur melalui menu "Online Store" -> "Navigation" (atau "Content" -> "Menus").
+
+SHOPIFY - ARTIKEL 3 - MEMPROSES PESANAN ORDERS DAN FULFILLMENT
+Setiap transaksi pembelian pelanggan langsung masuk ke menu "Orders" di Shopify Admin dengan status pembayaran ("Paid" / "Pending") dan status pengiriman ("Unfulfilled" / "Fulfilled"). Klik nomor pesanan untuk memeriksa rincian barang, alamat pengiriman pelanggan, serta pemeriksaan risiko penipuan. Setelah barang dikemas dan dikirim melalui kurir, klik tombol "Fulfill items", masukkan nomor resi pelacakan ("Tracking number") beserta nama ekspedisi pengiriman, lalu simpan agar Shopify otomatis mengirimkan email notifikasi resi kepada pembeli.
+
+SHOPIFY - ARTIKEL 4 - MENGATUR DISKON PEMBAYARAN DAN ONGKOS KIRIM
+Untuk menarik pembeli, buka menu "Discounts" -> "Create discount" guna membuat kode promo persentase, potongan nominal tetap, gratis ongkos kirim, atau promo beli X gratis Y lengkap dengan masa berlaku dan batas pemakaian. Pengaturan metode pembayaran pelanggan (kartu kredit, dompet digital, atau transfer bank manual/COD) dikonfigurasi melalui "Settings" -> "Payments". Sementara itu, tarif ongkos kirim berdasarkan wilayah tujuan, berat paket, atau gratis ongkir di atas nominal belanja tertentu diatur melalui "Settings" -> "Shipping and delivery".
+
+SHOPIFY - ARTIKEL 5 - ANALITIK LAPORAN DAN SHOPIFY APP STORE
+Menu "Analytics" di sidebar kiri menyajikan dasbor kinerja toko secara real-time, termasuk total penjualan kotor/bersih, jumlah sesi kunjungan, tingkat konversi keranjang ke pembayaran, nilai rata-rata pesanan (Average Order Value), serta produk terlaris. Untuk menambah fitur khusus seperti ulasan produk, program loyalitas poin, chat WhatsApp, atau sinkronisasi akuntansi, buka menu "Apps" untuk mencari dan memasang ribuan aplikasi terverifikasi dari Shopify App Store.
+
+
+SHOPIFY - ARTIKEL 6 - MENGELOLA PELANGGAN SEGMEN DAN GIFT CARDS
+Seluruh pembeli dan pelanggan yang mendaftar atau berlangganan newsletter otomatis tercatat di menu "Customers" pada Shopify Admin. Klik nama pelanggan untuk melihat total belanja seumur hidup, riwayat pesanan, serta catatan internal tim layanan pelanggan. Dengan fitur "Segments", pemilik toko dapat membuat filter kelompok pelanggan (misalnya pelanggan yang sudah belanja lebih dari tiga kali atau belum belanja dalam 90 hari) untuk dikirimi kampanye email promo tertarget melalui Shopify Email. Selain itu, menu "Products" -> "Gift cards" memungkinkan penjualan voucher hadiah digital.
+
+SHOPIFY - ARTIKEL 7 - MENGATUR DOMAIN KUSTOM DAN SERTIFIKAT SSL
+Saat pertama kali dibuat, toko Shopify memakai alamat bawaan `namatoko.myshopify.com`. Untuk menggunakan merek domain sendiri (seperti `namatoko.com`), buka "Settings" -> "Domains", lalu pilih "Buy new domain" langsung lewat Shopify atau "Connect existing domain" bila domain sudah dibeli dari registrar eksternal dengan mengikuti panduan penambahan record DNS `A` dan `CNAME` otomatis. Shopify secara otomatis menyediakan sertifikat SSL (HTTPS) gratis untuk menjaga keamanan transaksi pembayaran di checkout.
+
+SHOPIFY - ARTIKEL 8 - PENGEMBALIAN BARANG REFUNDS DAN DRAFT ORDERS
+Ketika pelanggan membatalkan pesanan atau mengembalikan barang yang sudah dibayar, buka pesanan terkait di menu "Orders" lalu klik "Refund" (untuk mengembalikan dana penuh atau sebagian) atau "Return" untuk mencatat barang yang dikembalikan dan otomatis mengembalikan stok ke inventaris. Apabila ada pelanggan yang memesan lewat WhatsApp atau telepon dan membutuhkan faktur pembayaran daring, buatlah pesanan manual lewat "Orders" -> "Create order" ("Draft order"), tambahkan produk serta diskon jika ada, lalu klik "Send invoice" agar pelanggan menerima tautan checkout resmi.
+
+SHOPIFY - ARTIKEL 9 - SEO PRODUK BLOG DAN HALAMAN INFORMASI
+Untuk mendatangkan pengunjung gratis dari Google Search, setiap halaman produk, koleksi, dan blog di Shopify memiliki bagian "Search engine listing" di bagian paling bawah editor - klik "Edit" untuk menyesuaikan Page title, Meta description, dan URL handle agar mengandung kata kunci yang dicari pembeli. Selain halaman produk, buka "Online Store" -> "Pages" untuk membuat halaman "Tentang Kami", "Kebijakan Pengembalian", dan "FAQ", serta gunakan "Online Store" -> "Blog posts" untuk menulis artikel edukasi produk.
+
+SHOPIFY - ARTIKEL 10 - MULTI LOKASI STOK DAN STAFF ACCOUNTS
+Jika bisnis memiliki lebih dari satu gudang atau toko fisik sekaligus toko online, buka "Settings" -> "Locations" untuk menambahkan alamat cabang serta membagi jumlah stok produk per lokasi. Agar karyawan admin gudang atau tim pemasaran dapat membantu mengelola toko tanpa memakai akun pemilik utama, buka "Settings" -> "Users and permissions" -> "Add staff", masukkan email karyawan, dan centang izin terbatas yang sesuai dengan tugas mereka (misalnya hanya boleh mengakses Orders dan Products tanpa bisa melihat pengaturan pembayaran bank).

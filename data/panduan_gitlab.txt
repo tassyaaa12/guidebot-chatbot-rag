@@ -1,0 +1,28 @@
+PANDUAN PENGGUNA APLIKASI GITLAB
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GITLAB - ARTIKEL 1 - MEMBUAT PROJECT REPOSITORY DAN MERGE REQUESTS
+GitLab adalah platform DevSecOps terpadu yang menggabungkan repositori Git, manajemen proyek, dan CI/CD dalam satu aplikasi. Proyek dikelompokkan dalam "Groups" dan "Projects"; klik "New project" untuk membuat repositori kosong atau mengimpor dari URL Git. Alih-alih istilah Pull Request, GitLab memakai "Merge Requests" (MR) di menu kiri "Code" -> "Merge requests": pengembang mendorong branch fitur lalu membuat MR untuk meninjau perubahan kode baris demi baris, berdiskusi di thread review, menjalankan pemeriksaan pipeline, dan menekan tombol "Merge" ke branch `main`.
+
+GITLAB - ARTIKEL 2 - MENGELOLA ISSUES BOARDS DAN MILESTONES
+Di menu kiri "Plan" -> "Issues", tim dapat mencatat bug, permintaan fitur, dan tugas teknis lengkap dengan "Labels", "Assignee", bobot estimasi ("Weight"), serta "Milestones" untuk target rilis. Tampilan papan Kanban tersedia di "Plan" -> "Issue boards" untuk melihat kartu isu terkelompok berdasarkan daftar label atau status pengerjaan, sehingga manajer proyek dapat menggeser kartu antar kolom langsung dari papan.
+
+GITLAB - ARTIKEL 3 - PIPELINE CI CD DENGAN GITLAB CI YML
+Salah satu fitur paling terkenal dari GitLab adalah CI/CD bawaannya yang dikonfigurasi lewat berkas `.gitlab-ci.yml` di direktori utama repositori. Di dalam berkas YAML tersebut, tim mendefinisikan tahapan (`stages` seperti `build`, `test`, `deploy`) dan pekerjaan (`jobs`) yang dijalankan otomatis oleh "GitLab Runners" setiap kali ada commit atau Merge Request baru. Status setiap job, log eksekusi terminal, serta artefak hasil build dapat dipantau real-time melalui menu kiri "Build" -> "Pipelines".
+
+GITLAB - ARTIKEL 4 - CONTAINER REGISTRY ENVIRONMENTS DAN KEAMANAN
+Selain kode sumber, GitLab menyediakan "Container Registry" bawaan (menu "Deploy" -> "Container Registry") untuk menyimpan Docker images proyek secara privat maupun publik tanpa akun registri terpisah. Menu "Operate" -> "Environments" melacak versi aplikasi yang sedang berjalan di lingkungan Staging dan Production, dilengkapi fitur keamanan seperti SAST (Static Application Security Testing) dan Secret Detection yang berjalan di pipeline untuk mendeteksi celah keamanan kode sebelum dirilis.
+
+
+GITLAB - ARTIKEL 5 - PROTECTED BRANCHES DAN CODEOWNERS MERGE RULES
+Untuk melindungi branch utama (`main` atau `production`) dari penghapusan atau push langsung yang berbahaya, buka menu "Settings" -> "Repository" -> "Protected branches" di proyek GitLab. Atur "Allowed to merge" dan "Allowed to push and merge" khusus untuk peran Maintainer atau No one, serta aktifkan aturan persetujuan Merge Request ("Merge request approvals") di Settings -> Merge requests. Tim juga dapat menambahkan berkas `CODEOWNERS` di repositori agar setiap perubahan pada folder sensitif otomatis mewajibkan persetujuan dari pemilik kode yang ditunjuk.
+
+GITLAB - ARTIKEL 6 - GITLAB WIKI SNIPPETS DAN PACKAGE REGISTRY
+Setiap proyek dan grup di GitLab dilengkapi "Wiki" bawaan (menu "Plan" -> "Wiki") berbasis Markdown dan Git untuk menyimpan dokumentasi teknis tepat di sebelah kode sumber tanpa aplikasi eksternal. Menu "Code" -> "Snippets" memungkinkan berbagi potongan kode atau skrip konfigurasi secara privat maupun publik. Untuk tim pengembang yang memublikasikan pustaka internal (npm, PyPI, Maven, NuGet), menu "Deploy" -> "Package Registry" menyediakan repositori paket privat terintegrasi langsung dengan pipeline CI/CD GitLab.
+
+GITLAB - ARTIKEL 7 - EPICS ROADMAPS DAN ITERATIONS DI GITLAB PLAN
+Pada tingkat Group (paket Premium dan Ultimate), GitLab menyediakan fitur perencanaan Agile tingkat lanjut di bawah menu "Plan": "Epics" untuk mengelompokkan inisiatif besar lintas proyek dan multi-kuartal, "Roadmap" untuk memvisualisasikan jadwal Epic dalam bentuk batang linimasa Gantt, serta "Iterations" (sebagai padanan Sprint berulang) lengkap dengan grafik Burndown dan Burnup untuk melacak kecepatan penyelesaian bobot isu tim dari minggu ke minggu.
+
+GITLAB - ARTIKEL 8 - GITLAB PAGES WEB EDITOR DAN KONTROL AKSES
+GitLab menyediakan "GitLab Pages" (menu "Deploy" -> "Pages") untuk menghosting situs web statis atau dokumentasi otomatis yang dibangun melalui job `pages:` di `.gitlab-ci.yml`. Untuk penyuntingan cepat langsung dari browser, tekan tombol titik (.) di keyboard saat membuka proyek untuk meluncurkan "Web IDE" berbasis VS Code lengkap dengan pratinjau diff dan commit ke branch baru. Hak akses anggota proyek diatur terperinci di "Manage" -> "Members" dengan lima peran standar: Guest, Reporter, Developer, Maintainer, dan Owner.

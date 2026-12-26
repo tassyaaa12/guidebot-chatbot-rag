@@ -1,0 +1,28 @@
+PANDUAN PENGGUNA APLIKASI CODA
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+CODA - ARTIKEL 1 - MENGGABUNGKAN DOKUMEN DAN TABEL RELASIONAL
+Coda adalah dokumen serba bisa yang menggabungkan teks dokumen, spreadsheet, dan tombol aplikasi ke dalam satu kanvas halaman. Setiap dokumen ("Doc") memiliki daftar halaman bertingkat di sidebar kiri untuk memisahkan catatan rapat, OKR, dan basis data proyek. Ketik garis miring (`/`) di halaman mana saja untuk menyisipkan judul, callout, atau mengetik `/table` guna membuat tabel terstruktur yang kolomnya memiliki tipe data kaya (Text, Number, Select list, People, Date, hingga Lookup antar tabel).
+
+CODA - ARTIKEL 2 - RUMUS FORMULA CODA DI MANA SAJA DI KANVAS
+Berbeda dari Excel yang mengurung rumus di dalam sel grid, Coda memungkinkan penulisan rumus formula di mana saja di dalam teks paragraf maupun di kolom tabel dengan mengetik tanda sama dengan (`=`). Contohnya, di tengah kalimat ringkasan proyek Anda dapat mengetik `=[Tabel Tugas].Filter(Status="Selesai").Count()` untuk menampilkan angka progres secara langsung dan dinamis. Rumus Coda memakai sintaks berantai (chaining) yang mudah dibaca seperti `Today() + Days(7)` dan referensi langsung ke nama kolom maupun nama tabel.
+
+CODA - ARTIKEL 3 - BUTTONS PACKS DAN AUTOMATIONS TANPA KODE
+Kekuatan interaktif Coda terletak pada fitur "Buttons", "Packs", dan "Automations". Ketik `/button` untuk membuat tombol interaktif di halaman atau di setiap baris tabel - misalnya tombol "Tandai Selesai" atau "Kirim Email Laporan" yang menjalankan satu atau beberapa aksi saat ditekan. Melalui menu "Insert" -> "Packs", pengguna dapat menghubungkan Coda dengan Gmail, Slack, Google Calendar, Jira, dan GitHub agar data eksternal tersinkronisasi ke tabel Coda. Menu "Automations" di pojok kanan atas memungkinkan aturan otomatis terjadwal atau berbasis perubahan baris tabel.
+
+CODA - ARTIKEL 4 - TAMPILAN VIEWS CARD GANTT DAN PUBLIKASI DOC
+Satu tabel sumber di Coda dapat ditampilkan ulang di halaman berbeda sebagai "Connected View" (tampilan tersinkronisasi) dalam format Table, Cards (Kanban), Calendar, Timeline (Gantt), Detail view, atau Chart grafik - sehingga setiap tim melihat tampilan yang paling relevan dari sumber data tunggal. Untuk membagikan dokumen, klik "Share" di pojok kanan atas dengan opsi izin "Edit", "Comment", "View", atau mempublikasikannya sebagai halaman web publik yang bahkan bisa disalin sebagai template oleh pengunjung.
+
+
+CODA - ARTIKEL 5 - CONTROLS INTERAKTIF FILTER HALAMAN DAN CANVAS
+Selain memfilter tabel dari menu Options, Coda menyediakan "Canvas Controls" yang dapat diletakkan di bagian atas halaman agar pembaca laporan bisa menyaring data secara interaktif dengan mudah. Ketik `/control` untuk menyisipkan "Select list", "Date range", "Checkbox", atau "Search box" langsung di kanvas, lalu hubungkan kontrol tersebut ke filter tabel dengan tombol "Link to table" atau rumus seperti `Status = [Filter Status]`. Pengguna juga dapat memberi nama kontrol dan mengatur nilainya agar pribadi per pengguna ("Personal") sehingga filter dua orang tidak saling menimpa.
+
+CODA - ARTIKEL 6 - HALAMAN BERSARANG SUBPAGES DAN FORMULIR CODA FORMS
+Untuk merapikan dokumen proyek yang besar, arahkan kursor ke nama halaman di sidebar kiri lalu klik "+" untuk membuat "Subpage" bertingkat lengkap dengan ikon kustom dan gambar sampul (Cover image). Jika ingin mengumpulkan data dari luar tanpa memberi akses ke seluruh tabel, klik menu "Insert" -> "Forms" (atau ubah tampilan tabel menjadi "Form") untuk membuat formulir web yang terhubung langsung ke baris tabel sumber, termasuk opsi menyembunyikan tabel asli lewat "Published form" sehingga pengirim hanya melihat formulirnya.
+
+CODA - ARTIKEL 7 - KOLABORASI KOMENTAR LOCKING DAN RIWAYAT VERSI
+Seluruh anggota dokumen dapat menyunting bersama secara real-time, menyorot teks atau baris tabel untuk meninggalkan komentar ("Add comment") dengan `@mention`, serta melihat riwayat perubahan melalui menu titik tiga di pojok kanan atas -> "Version history". Pada paket Team ke atas, pembuat dokumen dapat mengaktifkan fitur "Page locking" (ikon gembok di kanan atas halaman) untuk mengunci struktur tabel, rumus, atau tata letak halaman agar kolaborator lain tetap bisa menekan tombol atau mengisi sel tertentu tanpa merusak desain dokumen.
+
+CODA - ARTIKEL 8 - TEMPLATE GALLERY IMPOR DATA DAN PINTASAN KEYBOARD
+Coda menyediakan ratusan template siap pakai di "Template gallery" (ketik `/template` atau buka tab Explore) untuk OKR, product roadmap, CRM, hingga voting rapat. Pengguna juga dapat mengimpor dokumen Word, Markdown, Notion, atau spreadsheet Excel/CSV melalui menu "Insert" -> "Import". Pintasan keyboard penting di Coda meliputi `/` untuk menyisipkan blok apa saja, `=` untuk menulis rumus formula di kanvas, Ctrl+K untuk pencarian cepat antar halaman dan dokumen, serta Ctrl+Shift+M untuk menambah komentar.

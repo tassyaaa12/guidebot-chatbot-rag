@@ -1,0 +1,15 @@
+PANDUAN PENGGUNA APLIKASI AUDACITY
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+AUDACITY - ARTIKEL 1 - MEREKAM SUARA IMPOR AUDIO DAN ANTARMUKA TRACKS
+Audacity adalah editor audio gratis dan open-source lintas platform (Windows, macOS, Linux) untuk merekam podcast, sulih suara (voiceover), dan menyunting musik. Sebelum menekan tombol merah "Record" (pintasan R), pilih mikrofon dan speaker yang tepat pada menu "Audio Setup" di bilah atas, lalu klik "Click to Start Monitoring" di meteran mikrofon untuk memastikan volume input tidak menyentuh angka 0 dB (merah/pecah). Untuk menyunting berkas yang sudah ada, seret file MP3/WAV langsung ke jendela Audacity atau pilih "File" -> "Import" -> "Audio".
+
+AUDACITY - ARTIKEL 2 - MEMOTONG MENGGESER DAN MENYAMBUNG AUDIO DI TIMELINE
+Setelah audio tampil sebagai gelombang suara (waveform) di trek, tekan Spasi untuk Play/Pause. Gunakan "Selection Tool" (F1) untuk menyorot bagian jeda batuk atau salah ucap lalu tekan Delete untuk membuangnya, atau tekan Ctrl+I ("Split") pada posisi kursor untuk memotong klip menjadi dua bagian terpisah sehingga dapat digeser posisinya dengan menyeret bilah judul atas klip. Untuk menyalin bagian audio gunakan Ctrl+C dan Ctrl+V, serta gunakan "Envelope Tool" (F2) atau efek "Fade In" / "Fade Out" untuk mengecilkan suara musik latar secara bertahap.
+
+AUDACITY - ARTIKEL 3 - MEMBERSIHKAN NOISE REDUCTION DAN NORMALIZE VOLUME
+Agar rekaman suara terdengar jernih seperti studio, hilangkan suara dengung kipas atau AC memakai efek "Noise Reduction": sorot 2-3 detik bagian hening yang hanya berisi suara bising latar, buka menu "Effect" -> "Noise Removal and Repair" -> "Noise Reduction", lalu klik "Get Noise Profile". Setelah itu, tekan Ctrl+A untuk memilih seluruh trek audio, buka kembali menu "Noise Reduction" dan klik "OK" untuk menerapkannya. Terakhir, gunakan "Effect" -> "Volume and Compression" -> "Normalize" (atau "Compressor") agar tingkat kekerasan suara merata dan nyaman didengar.
+
+AUDACITY - ARTIKEL 4 - MENYIMPAN PROYEK AUP3 DAN EKSPOR KE MP3 WAV
+Saat masih dalam proses penyuntingan dengan banyak trek terpisah, simpan proyek lewat "File" -> "Save Project" (format `.aup3`) agar posisi potongan dan trek tidak menyatu permanen. Apabila hasil akhir siap dibagikan atau diunggah ke Spotify/YouTube, buka menu "File" -> "Export Audio", tentukan nama berkas, pilih format `MP3` (ukuran ringkas untuk podcast/web) atau `WAV` (kualitas penuh tanpa kompresi untuk video editing), atur bitrate, lalu klik "Export".

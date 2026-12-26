@@ -38,3 +38,22 @@ Fitur Snooze menyembunyikan email dari kotak masuk untuk sementara dan memunculk
 
 GMAIL - ARTIKEL 12 - BALASAN OTOMATIS SAAT CUTI ATAU VACATION RESPONDER
 Vacation responder mengirim balasan email otomatis kepada pengirim saat pengguna sedang cuti atau tidak dapat mengakses email. Buka "Settings" lalu "See all settings" pada tab "General", lalu gulir ke bagian "Vacation responder". Pilih "Vacation responder on", isi tanggal mulai dan tanggal selesai opsional, subjek, serta teks pesan balasan. Pengguna dapat mencentang opsi "Only send a response to people in my Contacts" agar balasan hanya terkirim ke kontak tersimpan, lalu tekan "Save Changes".
+
+
+GMAIL - ARTIKEL 13 - MENGELOLA MULTIPLE INBOX DAN READING PANE
+Gmail memungkinkan penyesuaian tata letak kotak masuk agar sesuai dengan kebiasaan kerja melalui tombol "Settings" (ikon roda gigi di pojok kanan atas) -> "Quick settings". Pada bagian "Inbox type", pengguna dapat memilih "Default" (dengan tab Primary, Social, Promotions), "Important first", "Unread first", "Starred first", atau "Priority Inbox". Di bawahnya, bagian "Reading pane" memungkinkan mengaktifkan panel pratinjau di sebelah kanan atau bawah daftar email sehingga isi email langsung terbaca tanpa berpindah halaman.
+
+GMAIL - ARTIKEL 14 - TEMPLATES ATAU CANNED RESPONSES UNTUK BALASAN CEPAT
+Jika sering mengirim email dengan isi yang hampir sama (seperti balasan konfirmasi lamaran atau informasi tarif), aktifkan fitur "Templates" di menu "Settings" -> "See all settings" -> tab "Advanced" -> bagian "Templates" lalu pilih "Enable" dan klik "Save Changes". Setelah aktif, tulis draf teks standar di jendela Compose, klik ikon titik tiga di pojok kanan bawah jendela Compose -> "Templates" -> "Save draft as template", lalu pilih "Save as new template". Lain kali, cukup pilih nama template dari menu yang sama untuk langsung mengisi badan email dengan satu klik.
+
+GMAIL - ARTIKEL 15 - MEMBUAT DAN MENGELOLA KONTAK DI GOOGLE CONTACTS
+Setiap alamat email yang pernah Anda kirimi pesan atau balas otomatis tersimpan di Google Contacts (contacts.google.com) dan dapat diakses lewat panel samping kanan Gmail (ikon orang biru). Di sini pengguna dapat menambahkan informasi nomor telepon, jabatan, catatan, serta mengelompokkan kontak ke dalam "Labels" (misalnya "Tim Proyek" atau "Klien A"). Saat menulis email baru di kolom "To" atau "Bcc", cukup ketik nama label tersebut di Gmail untuk langsung memasukkan seluruh anggota grup kontak secara bersamaan tanpa mengetik satu per satu.
+
+GMAIL - ARTIKEL 16 - MENGARSIPKAN SNOOZE DAN MUTE PERCAKAPAN
+Untuk menjaga kotak masuk tetap kosong ("Inbox Zero") tanpa menghapus email penting, gunakan tombol "Archive" (ikon kotak panah ke bawah) yang memindahkan pesan keluar dari Inbox ke folder "All Mail" sehingga tetap dapat dicari kapan saja. Jika terjebak dalam utas email grup ("Reply all") yang terus masuk tetapi tidak relevan lagi bagi Anda, buka pesan tersebut, klik ikon titik tiga di bilah atas ("More") lalu pilih "Mute"; seluruh balasan baru pada utas tersebut otomatis melewati Inbox dan langsung diarsipkan.
+
+GMAIL - ARTIKEL 17 - PINTASAN KEYBOARD PENTING DI GMAIL
+Mengaktifkan pintasan keyboard di menu "Settings" -> "General" -> "Keyboard shortcuts on" mempercepat pengelolaan ratusan email setiap hari. Tekan huruf C untuk menulis email baru (Compose), huruf R untuk membalas (Reply), huruf A untuk Reply all, huruf F untuk meneruskan (Forward), dan huruf E untuk langsung mengarsipkan (Archive) pesan terbuka. Tekan tanda garis miring (/) untuk melompat ke kotak Search Mail, tombol J dan K untuk berpindah antar baris email, serta tekan Shift+? untuk menampilkan seluruh daftar pintasan Gmail.
+
+GMAIL - ARTIKEL 18 - KEAMANAN EMAIL BLOKIR PENGIRIM DAN UNSUBSCRIBE
+Jika menerima email promosi yang tidak diinginkan dari pengirim resmi, Gmail menyediakan tautan "Unsubscribe" berwarna biru tepat di sebelah nama pengirim di bagian atas email untuk berhenti berlangganan dengan satu klik. Apabila menerima email mengganggu atau mencurigakan, klik ikon titik tiga di sudut kanan atas pesan lalu pilih "Block [Nama Pengirim]" agar pesan berikutnya otomatis masuk ke folder Spam, atau pilih "Report phishing" bila email tersebut berpura-pura menjadi instansi resmi untuk mencuri kata sandi.

@@ -38,3 +38,13 @@ Presentasi dapat dibagikan sebagai halaman web publik atau disematkan (embed) ke
 
 GOOGLE SLIDES - ARTIKEL 12 - MENYISIPKAN VIDEO DAN AUDIO
 Video dapat dimasukkan ke slide melalui menu "Insert" lalu "Video" dengan mencari langsung di YouTube, menempelkan URL YouTube, atau memilih berkas video dari Google Drive. Untuk menyisipkan audio narasi atau musik berformat MP3 atau WAV, unggah terlebih dahulu berkas audio ke Google Drive lalu klik menu "Insert" lalu "Audio". Setelah video atau ikon speaker audio muncul di slide, buka panel "Format options" di sebelah kanan untuk mengatur pemutaran otomatis ("Automatically") atau saat diklik ("On click") serta volume suara.
+
+
+GOOGLE SLIDES - ARTIKEL 13 - ALAT TANYA JAWAB AUDIENCE Q&A SAAT PRESENTASI
+Saat menjalankan presentasi menggunakan "Presenter view" (panah di sebelah tombol Slideshow -> "Presenter view"), presenter dapat membuka tab "Audience tools" dan menekan "Start new" untuk mengaktifkan sesi Tanya Jawab interaktif. Tautan pendek khusus otomatis muncul di bagian paling atas setiap slide agar audiens dapat membuka tautan tersebut dari ponsel mereka, mengirim pertanyaan secara langsung (atau anonim), dan memberi suara (upvote) pada pertanyaan paling penting. Presenter dapat memilih pertanyaan terbaik dan menekan tombol "Present" untuk menampilkannya di layar utama.
+
+GOOGLE SLIDES - ARTIKEL 14 - MENYISIPKAN DIAGRAM ALUR SHAPES DAN WORD ART
+Selain teks biasa, Google Slides mendukung pembuatan diagram dan infografis langsung di slide melalui menu "Insert" -> "Diagram" yang menyediakan templat siap pakai untuk Grid, Hierarchy (struktur organisasi), Timeline, Process, Relationship, dan Cycle lengkap dengan pilihan jumlah langkah dan warna tema. Untuk judul besar yang mencolok, gunakan menu "Insert" -> "Word art" yang menghasilkan teks bergaya vektor yang dapat diberi warna isi ("Fill color"), warna garis tepi ("Border color"), serta efek bayangan ("Drop shadow") di Format options.
+
+GOOGLE SLIDES - ARTIKEL 15 - IMPOR SLIDE DARI PRESENTASI LAIN DAN LINKED SLIDES
+Jika ingin menggunakan beberapa slide dari file PowerPoint atau Google Slides lain tanpa menyalin satu per satu secara manual, buka menu "File" -> "Import slides", pilih berkas presentasi sumber dari Google Drive atau komputer, klik slide mana saja yang ingin diambil, dan pilih apakah mempertahankan tema asli ("Keep original theme") atau menyesuaikan tema presentasi saat ini. Selain itu, saat menyalin grafik dari Google Sheets atau slide dari presentasi lain, opsi "Link to spreadsheet" atau "Link slides" memungkinkan pembaruan satu klik tombol "Update" bila data sumber berubah.

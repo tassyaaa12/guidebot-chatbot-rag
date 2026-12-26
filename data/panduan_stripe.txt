@@ -1,0 +1,22 @@
+PANDUAN PENGGUNA APLIKASI STRIPE
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+STRIPE - ARTIKEL 1 - DASHBOARD TEST MODE DAN API KEYS
+Stripe adalah platform infrastruktur pembayaran daring global untuk menerima kartu kredit, debit, Apple Pay, Google Pay, dan metode lokal di situs web maupun aplikasi. Di pojok kanan atas Stripe Dashboard, tersedia sakelar "Test mode" yang wajib diaktifkan selama pengembangan; dalam Test mode, developer dapat menguji transaksi memakai nomor kartu uji coba resmi Stripe (seperti `4242 4242...`) tanpa memotong uang sungguhan. Buka menu "Developers" -> "API keys" untuk mendapatkan "Publishable key" (`pk_test_...`) untuk frontend dan "Secret key" (`sk_test_...`) yang harus dijaga kerahasiaannya di server backend.
+
+STRIPE - ARTIKEL 2 - STRIPE CHECKOUT DAN PAYMENT LINKS TANPA KODE
+Cara tercepat menerima pembayaran di situs web dengan kepatuhan keamanan PCI-DSS adalah menggunakan "Stripe Checkout", yaitu halaman pembayaran siap pakai yang di-host oleh Stripe lengkap dengan validasi kartu, perhitungan pajak, dan kode promo. Bagi pelaku bisnis yang belum memiliki kode checkout sendiri, buka menu "Product catalog" -> buat produk dan harga -> klik "Create payment link" untuk menghasilkan tautan pembayaran (atau tombol "Buy Button") yang bisa langsung dibagikan lewat email, WhatsApp, atau disematkan ke situs web.
+
+STRIPE - ARTIKEL 3 - SUBSCRIPTIONS LANGGANAN DAN WEBHOOKS EVENT
+Untuk model bisnis SaaS atau keanggotaan bulanan/tahunan, Stripe menyediakan "Stripe Billing" untuk mengelola paket harga berulang (Subscriptions), masa uji coba gratis (Free Trial), faktur otomatis, serta "Customer Portal" agar pelanggan bisa memperbarui kartu atau membatalkan langganan secara mandiri. Karena proses pembayaran asinkron, selalu pasang "Webhooks" di menu "Developers" -> "Webhooks" guna mendengarkan event resmi seperti `checkout.session.completed` atau `invoice.payment_failed` dari server Stripe sebelum mengaktifkan layanan pengguna.
+
+
+STRIPE - ARTIKEL 4 - PAYMENT INTENTS DISPUTES DAN REFUNDS
+Di balik layar alur pembayaran kustom menggunakan Stripe Elements, objek inti bernama "PaymentIntent" melacak siklus hidup transaksi mulai dari dibuat, menunggu verifikasi 3D Secure (OTP bank), hingga berhasil (`succeeded`). Apabila pelanggan membatalkan pesanan atau terjadi kesalahan penagihan, buka transaksi tersebut di menu "Payments" pada Stripe Dashboard lalu klik tombol "Refund" untuk mengembalikan dana penuh atau sebagian ke kartu pelanggan (biasanya masuk dalam 5-10 hari kerja). Jika ada sengketa tagihan dari bank ("Disputes"), unggah bukti pengiriman dan komunikasi melalui menu Disputes sebelum tenggat waktu.
+
+STRIPE - ARTIKEL 5 - STRIPE CLI LOCAL WEBHOOKS DAN INVOICING
+Menguji Webhook dari server Stripe ke `localhost` saat pengembangan lokal sangat mudah memakai "Stripe CLI". Setelah login (`stripe login`), jalankan `stripe listen --forward-to localhost:8000/webhook` di terminal untuk meneruskan event langsung ke server lokal Anda, lalu simulasikan kejadian dengan `stripe trigger checkout.session.completed`. Untuk penagihan B2B tanpa menulis kode checkout, gunakan menu "Invoices" -> "Create invoice" di dasbor guna mengirim tagihan profesional lengkap dengan rincian pajak dan tombol "Pay online".
+
+STRIPE - ARTIKEL 6 - STRIPE CONNECT UNTUK MARKETPLACE DAN RADAR ANTI FRAUD
+Bagi bisnis yang membangun platform marketplace dua sisi (seperti aplikasi pesan-antar makanan, situs kursus dengan banyak instruktur, atau platform SaaS multi-vendor), gunakan "Stripe Connect" untuk menerima pembayaran dari pembeli lalu otomatis membagi komisi platform dan menyalurkan dana ke rekening penjual (Connected Accounts). Seluruh transaksi di Stripe otomatis dilindungi "Stripe Radar", mesin anti-penipuan berbasis machine learning yang memblokir kartu curian dan memungkinkan pembuatan aturan risiko kustom.

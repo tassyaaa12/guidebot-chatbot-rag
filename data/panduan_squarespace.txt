@@ -1,0 +1,18 @@
+PANDUAN PENGGUNA APLIKASI SQUARESPACE
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+SQUARESPACE - ARTIKEL 1 - MEMILIH TEMPLATE DAN FLUID ENGINE EDITOR
+Squarespace adalah platform pembuat situs web dan toko online yang terkenal dengan templat desain modern, bersih, dan estetis. Setelah memilih templat awal (atau merancang dengan Blueprint AI), masuk ke editor halaman lalu klik "Edit" di pojok kiri atas pratinjau. Squarespace menggunakan sistem grid seret-dan-lepas bernama "Fluid Engine": klik "+ Add Block" di dalam sebuah Section untuk menambahkan Text, Image, Button, Video, Form, Newsletter, atau Accordion, lalu seret dan ubah ukurannya secara presisi di atas kisi 24 kolom baik untuk tampilan Desktop maupun Mobile secara terpisah.
+
+SQUARESPACE - ARTIKEL 2 - SITE STYLES PALET WARNA DAN TIPOGRAFI
+Untuk menjaga seluruh halaman situs tampil harmonis dan profesional, klik ikon kuas ("Site Styles") di pojok kanan atas editor. Pada menu "Fonts", pilih pasangan jenis huruf untuk Headings, Paragraphs, dan Buttons sekaligus ukuran skalanya. Pada menu "Colors", tentukan palet 5 warna merek Anda yang otomatis menghasilkan 10 tema warna bagian (Lightest, Light, Bright, Dark, Darkest) sehingga setiap Section di halaman dapat diberi tema kontras berbeda hanya dengan satu klik.
+
+SQUARESPACE - ARTIKEL 3 - MENGELOLA HALAMAN BLOG DAN PORTOFOLIO
+Di panel kiri utama, klik menu "Website" -> "Pages" untuk mengatur struktur navigasi atas ("Main Navigation") maupun halaman tersembunyi ("Not Linked"). Klik "+" untuk membuat halaman kosong ("Blank Page"), tata letak siap pakai ("Page Layouts"), "Blog" untuk menerbitkan artikel berkala lengkap dengan tag, kategori, dan jadwal terbit, atau "Portfolio" untuk memamerkan proyek desain/fotografi dengan halaman galeri dan sub-halaman studi kasus.
+
+SQUARESPACE - ARTIKEL 4 - ECOMMERCE ACUITY SCHEDULING DAN MEMBERSHIPS
+Squarespace mendukung bisnis daring lengkap melalui menu "Selling" di sidebar kiri: tambahkan produk fisik, produk digital (e-book/preset), layanan jasa, hingga produk berlangganan, serta hubungkan pembayaran Stripe/PayPal. Untuk bisnis jasa atau konsultan, fitur bawaan "Acuity Scheduling" (Squarespace Scheduling) memungkinkan klien memesan jadwal sesi dan membayar langsung secara daring, sedangkan "Member Areas" memungkinkan pembuatan konten kursus atau komunitas berbayar khusus anggota.
+
+SQUARESPACE - ARTIKEL 5 - SEO ANALYTICS DOMAIN DAN PUBLISH
+Setiap halaman dan artikel blog memiliki pengaturan SEO di ikon roda gigi -> tab "SEO" untuk menyesuaikan SEO Title, SEO Description, dan URL Slug. Menu "Analytics" di sidebar kiri menyajikan grafik Traffic Sources, Sales, Top Content, serta Search Keywords setelah dihubungkan ke Google Search Console. Untuk menayangkan situs ke publik dengan domain kustom, buka "Settings" -> "Domains" dan atur visibilitas situs di "Site Availability" menjadi "Public" setelah berlangganan paket aktif.

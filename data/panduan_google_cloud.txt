@@ -1,0 +1,25 @@
+PANDUAN PENGGUNA APLIKASI GOOGLE CLOUD
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GOOGLE CLOUD - ARTIKEL 1 - MEMAHAMI PROJECTS BILLING DAN IAM PERMISSIONS
+Google Cloud Platform (GCP) mengorganisasi seluruh sumber daya, API, dan penagihan di dalam wadah bernama "Project" pada konsol `console.cloud.google.com`. Sebelum membuat layanan baru, pilih atau buat Project di bilah atas, pastikan akun penagihan ("Billing") terhubung, dan aktifkan API yang dibutuhkan lewat "APIs & Services". Pengaturan hak akses anggota tim dilakukan melalui menu "IAM & Admin" -> "IAM" dengan memberikan peran spesifik (seperti Viewer, Editor, atau Storage Object Admin) kepada akun Google atau "Service Account" untuk aplikasi otomatis.
+
+GOOGLE CLOUD - ARTIKEL 2 - MENJALANKAN KONTAINER DI CLOUD RUN
+"Cloud Run" adalah layanan komputasi serverless terkelola di Google Cloud untuk menjalankan aplikasi berbasis container Docker langsung lewat URL HTTPS tanpa pusing mengurus server maupun Kubernetes. Pengembang cukup menjalankan perintah `gcloud run deploy` dari direktori kode sumber atau menghubungkan repositori GitHub di konsol Cloud Run; GCP otomatis membangun container, menyediakan sertifikat SSL, menskalakan jumlah instans dari 0 hingga ribuan sesuai trafik masuk, dan hanya menagih biaya saat ada permintaan HTTP yang diproses.
+
+GOOGLE CLOUD - ARTIKEL 3 - CLOUD STORAGE BUCKETS DAN COMPUTE ENGINE VM
+Untuk menyimpan berkas media, dataset AI, dan cadangan sistem secara aman, gunakan "Cloud Storage" dengan membuat Bucket, memilih lokasi wilayah terdekat (misalnya `asia-southeast2` untuk Jakarta), dan menentukan kelas penyimpanan ("Standard", "Nearline", atau "Archive"). Bila membutuhkan mesin virtual penuh yang terus menyala (mirip VPS), buka menu "Compute Engine" -> "VM instances" -> "Create instance", tentukan spesifikasi mesin (`e2-micro`, `n2-standard`), disk boot Linux/Windows, serta aturan firewall HTTP/HTTPS.
+
+GOOGLE CLOUD - ARTIKEL 4 - GCLOUD CLI CLOUD SHELL DAN CLOUD SQL
+Setiap proyek GCP dilengkapi "Cloud Shell" (ikon terminal `>_` di pojok kanan atas konsol web) yang sudah terpasang alat baris perintah `gcloud` CLI, `docker`, `python`, dan `kubectl` secara gratis. Untuk basis data relasional terkelola (PostgreSQL, MySQL, SQL Server), gunakan "Cloud SQL" yang menyediakan pencadangan otomatis, enkripsi, serta konektivitas aman menggunakan Cloud SQL Auth Proxy tanpa membuka port database ke internet publik.
+
+
+GOOGLE CLOUD - ARTIKEL 5 - CLOUD FUNCTIONS DAN PUB SUB EVENT DRIVEN
+Untuk menjalankan potongan kode ringan berbasis event tanpa membuat container Docker manual, gunakan "Cloud Run functions" (sebelumnya Cloud Functions) yang mendukung Python, Node.js, Go, dan Java - misalnya otomatis membuat thumbnail gambar begitu foto diunggah ke Cloud Storage. Untuk menghubungkan banyak layanan mikro secara asinkron dan andal, gunakan layanan antrean pesan global "Pub/Sub" tempat layanan pengirim menerbitkan pesan ke sebuah "Topic" dan layanan penerima memprosesnya dari "Subscription" tanpa saling menunggu.
+
+GOOGLE CLOUD - ARTIKEL 6 - BIGQUERY DATA WAREHOUSE UNTUK ANALITIK SKALA BESAR
+"BigQuery" adalah data warehouse serverless super cepat di Google Cloud yang mampu mengeksekusi kueri SQL standar di atas tabel berukuran terabita hingga petabita dalam hitungan detik tanpa mengelola klaster database. Pengguna dapat langsung mengimpor data CSV/Parquet dari Cloud Storage, menghubungkan ekspor otomatis Google Analytics 4, atau menjalankan model machine learning langsung di dalam SQL menggunakan "BigQuery ML", lalu menghubungkan hasilnya ke Looker Studio untuk visualisasi dasbor.
+
+GOOGLE CLOUD - ARTIKEL 7 - GOOGLE KUBERNETES ENGINE GKE DAN ARTIFACT REGISTRY
+Untuk menyimpan Docker images serta paket bahasa pemrograman (Python/npm) secara privat di GCP, gunakan "Artifact Registry" yang terintegrasi mulus dengan Cloud Build dan Cloud Run. Sementara bagi tim dengan arsitektur kontainer kompleks yang membutuhkan orkestrasi Kubernetes penuh, "Google Kubernetes Engine" (GKE) mode Autopilot otomatis mengelola node server, penskalaan pod, serta pembaruan keamanan klaster sehingga tim cukup fokus pada manifes aplikasi mereka.

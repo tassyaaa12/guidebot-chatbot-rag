@@ -1,0 +1,22 @@
+PANDUAN PENGGUNA APLIKASI GRAMMARLY
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GRAMMARLY - ARTIKEL 1 - ASISTEN PENULISAN EKSTENSI BROWSER DAN DESKTOP
+Grammarly adalah asisten penulisan berbasis AI yang memeriksa ejaan, tata bahasa (grammar), tanda baca, kejelasan kalimat, serta nada tulisan berbahasa Inggris secara real-time. Setelah memasang ekstensi browser Chrome/Edge atau aplikasi "Grammarly Desktop" (Windows/Mac), indikator lingkaran hijau Grammarly otomatis muncul di hampir semua kotak teks tempat Anda mengetik - termasuk Gmail, Google Docs, Microsoft Word, Notion, Slack, dan LinkedIn. Kata yang perlu diperbaiki akan digarisbawahi sesuai kategori: merah untuk kesalahan ejaan/tata bahasa (Correctness), biru untuk kejelasan (Clarity), hijau untuk keterlibatan (Engagement), dan ungu untuk ketepatan penyampaian (Delivery).
+
+GRAMMARLY - ARTIKEL 2 - MENGATUR GOALS TONE DETECTOR DAN KAMUS PRIBADI
+Saat membuka editor web di app.grammarly.com atau mengeklik panel samping Grammarly, pengguna dapat menekan tombol "Set goals" di pojok kanan atas untuk menyesuaikan saran koreksi berdasarkan target audiens (General, Knowledgeable, Expert), tingkat formalitas (Informal, Neutral, Formal), ranah tulisan (Academic, Business, Casual), dan tujuan (Inform, Describe, Convince). Di bagian bawah panel juga tampil "Tone Detector" berbasis emoji yang memprediksi bagaimana tulisan Anda terdengar oleh pembaca (misalnya percaya diri, ramah, atau terlalu kaku). Untuk istilah teknis atau nama merek agar tidak terus dianggap salah ketik, klik "Add to dictionary".
+
+GRAMMARLY - ARTIKEL 3 - GRAMMARLY GENERATIVE AI DAN PLAGIARISM CHECKER
+Pada paket Grammarly Pro/Premium dan Business, fitur AI generatif (ikon bohlam/kilau) memungkinkan pengguna menyorot draf kasar lalu meminta AI menulis ulang ("Rewrite"), mempersingkat ("Shorten"), membuatnya lebih formal, atau menyusun balasan email otomatis berdasarkan konteks pesan yang diterima. Khusus untuk penulis akademik, mahasiswa, dan jurnalis, tab "Plagiarism" di editor web membandingkan tulisan terhadap miliaran halaman web dan basis data jurnal ilmiah ProQuest guna mendeteksi bagian kalimat yang perlu diberi kutipan sumber.
+
+
+GRAMMARLY - ARTIKEL 4 - SNIPPETS TEKS CEPAT DAN BRAND TONES TIM
+Pada paket Grammarly Business dan Enterprise, fitur "Snippets" memungkinkan tim menyimpan kalimat jawaban standar, tautan dokumentasi, atau pernyataan hukum yang cukup dipanggil dengan mengetik pintasan singkat di kotak teks mana saja sehingga tim dukungan dan sales menjawab lebih cepat dan seragam. Admin organisasi juga dapat mengonfigurasi "Style Guide" (daftar istilah wajib, kata yang dilarang, dan penulisan nama produk yang benar) serta "Brand Tones" agar seluruh karyawan menulis dengan suara merek perusahaan yang konsisten.
+
+GRAMMARLY - ARTIKEL 5 - PENGATURAN BAHASA INGGRIS US UK AU CA DAN NONAKTIF SITUS
+Pengguna dapat menyesuaikan dialek ejaan bahasa Inggris yang dipakai - apakah American English (`color`, `analyze`), British English (`colour`, `analyse`), Canadian, atau Australian English - melalui ikon ekstensi Grammarly di browser atau menu "Account" -> "Customize" -> "Language preference". Jika ada situs web tertentu (seperti editor kode atau formulir sensitif) tempat Anda tidak ingin Grammarly muncul, klik ikon ekstensi Grammarly di pojok kanan atas browser lalu matikan sakelar "Check for writing suggestions on [nama situs]".
+
+GRAMMARLY - ARTIKEL 6 - KEAMANAN PRIVASI DATA DAN EKSPOR DOKUMEN
+Grammarly mengenkripsi data yang diproses dengan standar TLS dan AES-256 serta menyediakan fitur kontrol privasi agar administrator organisasi dapat membatasi penggunaan pada domain tertentu. Di editor web app.grammarly.com, pengguna dapat mengunggah dokumen `.docx`, `.txt`, atau `.rtf` lewat tombol "Upload" untuk disunting secara menyeluruh dengan panel asisten di sebelah kanan, lalu mengunduh kembali hasil dokumen yang sudah diperbaiki melalui menu kiri -> "Download" (mempertahankan format dasar Word).

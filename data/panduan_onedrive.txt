@@ -1,0 +1,34 @@
+PANDUAN PENGGUNA APLIKASI ONEDRIVE
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+ONEDRIVE - ARTIKEL 1 - MENGUNGGAH DAN MENYIMPAN BERKAS DI CLOUD
+Microsoft OneDrive adalah layanan penyimpanan awan yang dapat diakses lewat onedrive.live.com, aplikasi desktop Windows/Mac, dan aplikasi seluler. Untuk mengunggah berkas melalui browser web, klik tombol "+ Add new" atau "Upload" di bagian atas lalu pilih "Files" atau "Folder", atau cukup seret berkas langsung dari File Explorer ke jendela browser. Pengguna juga dapat membuat dokumen Word, Excel, PowerPoint, atau folder baru langsung dari tombol "+ Add new". Semua berkas yang tersimpan di OneDrive otomatis tersinkronisasi ke seluruh perangkat yang login dengan akun Microsoft yang sama.
+
+ONEDRIVE - ARTIKEL 2 - SINKRONISASI DAN FILES ON DEMAND
+Aplikasi desktop OneDrive di Windows dan macOS menyediakan fitur "Files On-Demand" untuk menghemat ruang penyimpanan hard disk. Dengan fitur ini, seluruh berkas di cloud tetap terlihat di File Explorer tanpa harus diunduh semuanya ke komputer. Ikon awan biru menandakan berkas hanya tersedia online (hanya diunduh saat dibuka), ikon centang hijau berlatar putih menandakan berkas sudah terunduh sementara, dan ikon centang putih berlatar hijau penuh menandakan berkas selalu tersedia secara offline ("Always keep on this device") melalui menu klik kanan.
+
+ONEDRIVE - ARTIKEL 3 - BERBAGI BERKAS DAN MENGATUR IZIN TAUTAN
+Berkas dan folder di OneDrive dapat dibagikan kepada rekan kerja atau teman melalui tautan aman. Klik kanan atau klik ikon "Share" pada berkas yang dipilih, lalu masukkan alamat email penerima atau klik "Copy link" untuk menyalin tautan. Sebelum mengirim, klik pengaturan tautan ("Link settings") untuk menentukan siapa yang dapat mengakses (misalnya "Anyone with the link" atau "Specific people"), apakah penerima boleh menyunting ("Can edit") atau hanya melihat ("Can view"), serta opsi keamanan tambahan berupa tanggal kedaluwarsa tautan dan kata sandi (password) untuk akun berbayar.
+
+ONEDRIVE - ARTIKEL 4 - PERSONAL VAULT UNTUK BERKAS SENSITIF
+OneDrive Personal Vault adalah area terproteksi di dalam OneDrive yang membutuhkan verifikasi identitas tambahan (seperti kode OTP, sidik jari, atau PIN Windows Hello) untuk dibuka. Fitur ini cocok untuk menyimpan salinan paspor, KTP, akta, atau berkas keuangan penting. Klik folder "Personal Vault" di halaman utama OneDrive lalu selesaikan verifikasi dua langkah untuk membukanya. Demi keamanan, Personal Vault akan terkunci kembali secara otomatis setelah beberapa saat tidak ada aktivitas.
+
+ONEDRIVE - ARTIKEL 5 - RIWAYAT VERSI DAN PEMULIHAN RECYCLE BIN
+OneDrive menyimpan riwayat perubahan berkas sehingga pengguna dapat mengembalikan isi dokumen yang terlanjur tertimpa. Klik kanan (atau menu titik tiga) pada berkas di web OneDrive lalu pilih "Version history" untuk melihat daftar versi sebelumnya lengkap dengan tanggal dan nama penyunting, lalu pilih "Restore" pada versi yang diinginkan. Sementara itu, berkas yang terhapus masuk ke folder "Recycle bin" di sidebar kiri dan tetap tersimpan selama 30 hari (akun pribadi) hingga 93 hari (akun kerja/sekolah) sebelum dihapus permanen.
+
+ONEDRIVE - ARTIKEL 6 - CADANGKAN FOLDER PC PENTING SECARA OTOMATIS
+Fitur PC Folder Backup di aplikasi desktop OneDrive secara otomatis mencadangkan isi folder Desktop, Documents, dan Pictures komputer ke cloud. Buka pengaturan OneDrive dengan mengeklik ikon awan di taskbar Windows, pilih ikon roda gigi "Help & Settings" lalu "Settings", masuk ke tab "Sync and backup", dan klik "Manage backup". Aktifkan sakelar pada folder Desktop, Documents, dan Pictures agar setiap berkas yang disimpan di folder tersebut otomatis aman di OneDrive dan tetap bisa diakses meski komputer rusak atau berganti perangkat.
+
+
+ONEDRIVE - ARTIKEL 7 - PEMINDAIAN DOKUMEN DAN FOTO DI APLIKASI SELULER
+Aplikasi OneDrive untuk Android dan iOS memiliki fitur pemindai dokumen bawaan melalui tombol ikon kamera ("Scan") di bagian bawah layar. Pengguna dapat memfoto dokumen cetak, kwitansi, kartu nama, atau papan tulis, lalu memilih mode pemotongan otomatis ("Document", "Whiteboard", atau "Business Card") serta menyimpan hasilnya sebagai berkas PDF yang jernih langsung ke folder OneDrive pilihan. Di menu pengaturan aplikasi seluler, fitur "Camera backup" juga dapat diaktifkan untuk mencadangkan foto dan video galeri ponsel secara otomatis ke cloud.
+
+ONEDRIVE - ARTIKEL 8 - INTEGRASI OFFICE CO AUTHORING DAN TAUTAN PENDEK
+Karena OneDrive terintegrasi penuh dengan Microsoft 365, dokumen Word, Excel, dan PowerPoint yang disimpan di OneDrive otomatis mengaktifkan fitur "AutoSave" di pojok kiri atas aplikasi Office desktop maupun web. Beberapa orang dapat menyunting dokumen yang sama secara bersamaan (Co-authoring) dengan melihat kursor bernama rekan kerja secara real-time. Untuk berbagi folder atau berkas dengan cepat dari File Explorer Windows, cukup klik kanan berkas di dalam folder OneDrive lalu pilih "Share" tanpa perlu membuka browser.
+
+ONEDRIVE - ARTIKEL 9 - DETEKSI RANSOMWARE DAN PEMULIHAN FILE MASSAL
+Bagi pelanggan Microsoft 365, OneDrive menyediakan perlindungan keamanan ekstra terhadap serangan ransomware dan penghapusan massal yang tidak disengaja. Jika sistem mendeteksi banyak berkas dienkripsi atau diubah secara mencurigakan dalam waktu singkat, OneDrive mengirimkan peringatan ke email dan ponsel Anda. Melalui menu "Settings" -> "Restore your OneDrive" di web OneDrive, pengguna dapat memilih titik waktu sebelum serangan terjadi (hingga 30 hari ke belakang) untuk mengembalikan seluruh isi akun OneDrive ke kondisi semula sekaligus.
+
+ONEDRIVE - ARTIKEL 10 - MENGELOLA PENYIMPANAN DAN PENCARIAN CERDAS
+Untuk memantau sisa kuota penyimpanan OneDrive, klik ikon roda gigi "Settings" -> "Options" -> "Manage storage" di web OneDrive guna melihat rincian pemakaian dan tombol "What's taking up space?" yang mengurutkan berkas terbesar. Kolom "Search everything" di bagian atas web OneDrive tidak hanya mencari berdasarkan nama berkas, tetapi juga mampu mencari teks di dalam dokumen Office, PDF, maupun objek di dalam foto (seperti "pantai", "struk", atau "dokumen") untuk menemukan berkas secara instan.

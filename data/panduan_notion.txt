@@ -46,3 +46,19 @@ Ctrl+N membuat halaman baru, sedangkan Ctrl+Shift+M membuat halaman baru di side
 
 NOTION - ARTIKEL 15 - MENGATUR RUANG KERJA WORKSPACE
 Pemilik workspace dapat menambahkan anggota melalui Settings > Members. Peran anggota meliputi Guest, Member, dan Admin. Workspace dapat memiliki banyak koleksi yang memisahkan halaman antar tim. Admin dapat mengonfigurasi domain, SAML SSO, dan provisioning SCIM pada menu enterprise. Workspace dapat ditransfer ke organisasi lain melalui Settings > Workspace settings > Transfer workspace.
+
+
+NOTION - ARTIKEL 16 - HUBUNGAN ANTAR DATABASE RELATION DAN ROLLUP
+Di Notion, dua database yang berbeda (misalnya database "Proyek" dan database "Tugas") dapat dihubungkan secara relasional menggunakan properti bertipe "Relation". Klik "+" untuk menambah properti baru pada database, pilih "Relation", lalu pilih database tujuan yang ingin ditautkan dan aktifkan opsi "Show on [Nama Database]" bila ingin relasi terlihat dua arah. Setelah tertaut, tambahkan properti "Rollup" untuk menghitung ringkasan otomatis dari database terkait - seperti persentase tugas selesai pada sebuah proyek atau total biaya dari seluruh item pengeluaran yang terhubung.
+
+NOTION - ARTIKEL 17 - FORMULA NOTION UNTUK PERHITUNGAN OTOMATIS
+Properti bertipe "Formula" di Notion memungkinkan pengguna membuat perhitungan angka, manipulasi tanggal, maupun status logika otomatis di setiap baris database. Klik sel properti Formula untuk membuka editor rumus modern yang mendukung sintaks bersih seperti `dateBetween(prop("Tenggat"), now(), "days")` untuk menghitung sisa hari, atau `if(prop("Selesai"), "Lunas", "Belum")` untuk label status otomatis. Rumus juga mendukung pewarnaan teks dengan fungsi `style()` agar indikator terlambat tampil menonjol berwarna merah.
+
+NOTION - ARTIKEL 18 - BUTTONS DAN DATABASE AUTOMATIONS
+Notion menyediakan dua fitur otomatisasi tanpa kode untuk mempercepat alur kerja harian. Pertama, ketik `/button` di halaman mana saja untuk membuat tombol aksi kustom yang saat diklik otomatis menjalankan beberapa langkah sekaligus - misalnya menambah baris tugas baru ke database, mengisi tanggal hari ini, atau membuka halaman tertentu. Kedua, pada paket Notion berbayar, ikon petir ("Automations") di pojok kanan atas database memungkinkan aturan otomatis berbasis pemicu seperti saat status berubah menjadi "Done", otomatis isi properti tanggal selesai dan kirim notifikasi Slack.
+
+NOTION - ARTIKEL 19 - NOTION SITES PUBLIKASI WEB DAN SYNCED BLOCKS
+Halaman Notion dapat dipublikasikan menjadi situs web publik yang rapi hanya dengan menekan tombol "Share" di pojok kanan atas -> tab "Publish" -> "Publish to web". Pengguna dapat mengaktifkan izin indeks mesin pencari, mengatur tema terang/gelap, serta memilih apakah pengunjung boleh menduplikasi halaman sebagai template ("Allow duplicate as template"). Selain itu, fitur "Synced block" (`/synced`) memungkinkan satu blok teks atau menu navigasi yang sama ditempelkan di banyak halaman berbeda; menyunting isi blok di satu halaman otomatis memperbarui semua halaman lainnya secara serentak.
+
+NOTION - ARTIKEL 20 - NOTION AI DAN IMPOR EKSPOR DATA
+Pengguna dapat mengimpor data lama ke Notion melalui menu "Import" di sidebar kiri untuk memindahkan catatan dari Evernote, Confluence, Google Docs, dokumen Word, Markdown, maupun berkas CSV ke dalam database Notion. Untuk mencadangkan atau memindahkan data keluar, buka menu titik tiga di pojok kanan atas halaman -> "Export" dengan pilihan format "PDF", "HTML", atau "Markdown & CSV" (termasuk opsi menyertakan sub-halaman). Bagi pengguna paket Notion AI, menekan tombol Spasi di baris kosong memanggil asisten AI untuk merangkum halaman panjang, membuat tabel aksi dari catatan rapat, atau menerjemahkan teks.

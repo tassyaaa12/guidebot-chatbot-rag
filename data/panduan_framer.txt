@@ -1,0 +1,18 @@
+PANDUAN PENGGUNA APLIKASI FRAMER
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+FRAMER - ARTIKEL 1 - KANVAS DESAIN FREEFORM STACKS DAN LAYOUT RESPONSIF
+Framer adalah alat desain dan pembuat situs web modern dengan antarmuka kanvas bebas mirip Figma yang langsung menerbitkan situs web interaktif berkecepatan tinggi. Di bilah atas editor, klik "Insert" untuk menambahkan Layout preset, Navigation bar, Teks, Media, dan Komponen interaktif, atau tekan F untuk menggambar Frame dan S/Shift+A untuk membuat "Stack" (padanan Flexbox/Auto Layout) dengan arah Horizontal atau Vertical. Panel kanan mengatur ukuran ("Fixed", "Relative %", "Fill", "Fit Content"), Padding, Gap, warna, dan tipografi secara presisi.
+
+FRAMER - ARTIKEL 2 - BREAKPOINTS RESPONSIF DAN COMPONENTS VARIANTS
+Di sebelah kanvas Desktop utama, klik tombol "+" ("Add Breakpoint") untuk menambahkan tampilan Tablet (misalnya 810px) dan Phone (390px) secara berdampingan di satu layar; perubahan di Desktop otomatis diwariskan ke Tablet dan Phone, namun Anda dapat menyesuaikan ukuran font atau mengubah arah Stack dari Horizontal ke Vertical khusus pada layar ponsel. Elemen interaktif seperti kartu harga, tombol, atau accordion dapat diubah menjadi "Component" (Ctrl+Alt+K) dengan berbagai "Variants" (Default, Hover, Pressed, atau Mobile) yang bertransisi halus secara otomatis.
+
+FRAMER - ARTIKEL 3 - ANIMASI EFFECTS SCROLL DAN FRAMER MOTION
+Framer terkenal dengan kemudahan membuat animasi web berkelas tanpa kode berkat mesin Framer Motion di balik layar. Pilih elemen mana saja di kanvas lalu buka bagian "Effects" di panel sebelah kanan untuk menambahkan "Appear" (animasi muncul saat halaman dimuat), "Scroll Animation" (muncul saat digulir ke tampilan), "Scroll Transform" (parallax gerak/skala saat digulir), atau "Hover" dan "Loop" dengan pengaturan kurva pegas (Spring) maupun durasi Easing yang mulus.
+
+FRAMER - ARTIKEL 4 - FRAMER CMS COLLECTIONS DAN TRANSLATIONS
+Menu "CMS" di bilah atas memungkinkan pembuatan koleksi data dinamis seperti Blog, Studi Kasus, atau Daftar Lowongan Kerja dengan field Plain Text, Formatted Text, Image, Date, Option, dan Toggle. Setelah membuat halaman detail CMS, desain satu tata letak lalu hubungkan tiap elemen ke variabel CMS. Untuk situs multibahasa, menu "Localization" di bilah atas (paket berbayar) menambahkan bahasa baru dengan terjemahan AI otomatis dan URL terlokalisasi.
+
+FRAMER - ARTIKEL 5 - SEO ANALYTICS DOMAIN KUSTOM DAN PUBLISH
+Klik ikon roda gigi "Site Settings" di pojok kanan atas untuk mengatur Favicon, gambar Social Preview, Google Analytics ID, serta mengedit "Page Settings" (Title, Description, URL Slug) tiap halaman agar optimal di mesin pencari. Saat siap ditayangkan, klik tombol biru "Publish" di pojok kanan atas untuk langsung menayangkan situs ke subdomain `.framer.website` gratis atau menghubungkan domain kustom Anda di tab "Domains" pada Site Settings.

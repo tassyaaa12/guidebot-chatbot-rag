@@ -1,0 +1,40 @@
+PANDUAN PENGGUNA APLIKASI DISCORD
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+DISCORD - ARTIKEL 1 - MEMAHAMI SERVER TEXT CHANNEL DAN VOICE CHANNEL
+Discord mengorganisasi komunitas dan tim kerja ke dalam ruang bernama "Server" yang dapat dibuat melalui tombol "+" di bilah paling kiri. Di dalam setiap server terdapat dua jenis kanal utama di sidebar kiri, yaitu "Text Channels" (bertanda pagar #) untuk percakapan teks, gambar, dan berkas, serta "Voice Channels" (bertanda ikon speaker) untuk panggilan suara dan video secara langsung (drop-in) tanpa perlu menelepon satu per satu. Klik kanan kategori atau nama server untuk membuat channel baru serta mengelompokkannya dalam kategori yang rapi.
+
+DISCORD - ARTIKEL 2 - THREADS FORUM CHANNELS DAN PINNED MESSAGES
+Pada Text Channel yang sibuk, pengguna dapat membuat "Thread" (sub-percakapan sementara) dengan mengarahkan kursor ke sebuah pesan lalu mengeklik ikon "#" ("Create Thread") agar diskusi topik tertentu tidak menenggelamkan obrolan utama. Untuk diskusi jangka panjang atau tanya jawab terstruktur, admin dapat membuat "Forum Channel" tempat setiap topik baru muncul sebagai postingan kartu terpisah lengkap dengan tag kategori. Pesan penting atau aturan channel dapat disematkan lewat menu titik tiga lalu "Pin Message" dan dilihat melalui ikon pin di kanan atas.
+
+DISCORD - ARTIKEL 3 - PANGGILAN SUARA VIDEO DAN GO LIVE SCREEN SHARE
+Saat masuk ke Voice Channel, mikrofon dan suara langsung terhubung; gunakan ikon mikrofon ("Mute") dan ikon headphone ("Deafen") di pojok kiri bawah untuk membisukan suara atau mematikan audio masuk sementara. Pengguna dapat menyalakan kamera dengan tombol "Video" atau membagikan layar aplikasi maupun desktop lewat tombol "Screen" ("Go Live") di pojok kiri bawah, lengkap dengan pilihan resolusi dan opsi audio aplikasi. Anggota lain di channel yang sama cukup mengeklik tombol "Watch Stream" untuk menonton siaran layar tersebut.
+
+DISCORD - ARTIKEL 4 - MENGATUR ROLES DAN IZIN AKSES SERVER
+Sistem "Roles" di Discord memberi kendali akses terperinci bagi pemilik dan moderator server. Buka menu nama server di kiri atas, pilih "Server Settings" lalu "Roles", dan klik "Create Role" untuk membuat peran seperti Admin, Moderator, atau Member dengan warna nama khusus. Pada tiap role maupun pengaturan spesifik tiap channel ("Edit Channel" lalu "Permissions"), admin dapat mengatur izin mulai dari melihat channel, mengirim pesan, menghapus pesan orang lain, hingga memindahkan anggota antar Voice Channel.
+
+DISCORD - ARTIKEL 5 - BOTS APPS SLASH COMMANDS DAN ONBOARDING
+Server Discord dapat diperluas kemampuannya dengan menambahkan aplikasi atau bot resmi melalui "App Directory" di Server Settings. Setelah bot ditambahkan, pengguna dapat menjalankan perintah cepat dengan mengetik garis miring (/) di kotak pesan ("Slash Commands"), misalnya untuk membuat jajak pendapat, memutar musik, atau menerima notifikasi GitHub dan Notion. Untuk server komunitas, fitur "Community Onboarding" membantu menyusun pertanyaan penyambutan otomatis yang langsung memberikan Role dan channel sesuai minat anggota baru.
+
+DISCORD - ARTIKEL 6 - DIRECT MESSAGES PENCARIAN DAN PINTASAN KEYBOARD
+Selain server, Discord menyediakan "Direct Messages" (DM) dan grup DM hingga 10 orang melalui ikon logo Discord di pojok kiri atas. Kotak pencarian di kanan atas mendukung filter seperti `from:pengguna`, `in:channel`, `has:file`, atau `before:tanggal` untuk menemukan pesan lama. Pintasan keyboard penting meliputi Ctrl+K untuk Quick Switcher berpindah server/channel secara instan, Ctrl+Shift+M untuk Mute/Unmute mikrofon, Ctrl+Shift+D untuk Deafen, dan Ctrl+/ untuk melihat daftar pintasan lengkap.
+
+
+DISCORD - ARTIKEL 7 - STAGE CHANNELS UNTUK SEMINAR DAN PODCAST
+Untuk acara berskala besar seperti rapat umum komunitas, kuliah umum, atau sesi tanya jawab audio, admin dapat membuat "Stage Channel" pada server bertipe Community. Berbeda dengan Voice Channel biasa di mana semua orang bisa langsung berbicara, Stage Channel memisahkan peserta menjadi "Speakers" (pembicara di panggung) dan "Audience" (pendengar yang mikrofonnya otomatis bisu). Pendengar yang ingin bertanya dapat menekan tombol "Request to Speak" (angkat tangan) agar moderator atau pembawa acara mengizinkannya naik ke panggung sementara.
+
+DISCORD - ARTIKEL 8 - SCHEDULED EVENTS UNTUK MENJADWALKAN ACARA SERVER
+Server Discord memiliki fitur "Events" di bagian paling atas sidebar kiri untuk menjadwalkan rapat, sesi belajar, atau siaran langsung yang akan datang. Klik "Create Event", pilih lokasi acara (Voice Channel, Stage Channel, atau tautan eksternal), isi topik acara, tanggal, jam mulai, serta deskripsi dan gambar sampul. Setelah dipublikasikan, anggota server dapat menekan tombol "Interested" agar mendapat notifikasi pengingat otomatis saat acara dimulai.
+
+DISCORD - ARTIKEL 9 - AUTO MODERATION DAN KEAMANAN SERVER
+Untuk menjaga server tetap aman dari spam, tautan berbahaya, dan kata-kata kasar, buka "Server Settings" lalu bagian "Safety Setup" dan aktifkan "AutoMod". Admin dapat membuat aturan filter kata kunci terlarang, memblokir pesan spam mention berlebihan, serta menahan akun baru agar melewati verifikasi email atau nomor telepon terlebih dahulu pada menu "Verification Level". Tersedia pula fitur "Slowmode" di pengaturan Text Channel untuk membatasi jeda waktu antar pesan tiap pengguna.
+
+DISCORD - ARTIKEL 10 - CUSTOM EMOJIS STICKERS DAN SOUNDBOARD
+Setiap server Discord dapat mengunggah ikon reaksi khusus melalui "Server Settings" -> "Emoji" (maksimal 50 emoji statis dan 50 animasi pada server standar, dan bertambah dengan Server Boost) serta "Stickers" kustom untuk memperkaya ekspresi chat. Di dalam Voice Channel, fitur "Soundboard" memungkinkan anggota memutar efek suara singkat yang tersedia di server saat berbicara, dan admin dapat mengatur volume atau menonaktifkan izin Soundboard per role.
+
+DISCORD - ARTIKEL 11 - SERVER TEMPLATES DAN AUDIT LOG
+Admin yang ingin menduplikasi struktur channel, kategori, dan pengaturan role dari satu server ke server baru tanpa mengundang anggota maupun menyalin riwayat chat dapat membuka "Server Settings" -> "Server Template" untuk menghasilkan tautan template. Sementara itu, menu "Audit Log" di Server Settings mencatat seluruh aktivitas administratif secara kronologis - seperti siapa yang menghapus channel, mengubah role, atau mengeluarkan anggota - untuk keperluan transparansi dan keamanan moderasi.
+
+DISCORD - ARTIKEL 12 - PENGATURAN NOTIFIKASI DAN STREAMER MODE
+Agar tidak terganggu notifikasi dari server yang sangat ramai, klik kanan nama server lalu pilih "Notification Settings" untuk mengubah mode dari "All Messages" menjadi "Only @mentions" atau membisukannya ("Mute Server") dalam durasi tertentu. Bagi pengguna yang sering melakukan siaran langsung atau berbagi layar, aktifkan "Streamer Mode" di "User Settings" -> "Streamer Mode" agar Discord otomatis menyembunyikan informasi sensitif seperti tautan undangan, email, dan notifikasi popup pribadi.

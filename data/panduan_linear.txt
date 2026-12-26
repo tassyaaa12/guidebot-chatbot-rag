@@ -1,0 +1,34 @@
+PANDUAN PENGGUNA APLIKASI LINEAR
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+LINEAR - ARTIKEL 1 - MEMBUAT ISSUE TEAMS DAN SIKLUS KERJA
+Linear adalah alat pelacakan proyek dan isu modern yang dirancang untuk kecepatan tinggi bagi tim produk dan perangkat lunak. Organisasi dipecah menjadi beberapa "Teams" (misalnya Engineering, Design, Product), dan setiap item pekerjaan disebut "Issue" dengan kode unik seperti `ENG-104`. Tekan tombol huruf C kapan saja untuk membuka jendela buat issue cepat, isi judul, deskripsi (mendukung Markdown), status ("Backlog", "Todo", "In Progress", "In Review", "Done"), prioritas ("Urgent" hingga "Low"), penanggung jawab ("Assignee"), serta label kategori.
+
+LINEAR - ARTIKEL 2 - CYCLES SPRINT DAN ROADMAPS PROYEK
+Untuk ritme kerja mingguan atau dua mingguan, Linear menyediakan fitur "Cycles" yang berjalan otomatis sesuai jadwal tanpa perlu membuat sprint manual berulang kali; isu yang belum selesai di akhir cycle otomatis berpindah ke cycle berikutnya beserta grafik progres burndown. Untuk inisiatif jangka panjang lintas tim atau kuartal, gunakan menu "Projects" dan "Roadmaps" untuk mengelompokkan puluhan issue ke dalam satu proyek target, menetapkan tanggal mulai/rilis, menulis pembaruan status mingguan ("Project Updates"), serta memantau persentase penyelesaian.
+
+LINEAR - ARTIKEL 3 - TRIAGE VIEWS DAN CUSTOM FILTERS
+Isu baru yang masuk dari integrasi dukungan pelanggan atau anggota tim lain dapat diarahkan ke kotak masuk "Triage" terlebih dahulu agar manajer produk dapat meninjau, menerima, menggabungkan duplikat ("Mark as duplicate"), atau menolaknya sebelum masuk ke Backlog tim. Di tampilan daftar maupun papan Kanban, gunakan tombol "Filter" (pintasan F) untuk menyaring isu berdasarkan Assignee, Label, Priority, atau Cycle, lalu klik "Save view" untuk menyimpan filter tersebut sebagai "Custom View" di sidebar tim.
+
+LINEAR - ARTIKEL 4 - INTEGRASI GITHUB GITLAB DAN SLACK
+Linear terhubung erat dengan GitHub dan GitLab sehingga pengembang hampir tidak perlu memperbarui status isu secara manual. Cukup tekan Ctrl+Shift+. di detail issue untuk menyalin nama branch Git yang disarankan (misalnya `budi/eng-104-fix-login`); ketika Pull Request dibuat di GitHub dengan kode isu tersebut, Linear otomatis mengubah status isu menjadi "In Review", dan ketika PR di-merge, status otomatis berubah menjadi "Done". Melalui integrasi Slack, pesan diskusi pelanggan dapat diubah menjadi isu Linear atau ditautkan langsung ke thread pembaruan status.
+
+LINEAR - ARTIKEL 5 - COMMAND MENU DAN PINTASAN KEYBOARD LINEAR
+Linear dibangun dengan filosofi "keyboard-first" agar pengguna dapat bekerja tanpa menyentuh mouse. Tekan Ctrl+K (atau Cmd+K di Mac) untuk membuka "Command Menu" dan menjalankan hampir semua aksi - seperti berpindah proyek, mengubah status, atau menugaskan isu - hanya dengan mengetik beberapa huruf. Pintasan cepat lainnya meliputi C untuk membuat issue, A untuk mengatur Assignee, P untuk mengatur Priority, S untuk mengubah Status, L untuk menambah Label, Ctrl+B untuk beralih antara tampilan List dan Board, serta tanda tanya (?) untuk melihat semua pintasan.
+
+
+LINEAR - ARTIKEL 6 - INITIATIVES MILESTONES DAN HEALTH UPDATES
+Untuk organisasi dengan banyak tim dan puluhan proyek berjalan bersamaan, Linear menyediakan fitur "Initiatives" (tingkat di atas Projects) untuk mengelompokkan berbagai proyek di bawah satu tujuan strategis perusahaan seperti "Peluncuran Aplikasi Mobile Q3". Di dalam setiap Project, tim dapat menambahkan "Milestones" (tonggak pencapaian antara seperti Alpha, Beta, dan Public Launch) serta menulis pembaruan berkala dengan indikator kesehatan proyek ("On track", "At risk", "Off track") yang otomatis dikirim ke kanal Slack pimpinan.
+
+LINEAR - ARTIKEL 7 - HUBUNGAN ANTAR ISSUE BLOCKING RELATED DUPLICATE
+Pada proyek perangkat lunak yang saling bergantung, buka detail sebuah Issue lalu klik menu titik tiga atau tekan L / menu Relationships untuk menandai hubungan antar-isu: "Blocked by" (tertahan oleh isu lain yang harus selesai dulu), "Blocking" (menghalangi isu lain), "Related" (isu terkait), atau "Duplicate of". Jika sebuah isu ditandai Duplicate, Linear otomatis menutupnya dan menautkannya ke isu utama agar riwayat diskusi tidak terpecah di dua tempat.
+
+LINEAR - ARTIKEL 8 - TEMPLATES ISSUE DAN WORKFLOW AUTOMATIONS
+Agar laporan bug atau permintaan fitur selalu memuat informasi teknis yang lengkap, buka "Team Settings" -> "Templates" untuk membuat "Issue templates" dengan judul awal, label default (misalnya `Bug`), dan format deskripsi berisi bagian "Langkah Reproduksi", "Hasil Diharapkan", dan "Lingkungan". Selain itu, pada menu "Team Settings" -> "Workflow", admin dapat mengaktifkan otomatisasi bawaan seperti memindahkan status ke Backlog/Done saat branch GitHub dibuat atau PR ditutup, serta mengarsipkan isu selesai secara otomatis setelah periode tertentu.
+
+LINEAR - ARTIKEL 9 - LINEAR INSIGHTS DAN CUSTOMER REQUESTS
+Pada paket Linear Plus dan Enterprise, menu "Insights" menyediakan analitik produk tanpa konfigurasi rumit untuk memantau laju penyelesaian isu (Cycle velocity), waktu siklus rata-rata (Lead time & Cycle time), serta distribusi beban kerja per anggota tim atau per label. Selain itu, fitur "Customer Requests" (terhubung ke Zendesk, Intercom, dan Slack) memungkinkan tim produk menautkan permintaan pelanggan langsung ke Issue terkait sehingga tim dapat memprioritaskan fitur berdasarkan jumlah pelanggan dan nilai kontrak yang memintanya.
+
+LINEAR - ARTIKEL 10 - BULK ACTIONS IMPOR DATA DAN MODE OFFLINE
+Di tampilan List atau Board Linear, pengguna dapat memilih banyak isu sekaligus dengan mengarahkan kursor dan mencentang kotak di kiri (atau menekan X pada tiap baris, atau Shift+Click untuk rentang), lalu mengubah Status, Priority, Assignee, atau Cycle seluruh isu terpilih secara bersamaan lewat Command Menu (Ctrl+K). Linear juga memiliki "Import Assistant" di Settings untuk memigrasikan proyek dari Jira, GitHub Issues, Asana, atau Trello, serta arsitektur lokal (sync engine) yang membuat aplikasi tetap responsif dan dapat dibuka meski koneksi internet sempat terputus.

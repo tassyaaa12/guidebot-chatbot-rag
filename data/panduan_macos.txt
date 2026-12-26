@@ -1,0 +1,12 @@
+PANDUAN PENGGUNA APLIKASI MACOS
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+MACOS - ARTIKEL 1 - SPOTLIGHT SEARCH FINDER DAN TAGS BERKAS
+Di komputer Mac, "Spotlight" (dibuka dengan menekan Cmd+Space) adalah peluncur serbaguna untuk membuka aplikasi, mencari berkas dan isi dokumen, menghitung konversi mata uang/matematika, serta mencari definisi kata secara instan. Pengelolaan berkas dilakukan lewat "Finder" (ikon wajah tersenyum biru di Dock): tekan Spasi pada berkas apa saja untuk membukanya dengan "Quick Look" tanpa meluncurkan aplikasi, serta gunakan "Tags" berwarna di menu klik kanan untuk mengelompokkan berkas lintas folder.
+
+MACOS - ARTIKEL 2 - MISSION CONTROL SPACES DAN STAGE MANAGER
+Untuk mengelola banyak jendela aplikasi di layar Mac, geser tiga atau empat jari ke atas di trackpad (atau tekan Ctrl+Up) guna membuka "Mission Control" yang menampilkan seluruh jendela terbuka dan bilah "Spaces" (Desktop virtual) di bagian atas layar; klik tanda "+" di pojok kanan atas untuk menambah ruang desktop baru. Di Control Center pojok kanan atas menu bar, pengguna juga dapat mengaktifkan "Stage Manager" untuk memusatkan aplikasi aktif di tengah layar sambil mengelompokkan aplikasi lain di sisi kiri.
+
+MACOS - ARTIKEL 3 - AIRDROP SCREENSHOT DAN PINTASAN KEYBOARD MAC
+Fitur "AirDrop" (di Finder -> AirDrop atau menu Share) memungkinkan pengiriman foto, video, dan dokumen secara nirkabel super cepat antar Mac, iPhone, dan iPad di dekat Anda tanpa kabel maupun kuota internet. Untuk mengambil tangkapan layar atau merekam layar di Mac, tekan Cmd+Shift+3 untuk seluruh layar, Cmd+Shift+4 untuk memilih area tertentu, atau Cmd+Shift+5 untuk memunculkan panel lengkap termasuk perekaman video layar. Pintasan penting lainnya: Cmd+Q untuk menutup aplikasi sepenuhnya, Cmd+W untuk menutup jendela/tab, serta Cmd+Tab untuk berpindah aplikasi.

@@ -1,0 +1,18 @@
+PANDUAN PENGGUNA APLIKASI YOUTUBE STUDIO
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+YOUTUBE STUDIO - ARTIKEL 1 - MENGUNGGAH VIDEO DETAILS THUMBNAIL DAN VISIBILITAS
+YouTube Studio (studio.youtube.com) adalah pusat kendali resmi bagi kreator untuk mengelola channel, mengunggah video, dan memantau kinerja konten. Klik tombol "Create" -> "Upload videos" di pojok kanan atas, pilih berkas video, lalu lengkapi bagian "Details": tulis "Title" yang jelas dan menarik, isi "Description" dengan ringkasan serta kata kunci relevan, unggah gambar sampul kustom ("Thumbnail" 1280x720 piksel), dan pilih apakah video ditujukan untuk anak-anak ("Made for kids") atau tidak. Pada langkah terakhir "Visibility", pilih "Private" (hanya Anda), "Unlisted" (siapa saja dengan tautan), "Public", atau "Schedule" untuk penayangan terjadwal.
+
+YOUTUBE STUDIO - ARTIKEL 2 - END SCREENS CARDS DAN SUBTITLES
+Pada tahap "Video elements" saat mengunggah (atau lewat menu "Content" -> pilih video -> "Editor" / "Subtitles"), kreator dapat menambahkan elemen interaktif untuk meningkatkan waktu tonton channel. "Add an end screen" menempatkan tombol Subscribe dan rekomendasi video berikutnya pada 5-20 detik terakhir video. "Add cards" memunculkan tautan kartu informasi di pojok kanan atas pada detik tertentu selama video berjalan. Sementara menu "Subtitles" memungkinkan pengunggahan berkas teks `.srt` atau penyuntingan teks transkrip otomatis agar penonton global maupun tuna rungu nyaman menonton.
+
+YOUTUBE STUDIO - ARTIKEL 3 - MEMBACA YOUTUBE ANALYTICS CTR DAN RETENTION
+Menu "Analytics" di sidebar kiri menyajikan data performa channel secara mendetail dalam empat tab utama: "Overview", "Content", "Audience", dan "Research". Dua metrik terpenting untuk mengevaluasi kualitas video adalah "Impressions click-through rate (CTR)" (persentase orang yang mengeklik video setelah melihat Thumbnail dan Judulnya di beranda/pencarian) serta grafik "Audience retention" (di detik mana penonton tetap menonton atau mulai meninggalkan video). Tab "Audience" juga menampilkan jam berapa dan hari apa mayoritas penonton Anda aktif online di YouTube.
+
+YOUTUBE STUDIO - ARTIKEL 4 - MENGELOLA KOMENTAR PLAYLISTS DAN AUDIO LIBRARY
+Di menu "Comments" pada sidebar kiri, kreator dapat menyaring komentar yang belum dijawab, memberi tanda hati ("Heart"), menyematkan komentar penting ("Pin"), atau memblokir kata-kata kasar di Settings -> Community. Menu "Playlists" mengelompokkan video berseri agar otomatis berputar berurutan. Untuk menghindari klaim hak cipta (Copyright strike/claim), gunakan ribuan musik latar dan efek suara gratis resmi di menu "Audio library" di bilah kiri paling bawah.
+
+YOUTUBE STUDIO - ARTIKEL 5 - MONETISASI YOUTUBE PARTNER PROGRAM DAN COPYRIGHT
+Menu "Earn" di sidebar kiri menampilkan kemajuan syarat pendaftaran "YouTube Partner Program" (YPP) untuk memonetisasi video melalui iklan AdSense, Langganan Channel, Super Chat, dan YouTube Shopping - termasuk jumlah subscriber dan jam tonton publik valid (atau penayangan Shorts). Selama proses unggah di tahap "Checks", YouTube otomatis memindai video untuk mendeteksi potensi kecocokan hak cipta audio/visual sebelum video dipublikasikan ke publik.

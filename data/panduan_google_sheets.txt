@@ -31,3 +31,16 @@ Fitur proteksi mencegah sel berisi rumus penting atau lembar kerja tertentu diub
 
 GOOGLE SHEETS - ARTIKEL 10 - BERBAGI KOLABORASI DAN EKSPOR DATA
 Tekan tombol "Share" di pojok kanan atas untuk mengundang rekan kerja dengan hak akses "Viewer", "Commenter", atau "Editor". Semua perubahan tersimpan otomatis ke Google Drive dan dapat ditinjau atau dikembalikan lewat menu "File" lalu "Version history". Untuk mengunduh spreadsheet ke komputer, buka menu "File" lalu "Download" dan pilih format seperti Microsoft Excel (.xlsx), PDF (.pdf), atau Comma Separated Values (.csv).
+
+
+GOOGLE SHEETS - ARTIKEL 11 - IMPOR DATA DARI FILE LAIN DENGAN IMPORTRANGE
+Fungsi `IMPORTRANGE` memungkinkan pengguna menarik rentang data secara langsung dan real-time dari satu file Google Sheets ke file Google Sheets lain tanpa menyalin manual. Sintaksnya adalah `=IMPORTRANGE("url_spreadsheet_sumber", "Sheet1!A1:D50")`. Saat pertama kali rumus diketik, sel akan menampilkan error `#REF!` dengan tombol biru "Allow access"; klik tombol tersebut satu kali untuk memberikan izin koneksi antar kedua file. Setiap kali data di file sumber berubah, file tujuan otomatis ikut terbarui.
+
+GOOGLE SHEETS - ARTIKEL 12 - FUNGSI QUERY UNTUK MENYARING DAN MENGAGREGASI DATA
+Salah satu fitur terkuat Google Sheets adalah fungsi `QUERY` yang memakai sintaks mirip SQL untuk menyaring, mengurutkan, dan mengelompokkan data dalam satu rumus tunggal. Contohnya `=QUERY(A1:D100, "SELECT A, SUM(D) WHERE B = 'Jakarta' GROUP BY A ORDER BY SUM(D) DESC", 1)` untuk menghitung total penjualan per produk khusus cabang Jakarta yang diurutkan dari terbesar. Angka `1` di akhir rumus menandakan baris pertama rentang adalah header tabel.
+
+GOOGLE SHEETS - ARTIKEL 13 - MEMBEKUKAN BARIS KOLOM FREEZE DAN TIMELINE VIEW
+Untuk mengunci baris judul atau kolom nama agar tetap terlihat saat menggulir tabel panjang, buka menu "View" -> "Freeze" lalu pilih "1 row", "2 rows", atau "Up to current row" sesuai posisi sel aktif. Selain tampilan grid biasa, pengguna akun Workspace tertentu dapat membuat "Timeline view" lewat menu "Insert" -> "Timeline" dari tabel yang memiliki kolom tanggal mulai dan tanggal selesai untuk memantau jadwal proyek secara visual langsung di dalam spreadsheet.
+
+GOOGLE SHEETS - ARTIKEL 14 - RUMUS TEKS SPLIT TRIM DAN ARRAYFORMULA
+Untuk membersihkan data mentah dengan cepat, Google Sheets menyediakan fungsi `TRIM()` untuk menghapus spasi berlebih dan `SPLIT(A2, ",")` untuk memecah teks dalam satu sel menjadi beberapa kolom terpisah berdasarkan karakter pemisah. Agar tidak perlu menarik rumus ke bawah ratusan baris secara manual, bungkus rumus dengan `ARRAYFORMULA`, misalnya `=ARRAYFORMULA(IF(A2:A="", "", B2:B * C2:C))` pada sel baris ke-2 sehingga seluruh baris baru yang ditambahkan ke bawah otomatis terhitung langsung.

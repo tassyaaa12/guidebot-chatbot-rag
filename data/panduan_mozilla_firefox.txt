@@ -1,0 +1,12 @@
+PANDUAN PENGGUNA APLIKASI MOZILLA FIREFOX
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+MOZILLA FIREFOX - ARTIKEL 1 - PRIVASI ENHANCED TRACKING PROTECTION DAN CONTAINERS
+Mozilla Firefox adalah peramban web open-source yang mengutamakan privasi dan kebebasan pengguna. Secara bawaan, ikon perisai di sebelah kiri bilah alamat mengaktifkan "Enhanced Tracking Protection" untuk memblokir pelacak media sosial, cookie lintas situs, dan skrip penambangan kripto tanpa perlu ekstensi tambahan. Untuk memisahkan akun kerja dan pribadi di satu jendela (misalnya membuka dua akun Gmail atau media sosial berbeda sekaligus), pasang ekstensi resmi "Firefox Multi-Account Containers" yang memberi warna tab berbeda dengan penyimpanan cookie terisolasi.
+
+MOZILLA FIREFOX - ARTIKEL 2 - FIREFOX VIEW PICTURE IN PICTURE DAN SCREENSHOT
+Klik ikon folder di pojok paling kiri bilah tab untuk membuka "Firefox View", halaman ringkasan yang menampilkan tab yang baru ditutup, tab yang sedang terbuka di perangkat lain (via Firefox Sync), dan riwayat penelusuran terbaru. Saat menonton video tutorial di YouTube atau kursus online, klik tombol kecil "Picture-in-Picture" di sisi kanan video agar jendela pemutar mini tetap mengambang di atas aplikasi lain sambil Anda mencatat. Untuk mengambil tangkapan layar satu halaman web penuh atau area tertentu, tekan Ctrl+Shift+S.
+
+MOZILLA FIREFOX - ARTIKEL 3 - READER VIEW FIREFOX SYNC DAN ADD ONS
+Saat membaca artikel berita atau dokumentasi panjang yang penuh iklan, klik ikon halaman buku ("Toggle Reader View" / F9) di ujung kanan bilah alamat untuk mengubah tampilan menjadi teks bersih dengan pengatur ukuran huruf dan tema gelap. Buat akun Mozilla gratis di menu pojok kanan atas untuk menyinkronkan Bookmark, Riwayat, Tab terbuka, dan Kata Sandi antar perangkat, serta kunjungi addons.mozilla.org untuk memasang ekstensi resmi.

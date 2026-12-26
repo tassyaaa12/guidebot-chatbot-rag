@@ -1,0 +1,28 @@
+PANDUAN PENGGUNA APLIKASI MONGODB
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+MONGODB - ARTIKEL 1 - MEMAHAMI DATABASE COLLECTION DAN DOCUMENT BSON
+MongoDB adalah basis data NoSQL berbasis dokumen yang menyimpan data dalam format mirip JSON (secara internal disebut BSON) alih-alih tabel baris-kolom kaku. Di dalam satu server atau klaster cloud MongoDB Atlas terdapat beberapa "Database", di dalam database terdapat "Collections" (padanan tabel), dan di dalam collection terdapat "Documents" (padanan baris) yang strukturnya fleksibel sehingga dua dokumen di collection yang sama dapat memiliki field berbeda. Setiap dokumen otomatis memiliki field kunci unik `_id` bertipe `ObjectId`.
+
+MONGODB - ARTIKEL 2 - OPERASI CRUD DI MONGOSH DAN MONGODB COMPASS
+Melalui shell interaktif `mongosh` atau aplikasi desktop grafis "MongoDB Compass", pengguna dapat mengelola data dengan perintah JavaScript yang intuitif. Tambah dokumen baru menggunakan `db.produk.insertOne({ nama: "Mouse", harga: 150000, stok: 20 })` atau `insertMany([...])`. Cari dokumen dengan `db.produk.find({ stok: { $gt: 10 } }).sort({ harga: 1 }).limit(5)`. Perbarui field tertentu secara aman memakai operator `$set`: `db.produk.updateOne({ nama: "Mouse" }, { $set: { harga: 140000 } })`, dan hapus dokumen dengan `db.produk.deleteOne({ nama: "Mouse" })`.
+
+MONGODB - ARTIKEL 3 - AGGREGATION PIPELINE UNTUK ANALISIS DATA
+Untuk melakukan perhitungan kompleks seperti mengelompokkan total penjualan per kategori atau menggabungkan data antar collection, MongoDB menyediakan "Aggregation Pipeline" melalui `db.pesanan.aggregate([...])`. Pipeline memproses dokumen melalui serangkaian tahapan berurutan seperti `$match` (menyaring dokumen), `$group` (mengelompokkan dan menghitung `$sum` atau `$avg`), `$sort` (mengurutkan hasil), `$project` (memilih/mengubah field), dan `$lookup` (melakukan join dengan collection lain). Di MongoDB Compass, tersedia tab "Aggregations" visual untuk menyusun dan mempratinjau tiap tahap secara langsung.
+
+MONGODB - ARTIKEL 4 - INDEXING SKEMA DAN MONGODB ATLAS CLOUD
+Agar kueri pencarian pada jutaan dokumen tetap berjalan dalam hitungan milidetik, buatlah indeks dengan `db.users.createIndex({ email: 1 }, { unique: true })` (angka `1` untuk urutan menaik, `-1` untuk menurun) atau buat Text Index untuk pencarian kata kunci. Bagi pengembang yang tidak ingin mengelola server sendiri, layanan cloud resmi "MongoDB Atlas" menyediakan tier gratis untuk memulai klaster terkelola, lengkap dengan pengaturan akses IP ("Network Access"), pengguna database, pencadangan otomatis, serta pemantauan performa kueri lambat di dasbor web.
+
+
+MONGODB - ARTIKEL 5 - PEMODELAN DATA EMBEDDED VS REFERENCING
+Dalam merancang skema NoSQL di MongoDB, pengembang memilih antara pola "Embedded" (menyimpan sub-dokumen di dalam dokumen induk, misalnya daftar alamat atau item pesanan langsung sebagai array di dalam dokumen Pesanan) atau pola "Referencing" (menyimpan `_id` dokumen lain dan menggabungkannya dengan `$lookup`). Gunakan Embedded untuk data yang selalu dibaca bersama dan ukurannya terbatas (one-to-few) agar cukup satu kali baca disk, dan gunakan Referencing untuk relasi many-to-many atau daftar komentar yang bisa tumbuh hingga ribuan item agar ukuran dokumen tidak melebihi batas 16 MB.
+
+MONGODB - ARTIKEL 6 - VALIDASI SKEMA DAN TRANSAKSI MULTI DOKUMEN
+Meskipun MongoDB bersifat schemaless (bebas skema), pada lingkungan produksi Anda dapat menerapkan aturan validasi JSON Schema pada sebuah collection menggunakan `db.createCollection("users", { validator: { $jsonSchema: { required: ["email", "nama"] } } })` untuk mencegah data korup masuk. Selain itu, sejak versi 4.0+, MongoDB mendukung transaksi ACID multi-dokumen (pada Replica Set maupun MongoDB Atlas) melalui `session.startTransaction()` dan `session.commitTransaction()` agar perubahan di dua collection berbeda tetap konsisten.
+
+MONGODB - ARTIKEL 7 - CHANGE STREAMS UNTUK PEMBARUAN REAL TIME
+Fitur "Change Streams" memungkinkan aplikasi backend mendengarkan setiap perubahan data (insert, update, replace, delete) yang terjadi pada collection atau database di MongoDB secara real-time tanpa melakukan polling berkala. Melalui driver resmi (Node.js atau Python `collection.watch()`), aplikasi dapat langsung memicu notifikasi ke pengguna, memperbarui cache Redis, atau mengirim event ke sistem analitik begitu sebuah dokumen pesanan berubah statusnya di database.
+
+MONGODB - ARTIKEL 8 - BACKUP RESTORE MONGODUMP DAN ATLAS SEARCH
+Untuk mencadangkan data MongoDB secara lokal maupun dari server, gunakan alat baris perintah resmi `mongodump --uri="mongodb+srv://..." --out=./backup/` untuk mengekspor seluruh database ke berkas BSON terkompresi, lalu pulihkan kembali dengan `mongorestore --uri="..." ./backup/`. Pada layanan cloud MongoDB Atlas, tersedia pula fitur "Atlas Search" berbasis Apache Lucene yang menyediakan pencarian teks lengkap dengan toleransi salah ketik (fuzzy search), autocomplete, dan pemeringkatan relevansi langsung di atas data collection tanpa server tambahan.

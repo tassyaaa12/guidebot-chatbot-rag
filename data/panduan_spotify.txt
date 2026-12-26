@@ -1,0 +1,12 @@
+PANDUAN PENGGUNA APLIKASI SPOTIFY
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+SPOTIFY - ARTIKEL 1 - MEMBUAT PLAYLIST KOLABORATIF DAN BLEND
+Spotify adalah layanan streaming musik dan podcast terkemuka di komputer, web, dan ponsel. Untuk mengumpulkan lagu favorit, buka "Your Library" di sisi kiri -> klik tombol "+" -> "Create a new playlist", beri judul dan gambar sampul, lalu klik "Add to this playlist" atau seret lagu ke dalamnya. Agar teman bisa ikut menambahkan lagu ke daftar putar yang sama, klik ikon titik tiga di playlist -> "Invite collaborators" untuk membagikan tautan khusus. Tersedia pula fitur "Blend" (cari "Blend" -> "Create a Blend") yang menggabungkan selera musik dua hingga sepuluh teman ke dalam satu playlist harian otomatis.
+
+SPOTIFY - ARTIKEL 2 - MENGATUR ANTREAN QUEUE CROSSFADE DAN EQUALIZER
+Saat memutar musik, Anda dapat menyisipkan lagu berikutnya tanpa merusak daftar putar yang sedang berjalan dengan mengeklik ikon titik tiga pada lagu -> "Add to queue", lalu buka ikon daftar garis di pojok kanan bawah untuk melihat atau mengubah urutan antrean ("Queue"). Di menu ikon profil -> "Settings", pengguna dapat mengaktifkan "Crossfade songs" (mengatur durasi 1-12 detik agar transisi antar lagu menyatu mulus tanpa jeda hening), menyesuaikan kualitas streaming audio, serta mengatur "Equalizer" untuk menonjolkan bass atau vokal.
+
+SPOTIFY - ARTIKEL 3 - SPOTIFY CONNECT MODE OFFLINE DAN PODCAST
+Fitur "Spotify Connect" (ikon speaker/komputer di pojok kanan bawah pemutar) memungkinkan Anda mengendalikan pemutaran musik di laptop, smart TV, atau speaker pintar langsung dari layar ponsel tanpa perlu menghubungkan Bluetooth. Bagi pelanggan Spotify Premium, ketuk tombol panah unduh ("Download") pada playlist, album, atau episode podcast untuk menyimpannya ke perangkat dan mendengarkannya dalam "Offline mode" saat di pesawat atau tanpa sinyal internet.

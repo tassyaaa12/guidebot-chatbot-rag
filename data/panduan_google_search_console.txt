@@ -1,0 +1,18 @@
+PANDUAN PENGGUNA APLIKASI GOOGLE SEARCH CONSOLE
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GOOGLE SEARCH CONSOLE - ARTIKEL 1 - VERIFIKASI KEPEMILIKAN DOMAIN DAN SITEMAP
+Google Search Console (GSC) di search.google.com/search-console adalah layanan gratis resmi Google untuk memantau kesehatan SEO dan performa situs web di hasil pencarian Google Search. Klik "Add property", lalu pilih tipe "Domain" (mencakup seluruh subdomain dan protokol HTTP/HTTPS dengan verifikasi menambahkan record TXT di DNS Cloudflare/registrar) atau "URL prefix" (verifikasi lewat unggah berkas HTML, meta tag, atau akun Google Analytics/GTM). Setelah terverifikasi, buka menu "Sitemaps" di sidebar kiri lalu kirimkan URL peta situs Anda (biasanya `sitemap.xml`) agar bot Googlebot lebih cepat menemukan seluruh halaman situs.
+
+GOOGLE SEARCH CONSOLE - ARTIKEL 2 - MEMBACA LAPORAN PERFORMANCE PENCARIAN
+Menu "Performance" -> "Search results" menampilkan data berharga yang tidak ada di Google Analytics: kata kunci apa saja ("Queries") yang diketik pengguna di Google sebelum menemukan situs Anda. Empat metrik utama di bagian atas grafik adalah Total Clicks (jumlah klik dari Google Search), Total Impressions (berapa kali situs muncul di layar pencari), Average CTR (persentase klik), dan Average Position (peringkat rata-rata di Google). Gunakan filter di atas grafik untuk membandingkan kinerja per Negara, Perangkat (Mobile vs Desktop), atau mencari halaman yang memiliki Impressions tinggi namun CTR masih rendah untuk diperbaiki judulnya.
+
+GOOGLE SEARCH CONSOLE - ARTIKEL 3 - URL INSPECTION DAN PERMINTAAN INDEKS
+Ketika baru menerbitkan artikel penting atau baru saja memperbaiki halaman yang sebelumnya error, gunakan kotak "Inspect any URL" di bagian paling atas Search Console. Tempelkan URL lengkap halaman tersebut untuk melihat apakah halaman sudah terindeks di Google ("URL is on Google"), kapan terakhir kali dirayapi Googlebot, serta apakah ada masalah mobile atau data terstruktur. Jika halaman baru belum terindeks atau baru diperbarui, klik tombol "Request Indexing" agar Googlebot memprioritaskan perayapan ulang halaman tersebut.
+
+GOOGLE SEARCH CONSOLE - ARTIKEL 4 - LAPORAN INDEXING PAGES DAN PERBAIKAN ERROR
+Menu "Indexing" -> "Pages" di sidebar kiri memperlihatkan jumlah halaman yang berhasil diindeks ("Indexed") dibandingkan halaman yang tidak terindeks ("Not indexed") beserta alasan teknis spesifiknya - seperti `404 Not Found`, `Excluded by 'noindex' tag`, `Redirect error`, atau `Crawled - currently not indexed`. Mengeklik setiap kategori alasan akan menampilkan daftar URL yang terdampak; setelah memperbaiki masalah di situs, klik tombol "Validate Fix" agar Google memverifikasi ulang.
+
+GOOGLE SEARCH CONSOLE - ARTIKEL 5 - CORE WEB VITALS MOBILE USABILITY DAN LINKS
+Di bagian "Experience", laporan "Core Web Vitals" mengevaluasi kecepatan dan kenyamanan pengalaman halaman nyata pengunjung berdasarkan tiga metrik: LCP (kecepatan muat konten utama), INP (kelancaran respons interaksi klik), dan CLS (kestabilan tata letak agar tidak bergeser saat dimuat). Di bagian "HTTPS", pastikan seluruh halaman aman terenkripsi. Selain itu, menu "Links" di sidebar kiri bawah memperlihatkan daftar situs eksternal yang memberi tautan balik (Backlinks / Top linking sites) serta halaman mana di situs Anda yang memiliki tautan internal terbanyak.

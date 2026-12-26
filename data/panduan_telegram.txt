@@ -1,0 +1,34 @@
+PANDUAN PENGGUNA APLIKASI TELEGRAM
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+TELEGRAM - ARTIKEL 1 - CHANNELS GROUPS DAN PERBEDAANNYA
+Telegram menyediakan dua fitur komunitas utama dengan fungsi berbeda, yaitu "Channels" dan "Groups". Channel adalah alat siaran satu arah untuk mengirim pesan ke audiens tanpa batas jumlah pelanggan; hanya admin yang bisa memposting, dan setiap postingan menampilkan penghitung jumlah tayangan. Sebaliknya, Group adalah ruang diskusi interaktif dua arah yang mendukung hingga 200.000 anggota dalam satu supergroup, lengkap dengan fitur balasan, mention (@), jajak pendapat (Polls), pesan disematkan (Pinned messages), serta "Slow Mode" agar admin dapat membatasi jeda waktu antar pesan anggota.
+
+TELEGRAM - ARTIKEL 2 - PENYIMPANAN CLOUD DAN SAVED MESSAGES
+Seluruh riwayat chat, foto, dan berkas di Telegram tersimpan aman di infrastruktur cloud Telegram sehingga pengguna dapat login bersamaan di ponsel, tablet, laptop, dan desktop dengan sinkronisasi instan. Telegram mendukung unggahan berkas berukuran besar hingga 2 GB per file secara gratis (dan hingga 4 GB untuk pengguna Telegram Premium). Selain itu, tersedia ruang obrolan pribadi bernama "Saved Messages" yang berfungsi sebagai brankas catatan pribadi di cloud untuk menyimpan pesan terusan, tautan penting, pengingat, maupun dokumen lintas perangkat.
+
+TELEGRAM - ARTIKEL 3 - CHAT FOLDERS DAN PENGELOMPOKAN TAB
+Saat bergabung dengan banyak grup dan channel, daftar obrolan dapat dirapikan menggunakan fitur "Chat Folders" melalui menu "Settings" lalu "Folders" (atau "Chat Folders"). Pengguna dapat membuat tab kategori khusus seperti Kerja, Kuliah, Berita, atau Belum Dibaca ("Unread"), lalu menentukan chat, grup, channel, atau bot mana saja yang otomatis masuk atau dikecualikan dari folder tersebut. Susunan tab folder otomatis tersinkronisasi di seluruh perangkat yang terhubung ke akun Telegram yang sama.
+
+TELEGRAM - ARTIKEL 4 - PESAN TERJADWAL SILENT DAN EDIT PESAN
+Telegram memberikan kendali penuh atas pengiriman pesan melalui menu tahan tombol Kirim ("Send"). Tahan atau klik kanan tombol Kirim lalu pilih "Schedule Message" untuk menjadwalkan pesan agar terkirim otomatis pada tanggal dan jam tertentu (termasuk di Saved Messages sebagai pengingat pribadi). Pilihan "Send Without Sound" mengirim pesan tanpa membunyikan notifikasi di ponsel penerima agar tidak mengganggu di malam hari. Pesan yang sudah terkirim karena salah ketik juga dapat disunting lewat klik kanan atau ketuk pesan lalu pilih "Edit".
+
+TELEGRAM - ARTIKEL 5 - SECRET CHATS DAN KEAMANAN AKUN
+Meskipun chat reguler Telegram terenkripsi client-server di cloud, untuk komunikasi yang membutuhkan privasi maksimal tersedia fitur "Secret Chats". Buka profil kontak, klik menu titik tiga lalu pilih "Start Secret Chat". Secret Chat menggunakan enkripsi ujung ke ujung (end-to-end) murni per perangkat tanpa jejak di server cloud Telegram, melarang penerusan pesan (forwarding), memberi peringatan tangkapan layar, serta mendukung "Self-Destruct Timer" agar pesan dan foto otomatis lenyap setelah dibaca dalam hitungan detik hingga minggu. Untuk keamanan akun, aktifkan "Two-Step Verification" di Settings -> Privacy and Security.
+
+TELEGRAM - ARTIKEL 6 - BOTS TELEGRAM MINI APPS DAN PENCARIAN
+Bot di Telegram adalah akun otomatis berbasis perangkat lunak yang membantu berbagai tugas tanpa perlu instalasi aplikasi tambahan, mulai dari mengunduh ringkasan, mengelola grup, hingga layanan pelanggan; pengguna cukup memulai obrolan dan mengirim perintah seperti `/start` atau menekan tombol interaktif di dalam chat. Ekosistem "Telegram Mini Apps" bahkan memungkinkan aplikasi web lengkap berjalan langsung di dalam antarmuka Telegram. Untuk mencari pesan lama, gunakan ikon kaca pembesar di chat atau pencarian global dengan filter tanggal, pengirim, serta tab Media, Files, Links, dan Music.
+
+
+TELEGRAM - ARTIKEL 7 - TOPICS DALAM GRUP BESAR DAN HAK ADMIN
+Untuk grup komunitas atau tim kerja besar yang membahas banyak topik berbeda secara bersamaan, admin dapat mengaktifkan fitur "Topics" di menu "Edit Group" -> aktifkan "Topics". Grup akan berubah memiliki daftar sub-ruang terpisah (seperti #Umum, #Pertanyaan, #Pengumuman) layaknya forum di dalam satu grup sehingga diskusi tidak saling bertumpuk. Pada menu "Administrators" di pengaturan grup, pemilik grup dapat mengatur hak izin rinci setiap admin, termasuk hak menyematkan pesan, menghapus pesan, memblokir pengguna, dan mengelola obrolan suara.
+
+TELEGRAM - ARTIKEL 8 - POLLS KUIS DAN VIDEO VOICE CHATS GRUP
+Di dalam Group maupun Channel, admin atau anggota dapat membuat jajak pendapat interaktif dengan mengeklik ikon klip lampiran -> "Poll". Tersedia opsi "Anonymous Voting", "Multiple Answers", serta "Quiz Mode" yang memiliki satu jawaban benar dan penjelasan singkat saat pengguna memilih jawaban. Untuk diskusi langsung, admin grup atau channel dapat memulai "Voice Chat" atau "Video Chat" dari menu titik tiga di header grup dengan dukungan berbagi layar, perekaman sesi, serta fitur angkat tangan ("Raise Hand") bagi peserta.
+
+TELEGRAM - ARTIKEL 9 - PENGATURAN PRIVASI PENYIMPANAN DAN AUTO DOWNLOAD
+Telegram menyediakan kontrol ketat atas ruang penyimpanan ponsel dan privasi akun di menu "Settings". Masuk ke "Privacy and Security" untuk mengatur siapa yang boleh melihat nomor telepon Anda ("Nobody" atau "My Contacts"), Last Seen, foto profil, serta siapa yang diizinkan mengundang Anda ke grup ("Groups & Channels"). Masuk ke "Data and Storage" -> "Storage Usage" untuk menetapkan batas maksimal cache media dan auto-hapus media lama ("Keep Media") setelah 1 minggu atau 1 bulan tanpa menghapusnya dari cloud Telegram.
+
+TELEGRAM - ARTIKEL 10 - PINTASAN KEYBOARD PENTING TELEGRAM DESKTOP
+Aplikasi Telegram Desktop di Windows dan macOS mendukung navigasi penuh via keyboard. Tekan Ctrl+F untuk mencari di dalam obrolan yang sedang dibuka, Esc untuk menutup obrolan aktif atau jendela media, dan tombol panah atas di kotak ketik kosong untuk langsung menyunting pesan terakhir Anda. Tekan Ctrl+Up/Down untuk berpindah ke obrolan sebelumnya atau berikutnya, Ctrl+Shift+M untuk membuka Saved Messages secara instan, serta gunakan format teks cepat seperti `**tebal**`, `__miring__`, `~~coret~~`, dan `||spoiler||` untuk menyembunyikan teks kejutan.

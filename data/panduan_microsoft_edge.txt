@@ -1,0 +1,15 @@
+PANDUAN PENGGUNA APLIKASI MICROSOFT EDGE
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+MICROSOFT EDGE - ARTIKEL 1 - WORKSPACES VERTICAL TABS DAN SPLIT SCREEN
+Microsoft Edge memiliki fitur manajemen tab bawaan yang sangat produktif untuk layar lebar. Klik ikon menu tab di pojok kiri atas lalu pilih "Turn on vertical tabs" untuk memindahkan daftar tab ke bilah samping kiri sehingga judul tab panjang tetap terbaca jelas. Untuk membandingkan dua situs web secara berdampingan dalam satu tab, klik ikon "Split screen" di bilah alamat (atau tekan Ctrl+Shift+2). Selain itu, fitur "Workspaces" di pojok kiri atas memungkinkan tim berbagi satu kumpulan tab proyek secara real-time.
+
+MICROSOFT EDGE - ARTIKEL 2 - COLLECTIONS DROP DAN SIDEBAR COPILOT
+Fitur "Collections" di bilah alat kanan atas membantu mengumpulkan tautan halaman web, gambar, dan catatan riset ke dalam folder khusus yang dapat diekspor ke Word atau Excel. Di sebelah kanan layar terdapat "Sidebar" yang berisi akses cepat ke alat praktis serta ikon "Copilot" untuk merangkum artikel web panjang atau PDF yang sedang dibuka di tab kiri. Fitur "Drop" di sidebar juga berfungsi sebagai ruang obrolan pribadi untuk mengirim berkas dan catatan cepat antar perangkat Anda yang login akun Microsoft yang sama.
+
+MICROSOFT EDGE - ARTIKEL 3 - READ ALOUD PEMBACA PDF DAN SLEEPING TABS
+Microsoft Edge berfungsi sekaligus sebagai pembaca PDF andal yang mendukung penyorotan teks ("Highlight") dan coretan pena langsung di halaman PDF. Untuk mendengarkan artikel berita atau jurnal panjang sambil beristirahat, tekan Ctrl+Shift+U (atau klik ikon huruf A dengan gelombang suara di bilah alamat) untuk mengaktifkan "Read Aloud" dengan pilihan suara natural bahasa Indonesia maupun Inggris. Sementara di "Settings" -> "System and performance", aktifkan "Sleeping tabs" untuk menghemat baterai dan RAM laptop.
+
+MICROSOFT EDGE - ARTIKEL 4 - KEAMANAN TRACKING PREVENTION DAN INPRIVATE
+Di menu "Settings" -> "Privacy, search, and services", Edge menyediakan tiga tingkat "Tracking prevention" (Basic, Balanced, Strict) untuk memblokir pelacak iklan lintas situs tanpa ekstensi tambahan, serta perlindungan "Microsoft Defender SmartScreen" terhadap situs berbahaya dan unduhan malware. Tekan Ctrl+Shift+N untuk membuka jendela "InPrivate" saat tidak ingin riwayat penjelajahan dan cookie tersimpan di komputer.

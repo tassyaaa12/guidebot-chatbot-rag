@@ -1,0 +1,52 @@
+PANDUAN PENGGUNA APLIKASI ASANA
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+ASANA - ARTIKEL 1 - MEMAHAMI WORKSPACE PROJECT SECTION DAN TASK
+Asana mengatur pekerjaan tim dalam struktur hierarki yang jelas dari Workspace/Organization, Teams, Projects, Sections, hingga Tasks. Setiap "Project" mewakili satu inisiatif atau alur kerja tim dan dipecah menjadi beberapa "Sections" (bagian atau tahapan). Unit kerja terkecil adalah "Task", yang memiliki satu penanggung jawab utama ("Assignee"), tanggal jatuh tempo ("Due date"), deskripsi, serta kolom komentar. Di dalam satu task, pengguna dapat memecah pekerjaan menjadi beberapa "Subtasks" atau mengundang kolaborator ("Collaborators") agar mereka menerima pembaruan progres.
+
+ASANA - ARTIKEL 2 - TAMPILAN LIST BOARD TIMELINE DAN CALENDAR
+Satu proyek di Asana dapat dilihat dalam berbagai format tampilan melalui tab di bagian atas proyek tanpa mengubah datanya. Tampilan "List" menyajikan tugas dalam daftar tabel terstruktur yang cocok untuk melihat detail kolom kustom. Tampilan "Board" menyajikan kartu tugas ala papan Kanban yang dapat digeser antar kolom section. Tampilan "Timeline" menampilkan jadwal proyek bergaya Gantt chart lengkap dengan garis ketergantungan antar tugas ("Dependencies"), sedangkan "Calendar" memetakan seluruh tenggat waktu tugas ke dalam kalender bulanan atau mingguan.
+
+ASANA - ARTIKEL 3 - MENGELOLA MY TASKS DAN INBOX NOTIFIKASI
+Menu "My Tasks" di sidebar kiri mengumpulkan seluruh tugas yang ditugaskan kepada Anda dari berbagai proyek dalam satu daftar pribadi. Pengguna dapat mengelompokkan My Tasks ke dalam bagian seperti "Recently assigned", "Do today", "Do next week", dan "Do later" agar prioritas harian tetap fokus. Sementara itu, menu "Inbox" berfungsi sebagai pusat notifikasi terpadu tempat Anda menerima pembaruan komentar, penugasan baru, dan persetujuan tugas, serta langsung membalas atau menandai notifikasi sebagai arsip.
+
+ASANA - ARTIKEL 4 - CUSTOM FIELDS DAN TASK DEPENDENCIES
+Untuk melacak informasi spesifik seperti tingkat prioritas, estimasi biaya, atau status persetujuan, buka menu "Customize" di pojok kanan atas proyek lalu pilih "Fields" untuk menambahkan Custom Fields (dropdown, angka, atau teks). Selain itu, fitur "Dependencies" memungkinkan suatu tugas ditandai sebagai "Blocked by" (terhambat oleh tugas lain) atau "Blocking" melalui detail task; Asana akan otomatis memberi tahu ketika tugas prasyarat sudah selesai sehingga pekerjaan berikutnya siap dijalankan.
+
+ASANA - ARTIKEL 5 - OTOMATISASI ALUR KERJA DENGAN RULES
+Asana menyediakan pembuat otomatisasi tanpa kode bernama "Rules" melalui menu "Customize" lalu "Rules". Setiap aturan terdiri dari pemicu ("Trigger") seperti saat tugas dipindahkan ke section tertentu, saat Custom Field berubah, atau mendekati tenggat waktu, yang diikuti oleh aksi ("Action") seperti otomatis menugaskan anggota tim, menambahkan komentar, memindahkan tugas ke proyek lain, atau menandai tugas selesai. Fitur ini mengurangi pekerjaan manual yang berulang bagi manajer proyek.
+
+ASANA - ARTIKEL 6 - GOALS PORTFOLIOS DAN INTEGRASI APLIKASI
+Pada tingkat manajemen, "Portfolios" mengelompokkan beberapa proyek terkait dalam satu dasbor untuk memantau status kesehatan proyek ("On track", "At risk", "Off track") secara ringkas, sedangkan "Goals" menghubungkan proyek harian dengan sasaran strategis perusahaan. Asana juga terintegrasi dengan Slack, Microsoft Teams, Google Drive, Zoom, dan Jira sehingga pembaruan tugas dapat dikirim ke kanal chat tim dan berkas cloud dapat dilampirkan langsung ke dalam task.
+
+
+ASANA - ARTIKEL 7 - MEMBUAT DAN MENGGUNAKAN TASK TEMPLATES
+Untuk tugas rutin yang selalu memiliki tahapan sama (seperti onboarding karyawan baru atau publikasi artikel mingguan), tim dapat membuat "Task Templates" melalui menu "Customize" di pojok kanan atas proyek lalu memilih "Task templates" dan "+ Add task template". Di dalam template, tentukan judul bawaan, penanggung jawab default, rentang tenggat waktu relatif (misalnya 3 hari setelah dibuat), daftar subtasks, serta custom fields. Setiap kali pengguna mengeklik panah di sebelah tombol "+ Add task", template tersebut siap dipakai dengan satu klik tanpa mengetik ulang dari nol.
+
+ASANA - ARTIKEL 8 - FORMULIR ASANA FORMS UNTUK PERMINTAAN MASUK
+Asana "Forms" mempermudah tim menerima permintaan pekerjaan dari divisi lain atau klien eksternal dalam format yang seragam. Buka menu "Customize" lalu pilih "Forms" untuk merancang formulir, menghubungkan setiap pertanyaan formulir ke Custom Fields di proyek, serta mengatur bagian dan pertanyaan bercabang (branching) agar pertanyaan relevan saja yang tampil. Setelah tautan formulir disalin dan dibagikan, setiap jawaban yang dikirim otomatis menciptakan sebuah Task baru di proyek tujuan lengkap dengan seluruh lampiran dan deskripsinya.
+
+ASANA - ARTIKEL 9 - MILESTONES DAN APPROVALS DALAM PROYEK
+Di dalam proyek Asana, terdapat dua tipe tugas khusus selain tugas biasa, yaitu "Milestones" dan "Approvals". Milestone (ditandai ikon wajik hijau) mewakili titik pencapaian penting dalam proyek seperti peluncuran produk atau akhir fase desain, dan dapat dibuat dari panah dropdown "+ Add task" -> "Add milestone". Sementara itu, tipe tugas "Approval" menyediakan tiga tombol keputusan cepat ("Approve", "Request changes", dan "Reject") bagi peninjau sehingga proses persetujuan desain, dokumen, atau anggaran tercatat jelas tanpa membingungkan utas komentar.
+
+ASANA - ARTIKEL 10 - BEBAN KERJA TIM DENGAN WORKLOAD VIEW
+Fitur "Workload" di dalam menu "Portfolios" (tersedia pada paket tertentu) membantu manajer proyek memantau kapasitas kerja setiap anggota tim lintas proyek agar tidak ada yang kelebihan beban. Manajer dapat mengatur kapasitas maksimal per minggu berdasarkan jumlah tugas atau bobot jam/poin dari Custom Field. Jika seorang anggota tim memiliki terlalu banyak tugas pada minggu yang sama, grafik beban kerjanya berubah menjadi indikator merah sehingga manajer dapat langsung menyeret tugas di tampilan Workload ke hari lain atau ke anggota tim yang masih longgar.
+
+ASANA - ARTIKEL 11 - MENGGUNAKAN ASANA DASHBOARDS UNTUK PELAPORAN
+Setiap proyek dan portfolio memiliki tab "Dashboard" di bagian atas yang menampilkan grafik visual kondisi pekerjaan secara real-time. Secara bawaan tersedia kartu angka total tugas, tugas belum selesai, tugas terlambat, serta grafik distribusi tugas per section dan per anggota tim. Pengguna dapat mengeklik "+ Add chart" untuk membuat grafik batang, donat, garis tren penyelesaian tugas (Burnup chart), atau grafik berdasarkan Custom Field tertentu, lalu mengunduh grafik sebagai gambar untuk bahan presentasi rapat.
+
+ASANA - ARTIKEL 12 - MENGIRIM PESAN PROYEK DAN STATUS UPDATE
+Tab "Overview" di setiap proyek memuat ringkasan tujuan proyek, peran anggota tim, sumber daya kunci, serta panel pembaruan status berkala ("Status updates"). Manajer proyek dapat mengeklik "Update status" di sisi kanan tab Overview, memilih status "On track" (hijau), "At risk" (kuning), atau "Off track" (merah), lalu menulis ringkasan pencapaian minggu ini beserta kendala yang dihadapi. Seluruh anggota proyek dan pengikut portfolio otomatis menerima notifikasi pembaruan status tersebut.
+
+ASANA - ARTIKEL 13 - PENCARIAN LANJUTAN DAN SAVED SEARCHES
+Kolom pencarian di bagian atas Asana mendukung "Advanced search" dengan mengeklik tombol filter atau ikon opsi pencarian di ujung kanan kotak cari. Pengguna dapat menyaring tugas dari seluruh proyek berdasarkan Assignee, proyek tertentu, tanggal selesai, Custom Fields, atau status apakah tugas belum selesai ("Incomplete") atau terlambat. Hasil pencarian yang sering dipantau - seperti "Semua tugas prioritas tinggi yang dibuat oleh saya" - dapat disimpan dengan mengeklik ikon bintang "Save report" agar muncul permanen di sidebar kiri.
+
+ASANA - ARTIKEL 14 - MULTI HOMING SATU TUGAS DI BANYAK PROYEK
+Salah satu fitur unik Asana adalah "Multi-homing", yaitu menautkan satu Task yang sama ke lebih dari satu proyek tanpa menduplikasinya. Di jendela detail task bagian "Projects", klik tanda "+" lalu ketik nama proyek kedua atau ketiga yang relevan (atau tekan pintasan Tab+P). Dengan cara ini, perubahan deskripsi, komentar, maupun status selesai di satu proyek otomatis tercermin di semua proyek lain tempat tugas tersebut berada, sehingga rapat lintas divisi selalu melihat informasi yang sama.
+
+ASANA - ARTIKEL 15 - PROYEK TEMPLATE DAN ARSIP PROYEK SELESAI
+Ketika sebuah proyek berjalan sukses dan polanya ingin diulang, klik panah dropdown di sebelah nama proyek lalu pilih "Save as template" untuk menyimpannya ke galeri template organisasi. Sebaliknya, jika sebuah proyek sudah rampung dan tidak lagi aktif dikerjakan, buka menu dropdown nama proyek lalu pilih "Archive" agar proyek tidak memenuhi sidebar kiri tetapi seluruh riwayat tugas, komentar, dan berkasnya tetap tersimpan aman serta dapat dicari atau dipulihkan kapan saja.
+
+ASANA - ARTIKEL 16 - PINTASAN KEYBOARD PENTING ASANA
+Asana memiliki banyak pintasan keyboard untuk mengelola tugas dengan cepat tanpa mouse. Tekan Tab+Q untuk Quick Add membuat tugas baru dari halaman mana saja, Tab+N untuk menambah section baru, Tab+M untuk menugaskan tugas ke diri sendiri ("Assign to me"), dan Tab+D untuk langsung membuka pemilih tanggal jatuh tempo. Tekan Tab+P untuk menambahkan tugas ke proyek lain, Ctrl+Enter untuk menandai tugas selesai, serta tekan Tab+/ atau Ctrl+/ untuk melihat daftar lengkap pintasan keyboard Asana.

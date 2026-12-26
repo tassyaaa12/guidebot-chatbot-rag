@@ -1,0 +1,15 @@
+PANDUAN PENGGUNA APLIKASI ADOBE LIGHTROOM
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+ADOBE LIGHTROOM - ARTIKEL 1 - MENGIMPOR FOTO CATALOG DAN PENILAIAN CULLING
+Adobe Lightroom (Lightroom Classic maupun Lightroom Cloud) adalah aplikasi standar fotografer untuk mengorganisasi dan mengolah warna foto secara non-destruktif tanpa mengubah berkas RAW/JPG asli. Klik "Add Photos" (atau "Import" di Classic) untuk memasukkan foto dari kartu SD kamera atau folder komputer. Saat memilih foto terbaik dari ratusan jepretan (culling), gunakan tombol angka 1-5 di keyboard untuk memberi peringkat bintang, tombol P untuk menandai foto pilihan ("Pick"), dan tombol X untuk menandai foto gagal ("Reject").
+
+ADOBE LIGHTROOM - ARTIKEL 2 - KOREKSI PENCAHAYAAN LIGHT DAN WARNA COLOR
+Pada panel penyuntingan "Edit", buka bagian "Light" untuk menyeimbangkan pencahayaan foto menggunakan penggeser "Exposure" (kecerahan keseluruhan), "Contrast", "Highlights" (menyelamatkan detail langit terang), "Shadows" (menerangkan area gelap), serta "Whites" dan "Blacks". Di bawahnya, bagian "Color" menyediakan penggeser "Temp" dan "Tint" (White Balance), "Vibrance" (menaikkan warna redup tanpa merusak warna kulit), serta "Color Mixer" (HSL) untuk mengubah Hue, Saturation, dan Luminance warna tertentu secara terpisah.
+
+ADOBE LIGHTROOM - ARTIKEL 3 - PRESETS MASKING AI DAN HEALING TOOL
+Untuk mempercepat alur kerja penyuntingan dengan gaya warna konsisten, buka panel "Presets" guna menerapkan filter warna bawaan maupun buatan sendiri, serta klik kanan foto -> "Copy Edit Settings" dan "Paste" ke puluhan foto lain sekaligus. Pada panel "Masking" (ikon lingkaran titik-titik), Lightroom menyediakan seleksi otomatis berbasis AI seperti "Select Subject", "Select Sky", dan "Select Background" untuk mengedit pencahayaan langit atau subjek tanpa memengaruhi bagian lain foto. Gunakan alat "Healing" (penghapus noda) untuk membersihkan debu sensor atau objek kecil pengganggu.
+
+ADOBE LIGHTROOM - ARTIKEL 4 - CROP GEOMETRY DAN EKSPOR BERKAS FINAL
+Klik ikon "Crop" (pintasan C) untuk meluruskan garis cakrawala yang miring (Straighten) atau memotong foto sesuai rasio aspek media sosial seperti `4:5`, `1:1`, atau `16:9`. Setelah selesai menyunting, klik ikon "Share" -> "Export" (Ctrl+Shift+E) guna menyimpan salinan foto final dalam format JPG (atur Quality 80-100% dan resolusi sisi panjang untuk web/cetak) atau format TIFF tanpa kompresi.

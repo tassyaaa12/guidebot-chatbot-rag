@@ -1,0 +1,28 @@
+PANDUAN PENGGUNA APLIKASI LOOM
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+LOOM - ARTIKEL 1 - MEREKAM LAYAR KAMERA DAN SUARA DENGAN CEPAT
+Loom adalah alat komunikasi video asinkron untuk merekam layar komputer, wajah lewat webcam, dan suara narasi secara bersamaan agar tim tidak perlu selalu mengadakan rapat langsung. Melalui ekstensi browser Chrome atau aplikasi desktop Loom, klik ikon Loom lalu pilih mode perekaman: "Screen and Camera" (layar penuh dengan gelembung wajah di sudut), "Screen Only", atau "Camera Only". Pilih area tangkapan ("Full screen", "Window", atau "Current tab"), pastikan mikrofon aktif, klik "Start Recording", dan gunakan bilah kontrol di samping layar untuk menjeda ("Pause"), menggambar coretan sorot ("Drawing tool"), atau menghentikan rekaman.
+
+LOOM - ARTIKEL 2 - MEMBAGIKAN TAUTAN VIDEO DAN MENGATUR PRIVASI
+Begitu tombol "Stop" ditekan, Loom langsung mengunggah video ke cloud dan menyalin tautan video ke clipboard sehingga Anda cukup menempelkannya di Slack, email, Notion, atau Jira untuk langsung ditonton tanpa perlu mengunduh berkas besar. Di halaman pemutar video Loom, klik tombol "Share" di pojok kanan atas untuk mengatur hak akses apakah video terbuka bagi siapa saja yang memiliki tautan ("Anyone with the link can view"), terbatas hanya untuk anggota Workspace, atau dilindungi kata sandi ("Password protected").
+
+LOOM - ARTIKEL 3 - MEMOTONG VIDEO TRIM DAN CALL TO ACTION
+Jika ada bagian awal yang ragu-ragu atau jeda panjang di tengah rekaman, Loom menyediakan editor ringan langsung di browser melalui menu "Edit" -> "Trim and stitch" di sisi kanan video. Tandai segmen yang ingin dibuang pada garis waktu lalu klik "Remove" dan "Save changes" tanpa merusak tautan asli yang sudah dibagikan. Pengguna paket berbayar juga dapat menambahkan tombol tautan interaktif ("Add call-to-action") yang muncul di layar video untuk mengarahkan penonton ke formulir, dokumen, atau situs tertentu.
+
+LOOM - ARTIKEL 4 - TRANSKRIP OTOMATIS KOMENTAR TIMESTAMP DAN REAKSI
+Setiap video yang diunggah ke Loom otomatis diproses menjadi transkrip teks ("Transcript") dan ringkasan AI beserta bab video otomatis (pada paket berbayar) sehingga penonton bisa mencari kata tertentu atau melompat ke bagian penting tanpa menonton seluruh durasi. Di bawah pemutar video, rekan tim dapat memberikan reaksi emoji langsung pada detik tertentu atau menulis komentar yang otomatis menandai timestamp video; mengeklik timestamp di komentar langsung memutar video tepat di detik tersebut.
+
+
+LOOM - ARTIKEL 5 - MEMBUAT FOLDERS SPACES DAN LIBRARY VIDEO TIM
+Semua video yang direkam di Loom tersimpan rapi di "My Library" pada situs loom.com. Untuk menjaga kerapian saat koleksi video mencapai ratusan buah, klik "New folder" guna mengelompokkan video berdasarkan proyek, klien, atau panduan onboarding, serta manfaatkan "Spaces" bersama di sidebar kiri agar seluruh anggota tim dapat mengakses video SOP, demo fitur, dan pembaruan mingguan di satu tempat terpusat tanpa harus meminta tautan ulang satu per satu.
+
+LOOM - ARTIKEL 6 - LOOM AI RINGKASAN BAB OTOMATIS DAN HAPUS JEDA
+Dengan fitur tambahan "Loom AI" (tersedia di paket Business + AI / Enterprise), setiap video yang selesai direkam otomatis dibuatkan judul yang relevan, ringkasan poin penting ("Summary"), daftar bab video ("Chapters") yang dapat diklik, serta daftar tindakan ("Tasks"). Selain itu, Loom AI menyediakan fitur "Filler word removal" dan "Silence removal" untuk memotong otomatis kata pengisi ("umm", "err") dan jeda hening panjang dari rekaman sehingga durasi video menjadi lebih singkat dan enak ditonton.
+
+LOOM - ARTIKEL 7 - MENGGAMBAR ANOTASI DAN LATAR KAMERA VIRTUAL
+Saat merekam menggunakan aplikasi desktop Loom, pengguna memiliki kontrol visual tambahan agar presentasi lebih menarik. Klik ikon kuas di bilah kontrol samping kiri untuk menggambar garis sorot atau panah sementara di layar saat menjelaskan bagian tertentu (coretan otomatis memudar setelah beberapa detik agar tidak mengotori layar). Pada pengaturan kamera sebelum mulai merekam, pengguna dapat memilih ukuran gelembung kamera (kecil, besar, layar penuh) serta mengaktifkan efek blur latar belakang atau bingkai kamera khusus.
+
+LOOM - ARTIKEL 8 - MENYEMATKAN VIDEO EMBED DAN STATISTIK PENONTON
+Video Loom dapat disematkan langsung sebagai pemutar interaktif di dalam halaman Notion, Confluence, Google Docs, Jira, atau situs web CMS dengan mengeklik tombol "Share" -> "Embed" lalu menyalin kode HTML iframe (atau cukup menempelkan tautan Loom langsung di Notion/Slack/Linear yang otomatis berubah menjadi pemutar mini). Di bawah video pada halaman Loom, tab "Insights" menampilkan jumlah total tayangan, daftar anggota tim yang sudah menonton ("Who watched"), serta grafik di detik mana penonton berhenti menonton.

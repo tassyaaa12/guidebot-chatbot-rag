@@ -1,0 +1,28 @@
+PANDUAN PENGGUNA APLIKASI GOOGLE KEEP
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GOOGLE KEEP - ARTIKEL 1 - MEMBUAT CATATAN TEKS DAN DAFTAR CENTANG
+Catatan baru di Google Keep dibuat melalui situs keep.google.com atau aplikasi seluler dengan menekan kotak "Take a note" ("Buat catatan") di bagian atas halaman. Pengguna dapat mengetik judul pada kolom "Title" dan isi catatan di bawahnya, lalu menekan "Close" agar tersimpan otomatis ke akun Google. Untuk membuat daftar belanja atau daftar tugas interaktif, klik ikon kotak centang ("New list") di sebelah kanan kotak catatan atau buka menu tiga titik ("More") lalu pilih "Show checkboxes". Setiap item pada daftar dapat dicentang saat selesai, dipindahkan urutannya dengan menyeret ikon titik enam di sebelah kiri item, atau diindentasi menjadi sub-item agar daftar lebih terstruktur dan mudah dibaca.
+
+GOOGLE KEEP - ARTIKEL 2 - MEMO SUARA DAN GAMBAR DENGAN OCR
+Google Keep mendukung pencatatan cepat menggunakan suara maupun gambar melalui perangkat seluler maupun web. Untuk merekam memo suara di ponsel, ketuk ikon mikrofon di bilah bawah; Google Keep akan menyimpan rekaman audio sekaligus mentranskripsikan ucapan menjadi teks secara otomatis. Untuk menyisipkan gambar atau foto dokumen, klik ikon gambar ("Add image") lalu pilih berkas dari perangkat. Keunggulan utama gambar di Google Keep adalah fitur pengenalan teks optik (OCR): buka catatan yang memuat gambar teks, klik ikon tiga titik, lalu pilih "Grab image text" agar seluruh tulisan di dalam gambar disalin otomatis menjadi teks yang dapat disunting dan dicari lewat kolom pencarian.
+
+GOOGLE KEEP - ARTIKEL 3 - PENGINGAT BERBASIS WAKTU DAN LOKASI
+Setiap catatan dapat diberi pengingat agar tidak terlupakan melalui ikon lonceng ("Remind me") pada bilah alat di bagian bawah catatan. Pengguna dapat memilih pengingat berbasis waktu seperti nanti malam, besok pagi, minggu depan, atau memilih tanggal dan jam khusus termasuk opsi pengulangan harian, mingguan, maupun bulanan. Selain waktu, aplikasi seluler Google Keep mendukung pengingat berbasis lokasi ("Pick place") dengan mengetik nama tempat atau alamat tertentu. Saat perangkat mendeteksi pengguna tiba di lokasi tersebut (misalnya kantor atau toko), notifikasi catatan akan muncul otomatis di layar ponsel dan terhubung dengan Google Calendar.
+
+GOOGLE KEEP - ARTIKEL 4 - LABEL WARNA DAN SEMATKAN CATATAN
+Agar ratusan catatan tetap rapi, Google Keep menyediakan sistem pengorganisasian memakai warna, latar gambar, label, dan fitur sematkan (Pin). Klik ikon palet ("Background options") pada catatan untuk memberi warna latar belakang berbeda bagi setiap kategori, misalnya kuning untuk ide, biru untuk pekerjaan, dan hijau untuk pribadi. Untuk menambahkan label kategori, klik ikon tiga titik lalu pilih "Add label", atau ketik tanda pagar (#) diikuti nama label langsung di dalam isi catatan. Catatan yang sangat penting dapat disematkan ke bagian paling atas halaman utama dengan menekan ikon paku payung ("Pin note") di sudut kanan atas catatan.
+
+GOOGLE KEEP - ARTIKEL 5 - KOLABORASI CATATAN DAN INTEGRASI GOOGLE DOCS
+Catatan di Google Keep dapat dibagikan untuk dikerjakan bersama keluarga atau rekan kerja secara real-time. Buka catatan, klik ikon orang dengan tanda tambah ("Collaborator") di bilah bawah, lalu masukkan alamat email rekan yang diundang dan tekan "Save". Setiap perubahan atau item centang yang diperbarui oleh kolaborator akan langsung tersinkronisasi di semua perangkat. Selain itu, catatan Keep dapat langsung dikirim ke Google Docs dengan menekan ikon tiga titik lalu memilih "Copy to Google Docs", atau dibuka langsung dari panel samping kanan saat sedang menyunting dokumen di Google Docs maupun Gmail.
+
+GOOGLE KEEP - ARTIKEL 6 - ARSIP SAMPAH DAN PENCARIAN CATATAN
+Catatan yang sudah selesai tetapi masih ingin disimpan untuk referensi dapat dipindahkan dari halaman utama ke arsip tanpa menghapusnya. Klik ikon kotak panah ke bawah ("Archive") pada bilah bawah catatan, dan buka menu "Archive" di sidebar kiri bila ingin melihatnya kembali atau menekan "Unarchive". Jika ingin menghapus catatan, buka menu tiga titik lalu pilih "Delete note"; catatan akan masuk ke folder "Trash" selama tujuh hari sebelum terhapus permanen. Untuk menemukan catatan lama dengan cepat, gunakan kolom "Search" di bagian atas yang otomatis menyaring berdasarkan jenis (Reminders, Lists, Images, Audio), label, warna, maupun orang yang dibagikan.
+
+
+GOOGLE KEEP - ARTIKEL 7 - MENGGAMBAR CORETAN SKETSA DI DALAM CATATAN
+Google Keep menyediakan kanvas gambar bawaan untuk membuat sketsa cepat, tanda tangan, atau diagram tangan bebas. Di web maupun ponsel, klik ikon kuas ("New note with drawing") di sebelah kotak catatan atau buka catatan yang ada -> menu titik tiga -> "Add drawing". Pengguna dapat memilih jenis pena, spidol, atau stabilo dengan berbagai ukuran dan warna, memakai penggaris atau penghapus, serta menambahkan latar garis/kotak ("Grid") agar gambar lebih rapi sebelum menutupnya untuk menyimpan ke dalam catatan.
+
+GOOGLE KEEP - ARTIKEL 8 - EKSTENSI CHROME GOOGLE KEEP DAN PINTASAN KEYBOARD
+Memasang ekstensi "Google Keep Chrome Extension" memungkinkan penyimpanan tautan halaman web, cuplikan teks terseleksi, atau gambar dari internet ke Google Keep dengan satu klik ikon ekstensi di pojok kanan atas Chrome (lengkap dengan catatan dan label). Di halaman web keep.google.com, pintasan keyboard mempercepat navigasi: tekan C untuk membuat catatan teks baru, L untuk membuat daftar centang baru, `/` untuk melompat ke kolom pencarian, J dan K untuk berpindah antar catatan, E untuk mengarsipkan, dan tekan tanda tanya (?) untuk melihat semua pintasan.

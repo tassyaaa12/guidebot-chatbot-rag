@@ -1,0 +1,15 @@
+PANDUAN PENGGUNA APLIKASI UBUNTU
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+UBUNTU - ARTIKEL 1 - TERMINAL DASAR NAVIGASI DIREKTORI DAN BERKAS
+Ubuntu adalah distribusi Linux populer untuk desktop, server cloud, dan pengembangan perangkat lunak. Buka terminal dengan pintasan Ctrl+Alt+T. Perintah navigasi dasar meliputi `pwd` (menampilkan direktori aktif saat ini), `ls -la` (melihat seluruh daftar berkas termasuk yang tersembunyi), dan `cd nama_folder` (berpindah direktori, atau `cd ..` untuk naik satu tingkat). Untuk mengelola berkas, gunakan `mkdir folder_baru` (membuat folder), `cp sumber tujuan` (menyalin), `mv asal tujuan` (memindahkan atau mengganti nama), serta `rm nama_file` (menghapus berkas, atau `rm -r folder` untuk folder).
+
+UBUNTU - ARTIKEL 2 - MANAJEMEN PAKET APT DAN SNAP STORE
+Di Ubuntu, perangkat lunak dipasang dan diperbarui secara aman melalui repositori resmi menggunakan manajer paket `apt` di terminal dengan hak akses administrator (`sudo`). Selalu jalankan `sudo apt update` terlebih dahulu untuk menyegarkan daftar paket terbaru, lalu `sudo apt upgrade` untuk memperbarui sistem, dan `sudo apt install nama-paket` (misalnya `sudo apt install git curl htop`) untuk memasang aplikasi baru. Selain `apt`, aplikasi desktop grafis modern tersedia di "App Center" melalui paket `snap` (`snap install code --classic`).
+
+UBUNTU - ARTIKEL 3 - HAK AKSES CHMOD CHOWN DAN PENGGUNA SUDO
+Linux menerapkan sistem izin berkas yang ketat untuk pemilik (Owner), grup (Group), dan lainnya (Others) dengan tiga jenis izin: Baca (`r`=4), Tulis (`w`=2), dan Eksekusi (`x`=1). Periksa izin dengan `ls -l`, ubah izin memakai `chmod +x skrip.sh` (membuat berkas dapat dijalankan sebagai skrip) atau `chmod 644 config.txt` / `chmod 600 kunci.pem` untuk berkas SSH sensitif, dan ubah kepemilikan berkas dengan `sudo chown user:group nama_file`.
+
+UBUNTU - ARTIKEL 4 - LAYANAN SYSTEMCTL PROCESS MONITORING DAN FIREWALL UFW
+Untuk mengelola layanan latar belakang (daemon) seperti Nginx, PostgreSQL, atau Docker di Ubuntu Server/Desktop, gunakan `sudo systemctl status nginx`, `start`, `stop`, `restart`, atau `enable` (agar otomatis berjalan saat booting). Pantau penggunaan CPU dan RAM secara langsung di terminal memakai `htop` (atau `top`), dan periksa sisa ruang disk dengan `df -h`. Untuk keamanan jaringan server, aktifkan firewall bawaan "UFW" (Uncomplicated Firewall) dengan `sudo ufw allow OpenSSH`, `sudo ufw allow 'Nginx Full'`, lalu `sudo ufw enable`.

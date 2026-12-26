@@ -1,0 +1,12 @@
+PANDUAN PENGGUNA APLIKASI RAYCAST
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+RAYCAST - ARTIKEL 1 - LAUNCHER CEPAT CALCULATOR DAN CLIPBOARD HISTORY
+Raycast adalah peluncur produktivitas (launcher) ultra-cepat untuk macOS (dan versi Windows) yang menggantikan Spotlight bawaan dengan kendali penuh via keyboard. Tekan pintasan utama (misalnya Option+Space atau Cmd+Space) untuk memanggil bilah pencarian Raycast dari aplikasi mana saja guna membuka aplikasi, mencari berkas, atau mengetik perhitungan matematika serta konversi mata uang/zona waktu langsung di bilah ketik (misalnya `150 USD to IDR` atau `10am PST in WIB`). Raycast juga memiliki "Clipboard History" bawaan untuk mencari dan menempelkan kembali teks, tautan, atau gambar yang pernah disalin sebelumnya.
+
+RAYCAST - ARTIKEL 2 - WINDOW MANAGEMENT SNIPPETS DAN QUICKLINKS
+Raycast menyediakan fitur "Window Management" bawaan tanpa perlu aplikasi terpisah seperti Magnet: ketik perintah "Left Half", "Right Half", "Maximize", atau atur pintasan keyboard khusus (Hotkeys) untuk menata jendela aplikasi di layar secara instan. Fitur "Snippets" memungkinkan penyimpanan templat teks panjang (seperti alamat email, balasan standar, atau potongan kode) yang otomatis mengembang saat Anda mengetik kata kunci pendek di mana saja, sedangkan "Quicklinks" membuka URL web atau pencarian Google/GitHub tertentu hanya dengan satu perintah.
+
+RAYCAST - ARTIKEL 3 - RAYCAST STORE EXTENSIONS DAN SCRIPT COMMANDS
+Kekuatan terbesar Raycast ada pada "Raycast Store" (ketik `Store` di bilah Raycast) yang berisi ribuan ekstensi gratis buatan komunitas dan resmi untuk mengendalikan aplikasi lain langsung dari launcher - seperti mencari catatan Notion, membuat tugas Linear/Todoist/Jira, mengontrol Spotify, mencari warna Tailwind CSS, atau melihat Pull Request GitHub. Pengembang juga dapat menulis "Script Commands" singkat dalam Bash, Python, atau Node.js untuk mengotomatiskan tugas lokal dengan satu ketikan tombol.

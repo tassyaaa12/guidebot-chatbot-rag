@@ -1,0 +1,22 @@
+PANDUAN PENGGUNA APLIKASI REDIS
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+REDIS - ARTIKEL 1 - PENYIMPANAN IN MEMORY KEY VALUE DAN TIPE DATA
+Redis (Remote Dictionary Server) adalah basis data in-memory super cepat yang menyimpan data di RAM sehingga mampu melayani ratusan ribu operasi per detik dengan latensi sub-milidetik. Redis paling sering dipakai untuk caching hasil database, penyimpanan sesi login pengguna, antrean pesan, dan papan peringkat (leaderboard). Selain tipe "String" dasar (`SET user:1 "Budi"` dan `GET user:1`), Redis mendukung struktur data kaya seperti "Hash" (menyimpan objek key-value di dalam satu kunci), "List" (antrean FIFO/LIFO), "Set" (himpunan unik), dan "Sorted Set" (himpunan terurut berdasarkan skor untuk leaderboard).
+
+REDIS - ARTIKEL 2 - MENGATUR KEDALUWARSA CACHE TTL DAN EVICTION
+Saat menggunakan Redis sebagai cache agar beban database utama (seperti PostgreSQL) berkurang, data cache sebaiknya diberi batas waktu hidup atau TTL (Time To Live) agar tidak usang dan tidak memenuhi RAM. Gunakan perintah `SET sesi:abc "data" EX 3600` (kedaluwarsa dalam 3600 detik / 1 jam), atau pasang masa berlaku pada kunci yang sudah ada dengan `EXPIRE kunci 300`, lalu periksa sisa waktunya memakai `TTL kunci`. Di berkas `redis.conf`, administrator juga mengatur kebijakan pembersihan memori (`maxmemory-policy allkeys-lru`) agar kunci yang paling jarang dipakai otomatis dihapus jika RAM penuh.
+
+REDIS - ARTIKEL 3 - PUB SUB STREAMS DAN REDIS INSIGHT GUI
+Selain penyimpanan kunci-nilai, Redis menyediakan pola pengiriman pesan real-time "Pub/Sub" (`PUBLISH channel "pesan"` dan `SUBSCRIBE channel`) untuk siaran notifikasi instan antar microservice, serta struktur "Redis Streams" (`XADD` / `XREADGROUP`) untuk antrean pesan persisten dengan consumer group yang andal seperti Kafka ringan. Untuk memeriksa isi kunci, memantau penggunaan memori, dan menjalankan perintah tanpa menghafal CLI, gunakan aplikasi grafis resmi gratis "Redis Insight" yang terhubung langsung ke server Redis lokal maupun cloud.
+
+
+REDIS - ARTIKEL 4 - PERSISTENSI DATA RDB SNAPSHOTS DAN AOF LOG
+Meskipun Redis menyimpan seluruh data di RAM untuk kecepatan maksimal, Redis menyediakan dua mekanisme persistensi ke disk agar data tidak hilang saat server restart. "RDB" (Redis Database) membuat salinan foto (snapshot) seluruh dataset secara berkala ke berkas `dump.rdb` sesuai interval konfigurasi (misalnya setiap 5 menit jika ada 100 perubahan). "AOF" (Append Only File) mencatat setiap perintah tulis yang masuk secara berurutan ke berkas log sehingga tingkat ketahanan datanya sangat tinggi (kehilangan maksimal hanya 1 detik dengan opsi `appendfsync everysec`).
+
+REDIS - ARTIKEL 5 - RATE LIMITING DAN DISTRIBUTED LOCKS DENGAN REDIS
+Karena perintah `INCR` dan `EXPIRE` di Redis berjalan secara atomik dalam satu thread, Redis sangat ideal untuk membangun "Rate Limiter" API - misalnya membatasi satu alamat IP hanya boleh memanggil endpoint login maksimal 10 kali per menit untuk mencegah serangan brute-force. Selain itu, pola `SET lock:order_123 "worker1" NX EX 30` (hanya berhasil jika kunci belum ada) dipakai luas sebagai "Distributed Lock" agar dua server pekerja tidak memproses pembayaran atau stok barang yang sama secara bersamaan.
+
+REDIS - ARTIKEL 6 - KEAMANAN REDIS ACL TLS DAN PIPELINING
+Pada server produksi, jangan pernah mengekspos port default Redis (`6379`) langsung ke internet publik. Wajibkan autentikasi kata sandi melalui `requirepass` atau sistem "ACL" (Access Control Lists) sejak Redis 6 untuk membuat pengguna dengan izin perintah terbatas, aktifkan enkripsi TLS untuk komunikasi lintas jaringan, dan ikat Redis hanya ke jaringan privat (`bind 127.0.0.1` atau IP VPC). Untuk meningkatkan throughput saat mengirim ribuan perintah sekaligus dari aplikasi, gunakan "Pipelining" agar seluruh perintah dikirim dalam satu perjalanan jaringan tanpa menunggu balasan satu per satu.

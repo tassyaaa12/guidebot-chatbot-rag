@@ -1,0 +1,22 @@
+PANDUAN PENGGUNA APLIKASI ZAPIER
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+ZAPIER - ARTIKEL 1 - MEMBUAT ZAP OTOMATISASI TRIGGER DAN ACTION
+Zapier adalah platform otomatisasi tanpa kode yang menghubungkan lebih dari ribuan aplikasi web berbeda (seperti Gmail, Google Sheets, Slack, Notion, HubSpot, dan Shopify). Setiap alur kerja otomatis disebut "Zap" dan terdiri dari satu "Trigger" (kejadian pemicu di aplikasi pertama) diikuti satu atau beberapa "Actions" (tindakan yang dijalankan di aplikasi lain). Klik "+ Create" -> "Zaps", pilih aplikasi pemicu misalnya Google Forms ("New Form Response"), hubungkan akun Anda dan tekan "Test trigger" untuk mengambil contoh data, lalu pilih aplikasi aksi misalnya Slack ("Send Channel Message") dan petakan kolom data dari formulir ke isi pesan.
+
+ZAPIER - ARTIKEL 2 - FILTER BY ZAPIER FORMATTER DAN PATHS BERCABANG
+Untuk alur kerja yang lebih cerdas, Zapier menyediakan alat bawaan di antara langkah Trigger dan Action. Langkah "Filter by Zapier" memastikan Zap hanya berjalan lanjut jika syarat terpenuhi (misalnya hanya kirim notifikasi Slack bila nilai pesanan di atas Rp1.000.000). Langkah "Formatter by Zapier" mengubah format teks, tanggal, atau angka (seperti memisahkan nama depan/belakang atau mengubah format tanggal). Pada paket berbayar, fitur "Paths" memungkinkan percabangan logika `If/Else` (Path A dan Path B) di dalam satu Zap yang sama.
+
+ZAPIER - ARTIKEL 3 - MULTI STEP ZAPS WEBHOOKS DAN TASK HISTORY
+Selain otomatisasi dua langkah sederhana, pengguna dapat membuat "Multi-step Zaps" yang menjalankan beberapa aksi berurutan dari satu pemicu - misalnya saat ada pesanan baru di Shopify, catat ke Google Sheets, buat tugas di Asana, lalu kirim email ucapan terima kasih lewat Gmail. Untuk menghubungkan aplikasi internal atau API kustom yang belum ada di direktori Zapier, gunakan "Webhooks by Zapier". Seluruh riwayat eksekusi sukses maupun error dapat dipantau dan dijalankan ulang (Replay) melalui menu "Zap History" di sidebar kiri.
+
+
+ZAPIER - ARTIKEL 4 - ZAPIER TABLES INTERFACES DAN CHATBOTS
+Selain menghubungkan aplikasi pihak ketiga, Zapier modern menyediakan tiga alat bawaan tanpa kode di sidebar kiri. "Zapier Tables" berfungsi sebagai basis data spreadsheet tempat menyimpan data hasil Zap atau memicu otomatisasi saat baris diperbarui. "Zapier Interfaces" memungkinkan pembuatan formulir, portal pelanggan, atau papan kanban web tanpa koding yang langsung terhubung ke Tables dan Zaps. Sementara "Zapier Chatbots" membantu membuat asisten AI berbasis pengetahuan dokumen bisnis Anda untuk disematkan ke situs web.
+
+ZAPIER - ARTIKEL 5 - SCHEDULING DIGEST DAN PENANGANAN ERROR AUTOREPLAY
+Jika membutuhkan otomatisasi yang berjalan berdasarkan waktu tanpa pemicu aplikasi eksternal - seperti mengirim ringkasan laporan setiap hari Jumat sore - gunakan pemicu bawaan "Schedule by Zapier". Agar tidak membanjiri Slack dengan puluhan notifikasi terpisah sepanjang hari, gunakan "Digest by Zapier" untuk mengumpulkan seluruh data yang masuk ke dalam satu daftar lalu mengirimkannya sekaligus dalam satu pesan ringkasan harian. Pada paket Professional ke atas, aktifkan "Autoreplay" agar Zapier otomatis mencoba ulang tugas yang gagal akibat gangguan API sementara.
+
+ZAPIER - ARTIKEL 6 - KEAMANAN CONNECTIONS FOLDER TIM DAN EKSPOR
+Di dalam menu "Apps" (App Connections), pengguna dapat mengelola seluruh akun aplikasi yang terhubung ke Zapier serta mencabut atau menyambungkan ulang token OAuth yang kedaluwarsa. Untuk tim besar, kelompokkan Zap ke dalam "Folders" per departemen dan atur hak akses berbagi folder. Selalu perhatikan jumlah "Tasks" bulanan pada dasbor penggunaan (Usage): hanya aksi yang berhasil berjalan dan melewati Filter yang dihitung sebagai pemakaian kuota Task.

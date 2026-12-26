@@ -1,0 +1,40 @@
+PANDUAN PENGGUNA APLIKASI DOCKER
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+DOCKER - ARTIKEL 1 - MEMAHAMI IMAGE CONTAINER DAN DOCKERFILE
+Docker mengemas aplikasi beserta seluruh pustaka, dependensi, dan konfigurasinya ke dalam unit standar bernama "Container" agar berjalan konsisten di laptop pengembang maupun server produksi. "Docker Image" adalah cetakan (blueprint) baca-saja berisi sistem dan aplikasi, sedangkan "Container" adalah instans berjalan yang dibuat dari Image tersebut. Untuk membangun Image kustom sendiri, buatlah berkas bernama `Dockerfile` berisi instruksi seperti `FROM`, `WORKDIR`, `COPY`, `RUN`, dan `CMD`, lalu jalankan perintah `docker build -t nama-aplikasi:1.0 .` di terminal.
+
+DOCKER - ARTIKEL 2 - MENJALANKAN DAN MENGELOLA CONTAINER DENGAN CLI
+Untuk mengunduh image dari Docker Hub dan langsung menjalankannya sebagai container, gunakan `docker run -d -p 8080:80 --name web-saya nginx` (flag `-d` untuk berjalan di latar belakang, `-p` memetakan port host ke port container, dan `--name` memberi nama unik). Periksa container yang sedang aktif dengan `docker ps`, atau tambahkan `-a` (`docker ps -a`) untuk melihat termasuk container yang sudah berhenti. Gunakan `docker stop <nama>`, `docker start <nama>`, `docker logs -f <nama>` untuk memantau log secara langsung, dan `docker rm <nama>` untuk menghapus container yang sudah berhenti.
+
+DOCKER - ARTIKEL 3 - MASUK KE DALAM CONTAINER DAN MENGELOLA IMAGES
+Saat melakukan debugging, pengembang sering perlu menjalankan perintah langsung di dalam container yang sedang berjalan. Gunakan perintah `docker exec -it <nama-container> /bin/bash` (atau `sh` untuk image berbasis Alpine) untuk membuka shell interaktif di dalam container tersebut. Untuk melihat daftar seluruh image yang tersimpan lokal, jalankan `docker images`, unduh image tanpa langsung menjalankannya dengan `docker pull <nama-image>`, dan bersihkan image atau container tidak terpakai guna menghemat ruang disk dengan `docker system prune`.
+
+DOCKER - ARTIKEL 4 - PERSISTENSI DATA DENGAN DOCKER VOLUMES
+Secara bawaan, seluruh data yang ditulis di dalam sebuah container akan hilang ketika container tersebut dihapus. Agar data basis data atau berkas unggahan pengguna tetap aman, gunakan "Docker Volumes" yang dikelola terpisah oleh Docker. Buat volume dengan `docker volume create data-db`, lalu pasang saat menjalankan container menggunakan flag `-v data-db:/var/lib/postgresql/data`. Untuk pengembangan lokal di mana perubahan kode di laptop langsung terlihat di dalam container, gunakan "Bind Mount" dengan `-v $(pwd):/app` agar folder lokal terhubung langsung ke direktori container.
+
+DOCKER - ARTIKEL 5 - JARINGAN DOCKER NETWORK DAN KOMUNIKASI LAYANAN
+Agar beberapa container (misalnya container aplikasi web dan container database PostgreSQL) dapat saling berkomunikasi dengan aman menggunakan nama container sebagai hostname, buatlah jaringan virtual khusus dengan `docker network create jaringan-app`. Jalankan kedua container dengan flag `--network jaringan-app`, sehingga aplikasi cukup menghubungi host `db-postgres` tanpa perlu menghafal alamat IP internal container yang selalu berubah setiap kali restart.
+
+DOCKER - ARTIKEL 6 - ORKESTRASI MULTI CONTAINER DENGAN DOCKER COMPOSE
+Ketika aplikasi terdiri dari banyak layanan (frontend, backend, database, dan Redis), menjalankan `docker run` satu per satu sangat merepotkan. Buatlah berkas `docker-compose.yml` untuk mendefinisikan seluruh `services`, `ports`, `volumes`, `environment`, dan `networks` dalam satu tempat. Jalankan seluruh layanan sekaligus di latar belakang menggunakan `docker compose up -d`, pantau status semua layanan dengan `docker compose ps` atau `docker compose logs -f`, dan hentikan sekaligus bersihkan container serta jaringannya dengan `docker compose down`.
+
+DOCKER - ARTIKEL 7 - DOCKER HUB REGISTRY DAN DOCKER DESKTOP
+Docker Hub (hub.docker.com) adalah registri publik utama tempat mengunduh image resmi (seperti `python`, `node`, `postgres`, `redis`) maupun membagikan image buatan sendiri. Setelah membangun image dengan awalan username Anda (`docker build -t username/app:latest .`), login di terminal memakai `docker login` lalu unggah dengan `docker push username/app:latest`. Pada Windows dan macOS, aplikasi grafis "Docker Desktop" memudahkan pemantauan penggunaan CPU/RAM tiap container, melihat log, serta membersihkan volume dan image hanya lewat klik antarmuka.
+
+
+DOCKER - ARTIKEL 8 - MULTI STAGE BUILDS UNTUK UKURAN IMAGE RAMPING
+Saat membangun image produksi untuk aplikasi Go, React, atau Java, menyertakan seluruh compiler dan alat build membuat ukuran image membengkak hingga ratusan megabita. Solusinya adalah teknik "Multi-stage builds" di dalam `Dockerfile` dengan menuliskan lebih dari satu instruksi `FROM`. Tahap pertama (`FROM node:20 AS builder`) bertugas mengompilasi kode sumber, lalu tahap kedua (`FROM nginx:alpine`) hanya menyalin berkas hasil build (`COPY --from=builder /app/dist /usr/share/nginx/html`). Hasil akhirnya adalah image produksi yang sangat kecil, cepat diunduh, dan minim celah keamanan karena tidak membawa alat build yang tidak diperlukan.
+
+DOCKER - ARTIKEL 9 - VARIABEL LINGKUNGAN ENV DAN FILE DOTENV
+Aplikasi di dalam container sering membutuhkan konfigurasi berbeda antara pengembangan dan produksi seperti string koneksi database atau mode debug tanpa mengubah kode sumber. Di dalam `Dockerfile`, nilai bawaan dapat ditetapkan lewat `ENV PORT=8000`, sedangkan saat menjalankan container dapat disuntikkan lewat `docker run -e PORT=9000` atau `docker run --env-file .env`. Pada `docker-compose.yml`, bagian `environment:` atau `env_file: .env` memudahkan pengelolaan puluhan variabel secara terpusat sambil tetap menjaga berkas `.env` di luar repositori Git melalui `.gitignore`.
+
+DOCKER - ARTIKEL 10 - HEALTHCHECK DAN RESTART POLICIES DI PRODUKSI
+Agar layanan container tetap tangguh ketika terjadi gangguan sementara atau server restart, Docker menyediakan "Restart policies" dan "Healthcheck". Tambahkan `--restart unless-stopped` pada `docker run` (atau `restart: unless-stopped` di Compose) agar container otomatis menyala kembali jika crash atau setelah komputer reboot. Sementara itu, instruksi `HEALTHCHECK --interval=30s --timeout=5s CMD curl -f http://localhost/health || exit 1` di `Dockerfile` memungkinkan Docker memantau apakah aplikasi di dalam container benar-benar merespons sehat, bukan sekadar prosesnya hidup.
+
+DOCKER - ARTIKEL 11 - MEMBERSIHKAN RESOURCE DAN MEMANTAU STATISTIK
+Penggunaan Docker dalam jangka panjang sering menyisakan image usang (`<none>`), build cache, dan volume yatim yang memakan puluhan gigabita ruang penyimpanan. Jalankan `docker system df` untuk memeriksa rincian pemakaian disk oleh Images, Containers, Local Volumes, dan Build Cache. Gunakan `docker stats` untuk memantau pemakaian CPU, RAM, dan lalu lintas jaringan setiap container aktif secara langsung di terminal. Untuk membersihkan seluruh cache dan resource yang tidak terpakai dengan aman, jalankan `docker system prune -a` atau `docker volume prune` bila volume lama sudah tidak dibutuhkan.
+
+DOCKER - ARTIKEL 12 - DOCKER IGNORE DAN KEAMANAN NON ROOT USER
+Sama seperti `.gitignore`, buatlah berkas `.dockerignore` di sebelah `Dockerfile` berisi daftar folder seperti `node_modules`, `.venv`, `.git`, dan `.env` agar proses `docker build` tidak menyalin berkas berat atau rahasia ke dalam image. Dari sisi keamanan, secara bawaan proses di dalam container berjalan sebagai `root`; praktik terbaiknya adalah membuat pengguna non-root di `Dockerfile` menggunakan `RUN useradd -m appuser` diikuti `USER appuser` sebelum baris `CMD` agar aplikasi berjalan dengan hak akses terbatas.

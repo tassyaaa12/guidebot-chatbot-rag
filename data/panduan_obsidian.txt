@@ -1,0 +1,34 @@
+PANDUAN PENGGUNA APLIKASI OBSIDIAN
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+OBSIDIAN - ARTIKEL 1 - MEMAHAMI VAULT LOCAL FIRST DAN MARKDOWN
+Obsidian adalah aplikasi manajemen pengetahuan (Knowledge Base) yang bersifat "local-first", artinya seluruh catatan disimpan langsung sebagai berkas teks biasa berformat Markdown (.md) di dalam folder lokal komputer yang disebut "Vault". Karena menggunakan format terbuka di penyimpanan lokal, pengguna memiliki kendali penuh atas data pribadinya dan tetap bisa membaca atau menyunting catatan tanpa koneksi internet. Untuk memulai, pilih "Create new vault", tentukan nama dan lokasi folder di komputer, lalu tekan Ctrl+N untuk membuat catatan baru.
+
+OBSIDIAN - ARTIKEL 2 - TAUTAN DUA ARAH INTERNAL LINKS DAN BACKLINKS
+Kekuatan inti Obsidian adalah menautkan ide antar catatan menggunakan sintaks kurung siku ganda `[[Nama Catatan]]` (Wikilinks). Saat mengetik `[[`, Obsidian menampilkan daftar saran judul catatan yang sudah ada agar mudah dipilih; bila judul yang ditulis belum ada, mengeklik tautan tersebut otomatis membuat berkas catatan baru. Di panel sebelah kanan, tab "Backlinks" secara otomatis menampilkan daftar seluruh catatan lain yang merujuk ke catatan yang sedang dibuka ("Linked mentions") maupun kemunculan kata judul yang belum ditautkan ("Unlinked mentions").
+
+OBSIDIAN - ARTIKEL 3 - VISUALISASI PENGETAHUAN DENGAN GRAPH VIEW
+Fitur "Graph View" (pintasan Ctrl+G) memvisualisasikan seluruh catatan di dalam Vault sebagai titik-titik (nodes) yang saling terhubung oleh garis tautan (edges). Titik dengan banyak koneksi tampak lebih besar sehingga pengguna dapat melihat klaster topik utama maupun catatan yatim ("Orphans") yang belum terhubung ke mana pun. Di pojok kanan atas Graph View terdapat panel pengaturan untuk menyaring berdasarkan tag atau folder, memberi warna kelompok node, serta membuka "Local Graph" untuk melihat hubungan khusus di sekitar satu catatan aktif saja.
+
+OBSIDIAN - ARTIKEL 4 - TAGS PROPERTIES DAN DAILY NOTES
+Obsidian menyediakan beberapa cara mengklasifikasikan catatan selain folder. Gunakan tanda pagar seperti `#proyek` atau `#ide/artikel` untuk membuat tag bertingkat di mana saja dalam teks. Di bagian paling atas catatan, fitur "Properties" (YAML frontmatter, dibuka lewat Ctrl+;) memungkinkan penambahan metadata terstruktur seperti tanggal, penulis, status, atau alias. Selain itu, plugin inti "Daily Notes" membuat catatan harian otomatis bertanggal hari ini untuk mencatat jurnal kerja, daftar tugas, dan tautan rapat setiap hari.
+
+OBSIDIAN - ARTIKEL 5 - KANVAS VISUAL OBSIDIAN CANVAS
+Plugin inti "Canvas" menyediakan ruang kerja spasial tak terbatas untuk menyusun catatan, gambar, PDF, halaman web, dan kartu teks bebas secara visual. Klik ikon "Create new canvas" di bilah kiri, lalu seret berkas catatan dari File Explorer ke kanvas atau klik dua kali untuk membuat kartu teks baru. Kartu-kartu tersebut dapat dihubungkan dengan garis panah berlabel, dikelompokkan dalam bingkai warna, dan diperbesar atau diperkecil untuk memetakan alur proyek maupun papan riset tanpa mengubah isi asli berkas Markdown.
+
+OBSIDIAN - ARTIKEL 6 - CORE PLUGINS COMMUNITY PLUGINS DAN SINKRONISASI
+Obsidian dirancang modular melalui menu "Settings" (ikon roda gigi). Bagian "Core plugins" berisi fitur bawaan resmi seperti Command Palette (Ctrl+P), Quick Switcher (Ctrl+O), Templates, Outlines, dan Slides. Bagian "Community plugins" memungkinkan pemasangan ribuan pengaya buatan komunitas (seperti Dataview, Calendar, atau Excalidraw) setelah mengaktifkan mode plugin komunitas. Untuk menyinkronkan Vault antar perangkat komputer dan ponsel, pengguna dapat memakai layanan berbayar resmi "Obsidian Sync", atau menyimpan folder Vault di iCloud, OneDrive, maupun repositori Git.
+
+
+OBSIDIAN - ARTIKEL 7 - EMBED CATATAN TRANSPOSISI DAN CALLOUTS
+Selain menautkan catatan dengan `[[Nama Catatan]]`, Obsidian mendukung penyematan isi catatan atau bagian spesifiknya langsung ke dalam catatan lain menggunakan tanda seru di depan tautan, yaitu `![[Nama Catatan]]` atau `![[Nama Catatan#Judul Bagian]]`. Ketika catatan sumber diubah, isi yang disematkan otomatis ikut terbarui. Untuk membuat kotak sorotan informasi yang rapi seperti catatan peringatan, tips, atau ringkasan, gunakan sintaks Callout: `> [!note] Judul` atau `> [!warning]` diikuti baris teks di bawahnya.
+
+OBSIDIAN - ARTIKEL 8 - TEMPLATES DAN BOOKMARKS UNTUK AKSES CEPAT
+Plugin inti "Templates" memungkinkan pengguna menyimpan kerangka catatan standar (seperti template notulensi rapat atau ulasan buku) di satu folder khusus, lalu menyisipkannya ke catatan aktif dengan perintah "Templates: Insert template" di Command Palette (Ctrl+P); variabel seperti `{{date}}` dan `{{time}}` otomatis terisi tanggal dan waktu saat itu. Untuk catatan atau pencarian yang sering dibuka, klik menu titik tiga di kanan atas tab catatan lalu pilih "Bookmark" agar tersimpan di panel "Bookmarks" di sidebar kiri.
+
+OBSIDIAN - ARTIKEL 9 - SPLIT PANES TABS DAN WORKSPACES
+Obsidian mendukung pembukaan banyak catatan secara berdampingan seperti browser web modern. Klik tautan sambil menahan tombol Ctrl (Windows) atau Cmd (Mac) untuk membukanya di tab baru, atau klik ikon titik tiga di kanan atas tab -> "Split right" / "Split down" untuk membagi layar menjadi beberapa panel paralel sehingga Anda bisa membaca referensi di sebelah kiri sambil menulis draf di sebelah kanan. Plugin inti "Workspaces" memungkinkan penyimpanan tata letak panel tersebut agar dapat dipanggil ulang kapan saja.
+
+OBSIDIAN - ARTIKEL 10 - EKSPOR PDF DAN PINTASAN KEYBOARD OBSIDIAN
+Catatan Markdown di Obsidian dapat dibagikan ke orang yang tidak memakai Obsidian dengan mengekspornya menjadi dokumen PDF melalui menu titik tiga di pojok kanan atas catatan -> "Export to PDF...", lengkap dengan pengaturan ukuran kertas, margin, dan opsi menyertakan judul berkas. Pintasan keyboard penting di Obsidian meliputi Ctrl+O untuk Quick Switcher membuka catatan apa saja, Ctrl+P untuk Command Palette, Ctrl+Shift+F untuk pencarian global seluruh Vault, Ctrl+E untuk beralih antara mode Reading dan Editing, serta Ctrl+G untuk membuka Graph View.

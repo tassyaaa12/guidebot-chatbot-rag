@@ -1,0 +1,18 @@
+PANDUAN PENGGUNA APLIKASI WIX
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+WIX - ARTIKEL 1 - MEMBUAT SITUS DENGAN TEMPLATE ATAU WIX AI BUILDER
+Wix adalah platform pembuat situs web drag-and-drop ramah pemula yang mencakup hosting, templat desain, dan alat bisnis dalam satu dasbor. Setelah mendaftar di wix.com, klik "+ Create New Site" untuk memilih antara menjawab beberapa pertanyaan di "Wix AI Site Builder" agar tata letak halaman dibuatkan otomatis, atau memilih dari lebih dari 800 templat profesional berdasarkan kategori bisnis (Portofolio, Restoran, Toko Online, Konsultan). Di dalam Wix Editor, klik dua kali teks mana saja untuk menyunting isinya atau seret elemen ke posisi mana pun di kanvas.
+
+WIX - ARTIKEL 2 - MENAMBAH ELEMEN STRIPS PAGES DAN MENU NAVIGASI
+Pada bilah sisi kiri Wix Editor, klik tombol "+" ("Add Elements") untuk menyisipkan Text, Image, Button, Gallery, Decorative Shapes, Video, Contact Forms, maupun "Strips" (bagian bentang lebar penuh layar dengan latar foto atau warna). Untuk menambah halaman baru seperti Layanan atau Kontak dan mengatur urutan menu navigasi atas, klik ikon "Pages & Menu" di bilah kiri -> "Add Page", lalu seret halaman untuk mengurutkan atau menjadikannya sub-halaman dropdown.
+
+WIX - ARTIKEL 3 - MENGATUR TAMPILAN MOBILE DAN WIX STUDIO
+Karena mayoritas pengunjung membuka situs dari ponsel, klik ikon ponsel ("Switch to Mobile") di bilah atas kiri Wix Editor untuk memeriksa dan merapikan tampilan versi seluler secara khusus (mengubah ukuran huruf, menyusun ulang elemen, atau menyembunyikan elemen dekoratif berat) tanpa memengaruhi tampilan Desktop. Bagi agensi atau desainer yang menginginkan kontrol grid CSS responsif penuh di berbagai ukuran layar, tersedia editor lanjutan bernama "Wix Studio".
+
+WIX - ARTIKEL 4 - WIX APP MARKET TOKO ONLINE DAN WIX BOOKINGS
+Kemampuan situs Wix dapat diperluas lewat ikon "Add Apps" ("Wix App Market") di bilah kiri untuk memasang fitur resmi seperti "Wix Stores" (katalog produk, keranjang belanja, pembayaran), "Wix Bookings" (sistem pemesanan jadwal layanan/konsultasi), "Wix Blog", "Wix Events" (tiket acara), serta "Wix Chat" untuk obrolan langsung dengan pengunjung. Seluruh pesanan, janji temu, dan formulir masuk dikelola dari "Wix Dashboard" utama di luar editor.
+
+WIX - ARTIKEL 5 - SEO WIZ DOMAIN KUSTOM DAN PUBLIKASI SITUS
+Sebelum menerbitkan situs, buka "Site Settings" -> "SEO" di Wix Dashboard untuk menjalankan "SEO Setup Checklist" (panduan langkah-demi-langkah mengisi judul SEO, deskripsi meta, dan menghubungkan Google Search Console). Klik "Publish" di pojok kanan atas Editor untuk langsung menayangkan situs, dan setelah meningkatkan ke paket Premium, hubungkan domain kustom Anda melalui menu "Domains" di Dashboard agar situs memakai alamat resmi tanpa embel-embel `.wixsite.com`.

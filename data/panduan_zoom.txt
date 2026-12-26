@@ -28,3 +28,13 @@ Untuk berinteraksi selama rapat, peserta dapat menggunakan tombol "Chat" guna me
 
 ZOOM - ARTIKEL 9 - PINTASAN KEYBOARD PENTING ZOOM
 Aplikasi Zoom desktop di Windows menyediakan berbagai pintasan keyboard untuk kontrol cepat selama rapat. Tekan Alt+A untuk membisukan atau menyalakan mikrofon, Alt+V untuk menyalakan atau mematikan kamera, Alt+S untuk memulai atau menghentikan berbagi layar, dan Alt+Y untuk mengangkat atau menurunkan tangan. Untuk membuka atau menutup panel, tekan Alt+H untuk Chat dan Alt+U untuk daftar Participants. Tombol Alt+F1 beralih ke Speaker View, Alt+F2 ke Gallery View, dan Alt+F untuk masuk atau keluar dari mode layar penuh.
+
+
+ZOOM - ARTIKEL 10 - WHITEBOARD ANNOTATE DAN KOLABORASI VISUAL
+Zoom menyediakan fitur "Zoom Whiteboard" terintegrasi di tombol "Whiteboards" pada bilah kontrol rapat (atau di aplikasi desktop) untuk menggambar diagram, menempelkan sticky notes, dan melakukan brainstorming secara bersamaan bersama peserta rapat. Selain itu, saat seseorang sedang membagikan layar (Share Screen), host atau peserta yang diizinkan dapat mengeklik menu "View Options" di bagian atas layar -> "Annotate" untuk mencoret, memberi panah sorot, atau mengetik catatan langsung di atas layar yang dibagikan, lalu menyimpannya sebagai gambar PNG melalui tombol "Save".
+
+ZOOM - ARTIKEL 11 - LIVE TRANSCRIPTION CAPTIONS DAN INTERPRETASI BAHASA
+Untuk aksesibilitas dan kejelasan komunikasi, host dapat mengaktifkan "Automated Captions" (Live Transcription) melalui tombol "Show Captions" (ikon CC) di bilah kontrol bawah sehingga ucapan pembicara langsung diubah menjadi teks terjemahan/transkrip di layar dan dapat disimpan melalui "View Full Transcript". Pada paket Zoom berbayar tertentu, fitur "Language Interpretation" memungkinkan host menunjuk penerjemah manusia untuk saluran bahasa tertentu (misalnya Inggris dan Indonesia) sehingga peserta dapat memilih saluran audio bahasa yang ingin didengarkan melalui tombol ikon bola dunia "Interpretation".
+
+ZOOM - ARTIKEL 12 - PENGATURAN AUDIO SUPPRESS NOISE DAN VIRTUAL AVATARS
+Jika kondisi sekitar bising saat rapat, buka ikon panah di sebelah tombol "Mute" -> "Audio Settings", lalu atur "Suppress background noise" ke tingkat "Medium" atau "High" untuk meredam suara ketikan, kipas angin, maupun gonggongan; sebaliknya, pilih mode "Original sound for musicians" bila rapat digunakan untuk menyanyi atau memainkan alat musik agar suara instrumen tidak terpotong. Di bagian "Background & Effects" -> tab "Avatars", pengguna juga dapat memakai avatar animasi 3D yang meniru ekspresi wajah dan gerakan kepala secara real-time saat kamera tidak ingin menampilkan wajah asli.

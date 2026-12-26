@@ -28,3 +28,13 @@ Peserta dapat menggunakan fitur angkat tangan ("Raise Hand") agar tidak memotong
 
 GOOGLE MEET - ARTIKEL 9 - KONTROL PENYELENGGARA DAN KEAMANAN RAPAT
 Penyelenggara rapat dapat mengelola ketertiban peserta melalui ikon "Kontrol penyelenggara" (ikon gembok) atau daftar "Orang" ("People") di kanan bawah. Dari daftar peserta, penyelenggara dapat membisukan mikrofon peserta tertentu, menyematkan (pin) video pembicara, atau mengeluarkan peserta dari rapat. Melalui pengaturan "Kontrol penyelenggara", host juga dapat membatasi izin berbagi layar, mengirim pesan chat, atau mengaktifkan akses cepat sehingga tamu di luar undangan harus meminta izin masuk terlebih dahulu.
+
+
+GOOGLE MEET - ARTIKEL 10 - BREAKOUT ROOMS POLLING DAN TANYA JAWAB Q&A
+Pada akun Google Workspace tertentu, penyelenggara rapat dapat membuka panel "Activities" (ikon bentuk geometri di pojok kanan bawah) untuk menggunakan tiga fitur interaksi kelas/rapat besar. "Breakout rooms" membagi peserta ke ruang diskusi kelompok kecil lengkap dengan pengatur waktu otomatis. "Polls" memungkinkan penyelenggara meluncurkan jajak pendapat pilihan ganda secara langsung dan menampilkan grafiknya ke peserta. "Q&A" menyediakan tempat khusus bagi peserta untuk mengajukan pertanyaan dan memberi suara (upvote) tanpa tenggelam di dalam kotak chat.
+
+GOOGLE MEET - ARTIKEL 11 - PAPAN TULIS DIGITAL DAN MODE COMPANION
+Selama rapat di Google Meet, peserta dapat berkolaborasi menggambar diagram melalui alat papan tulis terintegrasi (atau membagikan tab aplikasi papan tulis seperti Miro/FigJam melalui Present now). Jika beberapa peserta berada di satu ruang rapat fisik yang sama dan membawa laptop masing-masing, pilih opsi "Use Companion mode" pada layar pratinjau sebelum bergabung; mode ini otomatis mematikan mikrofon dan speaker laptop Anda untuk mencegah suara gema (echo) sambil tetap memungkinkan Anda berbagi layar, mengangkat tangan, dan mengirim chat.
+
+GOOGLE MEET - ARTIKEL 12 - PENGATURAN AUDIO VIDEO DAN NOISE CANCELLATION
+Bila suara bising di sekitar mengganggu rapat atau video terasa patah-patah, klik ikon titik tiga ("More options") -> "Settings" di Google Meet. Pada tab "Audio", pastikan mikrofon dan speaker yang benar sudah dipilih, lalu aktifkan fitur "Noise cancellation" (tersedia di paket Workspace tertentu) untuk menyaring suara ketikan keyboard, kipas, atau kendaraan di latar belakang. Pada tab "Video", pengguna dapat menyesuaikan "Adjust video lighting" untuk menerangkan wajah di ruangan redup serta menurunkan resolusi kirim/terima ke 360p jika koneksi internet sedang lambat.

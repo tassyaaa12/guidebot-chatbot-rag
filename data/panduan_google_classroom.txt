@@ -1,0 +1,31 @@
+PANDUAN PENGGUNA APLIKASI GOOGLE CLASSROOM
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GOOGLE CLASSROOM - ARTIKEL 1 - MEMBUAT KELAS DAN MENGUNDANG SISWA
+Google Classroom diakses melalui classroom.google.com menggunakan akun Google Workspace for Education atau akun Google pribadi. Untuk membuat kelas baru sebagai pengajar, klik tombol tambah (+) di pojok kanan atas lalu pilih "Create class", isi "Class name" (wajib), serta opsional bagian, mata pelajaran, dan ruang. Setelah kelas terbuka, pengajar dapat mengundang siswa dengan dua cara: membagikan "Class code" (kode kelas tujuh karakter) yang tampil di banner kelas agar siswa bergabung lewat tombol "+" lalu "Join class", atau membuka tab "People", mengeklik ikon undang siswa, lalu mengetik alamat email siswa secara langsung. Rekan pengajar (co-teacher) juga dapat ditambahkan melalui tab "People" bagian "Teachers".
+
+GOOGLE CLASSROOM - ARTIKEL 2 - MENGELOLA FORUM ATAU STREAM KELAS
+Tab "Stream" ("Forum") merupakan halaman utama tempat pengumuman, pengingat, dan diskusi kelas berlangsung. Pengajar dapat menulis pengumuman pada kotak "Announce something to your class", memilih apakah pengumuman dikirim ke satu kelas atau beberapa kelas sekaligus, melampirkan berkas Google Drive, tautan, atau video YouTube, serta memilih tombol "Post" untuk langsung terbit atau panah dropdown untuk menjadwalkannya ("Schedule"). Melalui ikon roda gigi "Class settings" di pojok kanan atas, pengajar dapat mengatur izin posting di Stream apakah siswa boleh memposting dan berkomentar, hanya boleh berkomentar, atau hanya pengajar yang dapat memposting.
+
+GOOGLE CLASSROOM - ARTIKEL 3 - MEMBUAT TUGAS DAN MATERI DI CLASSWORK
+Tab "Classwork" ("Tugas Kelas") dipakai untuk menyusun materi ajar, tugas, dan kuis secara terstruktur berdasarkan topik atau bab. Klik tombol "+ Create" untuk memilih jenis konten seperti "Assignment" (tugas pengumpulan), "Quiz assignment" (otomatis melampirkan Google Forms mode kuis), "Question" (pertanyaan diskusi singkat), atau "Material" (bahan bacaan). Saat melampirkan berkas Google Docs atau Slides pada tugas, pengajar wajib memilih salah satu dari tiga mode izin: "Students can view file" (hanya baca), "Students can edit file" (semua siswa mengedit file yang sama), atau "Make a copy for each student" (setiap siswa otomatis mendapat salinan pribadi).
+
+GOOGLE CLASSROOM - ARTIKEL 4 - MENGUMPULKAN DAN MENILAI TUGAS SISWA
+Siswa membuka tugas di tab "Classwork", mengeklik "View assignment", lalu mengunggah berkas atau membuat dokumen baru di kotak "Your work" di sebelah kanan sebelum menekan tombol "Turn in" ("Serahkan"). Setelah siswa menyerahkan tugas, pengajar membuka tab "Student work" pada tugas tersebut untuk memeriksa setiap pekerjaan secara berurutan di jendela penilaian. Pengajar dapat memberi komentar langsung di dalam dokumen siswa, memasukkan nilai angka sesuai poin maksimal, menulis catatan pribadi ("Private comments"), lalu menekan tombol "Return" agar nilai dan umpan balik resmi diterima oleh siswa.
+
+GOOGLE CLASSROOM - ARTIKEL 5 - RUBRIK PENILAIAN DAN LAPORAN KEASLIAN
+Untuk menjaga objektivitas penilaian tugas esai atau proyek, pengajar dapat menambahkan rubrik pada saat membuat atau mengedit Assignment dengan menekan tombol "+ Rubric". Rubrik berisi kriteria penilaian, tingkat capaian, dan bobot poin per tingkat yang juga dapat dilihat siswa sebagai panduan sebelum mengerjakan tugas. Selain itu, akun Google Workspace for Education menyediakan fitur "Check plagiarism (originality)" pada pengaturan tugas yang membandingkan tulisan siswa dengan ratusan miliar halaman web serta repositori tugas sekolah untuk mendeteksi potensi kutipan yang belum dicantumkan sumbernya.
+
+GOOGLE CLASSROOM - ARTIKEL 6 - BUKU NILAI GRADES DAN INTEGRASI KALENDER
+Tab "Grades" menampilkan rekapitulasi nilai seluruh siswa pada setiap tugas dalam bentuk tabel matriks yang memudahkan pengajar memantau tugas yang belum dikumpulkan ("Missing") atau terlambat ("Done late"). Pengajar dapat mengubah nilai langsung dari tabel tersebut atau menghitung rata-rata kelas per tugas. Setiap tugas yang diberi tanggal batas waktu ("Due date") di tab Classwork otomatis muncul di "Google Calendar" kelas dan folder kelas di "Google Drive" yang dibuat otomatis oleh Classroom untuk menyimpan seluruh materi serta berkas kiriman siswa secara rapi.
+
+
+GOOGLE CLASSROOM - ARTIKEL 7 - MENGELOLA TOPIK DAN MENYUSUN ULANG MATERI
+Di tab "Classwork", pengajar dapat mengelompokkan tugas dan materi berdasarkan bab, minggu, atau mata pelajaran menggunakan "Topics". Klik "+ Create" -> "Topic", ketik nama topik (misalnya "Pertemuan 1 - Pengenalan"), lalu seret setiap Assignment atau Material ke bawah topik tersebut. Urutan topik maupun urutan tugas di dalam topik dapat disusun ulang dengan menyeretnya langsung atau memakai menu titik tiga ("Move up" / "Move down") sehingga siswa selalu melihat materi terbaru atau urutan belajar yang runtut dari atas ke bawah.
+
+GOOGLE CLASSROOM - ARTIKEL 8 - PENGGUNAAN REUSE POST DAN SCHEDULED POST
+Saat mengajar beberapa kelas paralel atau memulai semester baru, pengajar tidak perlu mengetik ulang tugas dan pengumuman dari awal. Klik "+ Create" di tab Classwork lalu pilih "Reuse post", pilih kelas sumber yang sudah ada, pilih tugas atau materi yang ingin disalin, dan centang "Create new copies of all attachments" bila ingin menyalin berkas lampiran. Pengajar juga dapat menyiapkan materi jauh hari lalu mengeklik panah dropdown di sebelah tombol "Assign" dan memilih "Schedule" agar tugas terbit otomatis pada tanggal dan jam perkuliahan dimulai.
+
+GOOGLE CLASSROOM - ARTIKEL 9 - RINGKASAN WALI GUARDIAN SUMMARIES DAN ARSIP KELAS
+Pada akun sekolah Google Workspace for Education, pengajar dapat mengundang orang tua atau wali siswa di tab "People" -> "Invite guardians" agar mereka menerima ringkasan email mingguan atau harian ("Guardian email summaries") mengenai tugas yang belum dikumpulkan, tugas yang akan datang, dan pengumuman kelas. Setelah semester berakhir, pengajar dapat membersihkan halaman utama dengan membuka halaman Classes, mengeklik ikon titik tiga pada kartu kelas, lalu memilih "Archive"; kelas yang diarsipkan berpindah ke menu "Archived classes" dalam mode baca-saja tanpa menghapus riwayat nilai dan berkas di Google Drive.

@@ -1,0 +1,18 @@
+PANDUAN PENGGUNA APLIKASI TYPEFORM
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+TYPEFORM - ARTIKEL 1 - MEMBUAT FORMULIR INTERAKTIF SATU PERTANYAAN PER LAYAR
+Typeform adalah pembuat formulir, survei, dan kuis daring yang terkenal dengan pendekatan "satu pertanyaan per layar" yang ramah pengguna dan interaktif sehingga meningkatkan tingkat penyelesaian (completion rate). Di workspace typeform.com, klik "+ Create a new form", pilih mulai dari awal, dari galeri template, atau menggunakan pembuat formulir AI. Klik "+ Add content" di panel kiri untuk menambahkan blok pertanyaan seperti Short Text, Multiple Choice, Picture Choice (pilihan bergambar), Rating, Opinion Scale, Email, atau Statement (layar sambutan dan penutup).
+
+TYPEFORM - ARTIKEL 2 - LOGIKA BERCABANG BRANCHING CALCULATIONS DAN RECALL
+Untuk membuat alur survei yang cerdas dan personal, buka tab "Workflow" (atau "Logic") di bagian atas editor Typeform. Pada bagian "Branching and calculations", atur aturan bersyarat seperti "Jika jawaban pada pertanyaan 1 adalah Tidak, langsung lompat ke layar Penutup" atau tambahkan skor poin pada kuis kepribadian dan evaluasi. Anda juga dapat memakai fitur "Recall information" dengan mengetik simbol `@` di dalam teks pertanyaan berikutnya untuk menyebut ulang nama atau jawaban yang baru saja diketik responden pada pertanyaan sebelumnya.
+
+TYPEFORM - ARTIKEL 3 - DESAIN TEMA HIDDEN FIELDS DAN EMBED DI WEBSITE
+Buka tab "Design" (ikon palet di panel kanan) untuk menyesuaikan jenis huruf, warna pertanyaan, warna tombol, serta mengunggah gambar atau video latar belakang dan logo merek. Bagi pemasar yang ingin melacak sumber kampanye (seperti `utm_source` atau `email`) tanpa menanyakannya ke responden, tambahkan "Hidden Fields" di tab Workflow agar parameter URL otomatis terekam bersama jawaban. Setelah menekan tombol "Publish", buka tab "Share" untuk menyalin tautan atau menyematkan formulir sebagai halaman penuh, popup, atau slider di situs web.
+
+TYPEFORM - ARTIKEL 4 - INTEGRASI GOOGLE SHEETS HUBSPOT SLACK DAN NOTIFIKASI
+Di tab "Connect" pada bagian atas Typeform, hubungkan formulir Anda langsung dengan puluhan aplikasi populer seperti Google Sheets (setiap kiriman otomatis menjadi baris baru), HubSpot atau Salesforce (otomatis membuat Contact/Lead), Notion, Airtable, dan Slack (mengirim notifikasi jawaban baru ke channel tim). Di menu pengaturan roda gigi editor, aktifkan "Follow-up" untuk mengirim email konfirmasi otomatis kepada responden maupun notifikasi email kepada pemilik formulir.
+
+TYPEFORM - ARTIKEL 5 - MEMBACA INSIGHTS DROP OFF RATE DAN EKSPOR HASIL
+Buka tab "Results" di bagian atas Typeform untuk menganalisis hasil survei melalui dua bagian utama: "Insights" (menampilkan total tayangan, jumlah mulai mengisi, persentase penyelesaian, waktu rata-rata pengisian, serta grafik "Question-by-question drop-off" untuk melihat pertanyaan mana yang paling sering membuat responden berhenti mengisi) dan "Responses" (ringkasan grafik jawaban serta tabel respons individu yang dapat diunduh sebagai berkas CSV atau Excel).

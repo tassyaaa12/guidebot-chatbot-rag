@@ -1,0 +1,22 @@
+PANDUAN PENGGUNA APLIKASI FIREBASE
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+FIREBASE - ARTIKEL 1 - MEMBUAT PROYEK DAN FIREBASE AUTHENTICATION
+Firebase adalah platform pengembangan aplikasi web dan seluler milik Google yang menyediakan berbagai layanan backend terkelola di console.firebase.google.com. Klik "Add project" untuk membuat proyek baru lalu daftarkan aplikasi Web, Android, atau iOS Anda untuk mendapatkan berkas konfigurasi SDK. Layanan "Authentication" (menu Build -> Authentication) memudahkan implementasi login pengguna memakai Email/Password, OTP SMS, serta penyedia OAuth seperti Google, Apple, Facebook, dan GitHub tanpa harus membangun server autentikasi dari nol.
+
+FIREBASE - ARTIKEL 2 - CLOUD FIRESTORE DATABASE REALTIME NOSQL
+"Cloud Firestore" adalah basis data dokumen NoSQL yang menyinkronkan data secara real-time ke seluruh perangkat klien serta mendukung penyimpanan offline otomatis di aplikasi Android, iOS, dan Web. Data disusun dalam struktur "Collections" dan "Documents" (yang juga bisa memiliki "Subcollections" bertingkat). Melalui SDK klien, aplikasi dapat membaca data sekali (`getDoc`) atau memasang pendengar langsung (`onSnapshot`) agar antarmuka langsung terbarui seketika saat ada pesan chat atau pembaruan pesanan baru.
+
+FIREBASE - ARTIKEL 3 - SECURITY RULES FIREBASE HOSTING DAN CLOUD MESSAGING
+Karena aplikasi klien terhubung langsung ke Firestore dan Firebase Storage, administrator wajib menulis "Security Rules" di tab Rules konsol Firebase (misalnya `allow read, write: if request.auth != null && request.auth.uid == userId;`) untuk memastikan hanya pengguna yang berhak yang dapat mengakses data. Untuk menayangkan situs web atau aplikasi single-page dengan CDN global dan SSL gratis, gunakan "Firebase Hosting" lewat perintah `firebase init hosting` dan `firebase deploy`. Sementara itu, "Firebase Cloud Messaging" (FCM) memungkinkan pengiriman notifikasi push gratis ke jutaan perangkat Android, iOS, dan web.
+
+
+FIREBASE - ARTIKEL 4 - CLOUD FUNCTIONS FOR FIREBASE DAN EXTENSIONS
+Saat membutuhkan logika backend tepercaya yang tidak boleh dijalankan di ponsel atau browser pengguna - seperti memproses pembayaran Stripe, mengirim email, atau memvalidasi transaksi - gunakan "Cloud Functions for Firebase" (berbasis Node.js atau Python). Fungsi dapat dipicu oleh permintaan HTTPS, pembuatan akun baru di Auth, atau perubahan dokumen di Firestore (`onDocumentCreated`). Untuk tugas umum tanpa menulis kode dari nol, buka "Extensions" Hub di konsol Firebase guna memasang ekstensi resmi satu klik seperti "Resize Images" atau "Trigger Email from Firestore".
+
+FIREBASE - ARTIKEL 5 - FIREBASE STORAGE DAN CRASHLYTICS UNTUK MOBILE
+"Firebase Storage" (berbasis Google Cloud Storage) dirancang khusus untuk mengunggah dan mengunduh berkas berukuran besar seperti foto profil, rekaman audio, dan video langsung dari aplikasi mobile/web, lengkap dengan fitur jeda dan lanjutkan otomatis jika koneksi seluler terputus. Untuk pengembang aplikasi Android dan iOS, aktifkan "Firebase Crashlytics" guna menerima laporan crash secara real-time lengkap dengan jejak baris kode penyebab error dan persentase pengguna bebas crash ("Crash-free users").
+
+FIREBASE - ARTIKEL 6 - REMOTE CONFIG A/B TESTING DAN EMULATOR SUITE
+Fitur "Firebase Remote Config" memungkinkan pengembang mengubah perilaku dan tampilan aplikasi (seperti mengaktifkan banner promo, mengubah batas fitur, atau mengaktifkan mode pemeliharaan) langsung dari dasbor Firebase tanpa harus merilis pembaruan aplikasi baru ke Play Store atau App Store, serta dapat digabungkan dengan "A/B Testing" untuk menguji variasi mana yang paling disukai pengguna. Selama pengembangan lokal, jalankan "Firebase Emulator Suite" (`firebase emulators:start`) agar Auth, Firestore, dan Functions berjalan di komputer lokal tanpa menyentuh data produksi.

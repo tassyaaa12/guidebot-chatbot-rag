@@ -1,0 +1,22 @@
+PANDUAN PENGGUNA APLIKASI SUPABASE
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+SUPABASE - ARTIKEL 1 - DATABASE POSTGRESQL TABLE EDITOR DAN AUTO API
+Supabase adalah platform Backend-as-a-Service (BaaS) open-source berbasis PostgreSQL yang sering menjadi alternatif Firebase. Setelah membuat proyek baru di supabase.com, buka "Table Editor" di sidebar kiri untuk membuat tabel dan kolom secara visual layaknya spreadsheet (atau jalankan SQL langsung di menu "SQL Editor"). Setiap tabel yang dibuat otomatis menghasilkan REST API (PostgREST) dan GraphQL API yang siap dipanggil langsung dari aplikasi frontend menggunakan pustaka klien `@supabase/supabase-js` dengan URL proyek dan `anon key`.
+
+SUPABASE - ARTIKEL 2 - SUPABASE AUTHENTICATION DAN ROW LEVEL SECURITY RLS
+Menu "Authentication" di sidebar kiri menyediakan sistem login pengguna siap pakai yang mendukung Email/Password, Magic Link, nomor telepon OTP, serta login sosial OAuth (Google, GitHub, Discord, Apple). Untuk melindungi data agar pengguna hanya bisa membaca atau mengubah datanya sendiri saat API dipanggil langsung dari browser, wajib mengaktifkan "Row Level Security" (RLS) pada setiap tabel di Table Editor atau SQL Editor (`ALTER TABLE catatan ENABLE ROW LEVEL SECURITY;`), lalu membuat kebijakan akses ("Policies") berbasis `auth.uid() = user_id`.
+
+SUPABASE - ARTIKEL 3 - SUPABASE STORAGE REALTIME DAN EDGE FUNCTIONS
+Untuk menyimpan foto profil, dokumen PDF, atau video unggahan pengguna, buka menu "Storage" -> "New bucket", atur apakah bucket bersifat Public atau Private, lalu terapkan kebijakan RLS pada bucket tersebut. Fitur "Realtime" memungkinkan aplikasi web mendengarkan perubahan baris database (INSERT, UPDATE, DELETE) secara langsung via WebSocket untuk aplikasi chat atau dasbor live. Untuk logika backend kustom atau pemanggilan API rahasia, tulis fungsi TypeScript di menu "Edge Functions" yang berjalan di server edge Deno berlatensi rendah.
+
+
+SUPABASE - ARTIKEL 4 - DATABASE MIGRATIONS DENGAN SUPABASE CLI DAN LOCAL DEV
+Untuk proyek tim yang serius, perubahan skema tabel sebaiknya dikelola melalui kode migrasi, bukan hanya klik manual di UI web. Pasang "Supabase CLI", jalankan `supabase init` dan `supabase start` untuk menjalankan seluruh tumpukan Supabase (PostgreSQL, Auth, Storage, Studio) secara lokal di dalam Docker pada komputer Anda. Setelah mengubah skema, jalankan `supabase db diff -f tambah_tabel_produk` untuk menghasilkan berkas SQL migrasi di folder `supabase/migrations/`, lalu kirim ke proyek produksi di cloud dengan `supabase db push`.
+
+SUPABASE - ARTIKEL 5 - PGVECTOR UNTUK APLIKASI AI DAN RAG
+Salah satu keunggulan populer Supabase adalah dukungan bawaan ekstensi PostgreSQL `pgvector` untuk menyimpan dan mencari embedding vektor AI dalam membangun aplikasi RAG (Retrieval-Augmented Generation) dan pencarian semantik. Aktifkan ekstensi `vector` melalui menu "Database" -> "Extensions", buat kolom bertipe `vector(1536)` atau `vector(384)` pada tabel dokumen Anda, buat indeks HNSW agar pencarian kesamaan kosinus (`<=>`) tetap sangat cepat pada jutaan baris, lalu buat fungsi RPC PostgreSQL untuk dipanggil dari aplikasi AI.
+
+SUPABASE - ARTIKEL 6 - DATABASE WEBHOOKS CRON JOBS DAN BACKUPS
+Melalui menu "Database" -> "Webhooks", Supabase dapat mengirim permintaan HTTP POST otomatis ke endpoint backend atau Edge Function setiap kali ada baris baru masuk atau diubah pada tabel tertentu (misalnya mengirim email sambutan saat pengguna baru mendaftar). Untuk tugas terjadwal di dalam database (seperti membersihkan log lama setiap tengah malam), aktifkan ekstensi `pg_cron` di Database -> Extensions. Di menu "Project Settings" -> "Database", pengguna paket Pro juga mendapatkan pencadangan harian otomatis dan Point-in-Time Recovery (PITR).

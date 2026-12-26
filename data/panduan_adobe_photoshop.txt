@@ -1,0 +1,28 @@
+PANDUAN PENGGUNA APLIKASI ADOBE PHOTOSHOP
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+ADOBE PHOTOSHOP - ARTIKEL 1 - MEMAHAMI WORKSPACE LAYERS DAN LAYER MASKS
+Adobe Photoshop bekerja berbasis lapisan bertumpuk yang disebut "Layers" (panel di sisi kanan bawah, pintasan F7). Setiap teks, foto, atau bentuk berada pada layer terpisah sehingga mudah digeser dengan Move Tool (V), diatur opasitasnya, atau disembunyikan lewat ikon mata tanpa merusak gambar di bawahnya. Untuk menghapus atau menyembunyikan sebagian gambar secara non-destruktif (dapat dikembalikan kapan saja), klik ikon kotak berlubang lingkaran ("Add layer mask") di bawah panel Layers, lalu sapukan kuas Brush Tool (B) berwarna hitam untuk menyembunyikan dan putih untuk memunculkan kembali.
+
+ADOBE PHOTOSHOP - ARTIKEL 2 - ALAT SELEKSI OBJEK DAN PENYESUAIAN WARNA
+Untuk memotong atau memisahkan subjek foto dari latar belakangnya, Photoshop menyediakan alat seleksi cerdas di bilah kiri: tekan W untuk "Object Selection Tool" atau "Quick Selection Tool" (atau klik tombol "Select Subject" dan "Remove Background" pada bilah Contextual Task Bar di bawah subjek). Untuk memperbaiki pencahayaan dan warna secara non-destruktif, klik ikon lingkaran setengah hitam-putih di bawah panel Layers ("Create new fill or adjustment layer") guna menambahkan "Brightness/Contrast", "Levels", "Curves", atau "Hue/Saturation" yang dapat diubah ulang kapan saja.
+
+ADOBE PHOTOSHOP - ARTIKEL 3 - RETOUCHING FOTO TEKS DAN TRANSFORMASI
+Untuk membersihkan noda, jerawat, atau objek kecil pengganggu pada foto, gunakan "Spot Healing Brush Tool" (J) atau "Remove Tool" dengan menyapukan kuas langsung di atas objek tersebut. Untuk mengubah ukuran, memutar, atau memiringkan gambar pada layer aktif, tekan Ctrl+T ("Free Transform"), seret pegangan sudut sambil menahan Shift bila perlu, lalu tekan Enter. Untuk menambahkan tulisan, tekan huruf T ("Horizontal Type Tool"), klik di kanvas, ketik teks, lalu atur jenis font, ukuran, dan warna melalui panel Character atau bilah opsi atas.
+
+ADOBE PHOTOSHOP - ARTIKEL 4 - MENYIMPAN BERKAS PSD DAN EKSPOR PNG JPG WEB
+Selalu simpan proyek yang masih memiliki banyak layer dalam format asli Photoshop (`.psd`) melalui "File" -> "Save" (Ctrl+S) agar seluruh layer, teks, dan efek tetap dapat disunting di lain hari. Ketika desain sudah final untuk diunggah ke media sosial atau situs web, buka menu "File" -> "Export" -> "Export As..." (Ctrl+Alt+Shift+W) untuk memilih format PNG (mendukung latar belakang transparan), JPG (ukuran file ringan dengan pengatur kualitas), atau WebP, lengkap dengan pratinjau ukuran berkas sebelum menekan "Export".
+
+
+ADOBE PHOTOSHOP - ARTIKEL 5 - SMART OBJECTS UNTUK SKALA DAN FILTER NON DESTRUKTIF
+Mengubah ukuran foto berulang kali di layer biasa (Raster) dapat membuat gambar buram atau pecah karena pikselnya dihitung ulang setiap diperkecil lalu diperbesar. Solusinya adalah klik kanan layer foto di panel Layers -> "Convert to Smart Object". Smart Object menyimpan data resolusi asli gambar di dalam wadah pelindung sehingga Anda bebas memperkecil dan memperbesarnya kembali tanpa kehilangan ketajaman, dan setiap filter yang diterapkan (seperti Gaussian Blur atau Sharpen) otomatis menjadi "Smart Filters" yang bisa diubah nilainya atau dimatikan kapan saja.
+
+ADOBE PHOTOSHOP - ARTIKEL 6 - GENERATIVE FILL DAN CONTENT AWARE FILL
+Photoshop modern memiliki fitur "Content-Aware Fill" (menu Edit -> Content-Aware Fill) serta "Generative Fill" berbasis Adobe Firefly AI untuk mengisi area kosong atau menghapus objek besar secara cerdas. Buat seleksi di sekitar objek pengganggu atau area kanvas yang ingin diperluas menggunakan Lasso Tool (L) atau Crop Tool (C), lalu klik "Generative Fill" di bilah Contextual Task Bar; biarkan kotak prompt kosong untuk langsung menghapus objek dengan mulus, atau ketik deskripsi (misalnya "wooden table") untuk menghasilkan variasi objek baru yang menyatu dengan pencahayaan foto.
+
+ADOBE PHOTOSHOP - ARTIKEL 7 - BLENDING MODES LAYER STYLES DAN CLIPPING MASK
+Di bagian kiri atas panel Layers terdapat dropdown "Blending Mode" (bawaan: Normal) dengan mode populer seperti "Multiply" (menghilangkan warna putih dan menggelapkan), "Screen" (menghilangkan warna hitam untuk efek cahaya), dan "Overlay" (meningkatkan kontras). Klik dua kali area kosong di sebelah nama layer untuk membuka "Layer Style" guna menambahkan efek "Drop Shadow", "Stroke" (garis tepi), atau "Gradient Overlay". Untuk memasukkan foto agar hanya tampil mengikuti bentuk teks atau shape di bawahnya, taruh foto di atas layer teks lalu tahan Alt dan klik garis batas di antara kedua layer ("Create Clipping Mask").
+
+ADOBE PHOTOSHOP - ARTIKEL 8 - ACTIONS BATCH PROCESSING DAN CAMERA RAW FILTER
+Ketika harus mengedit ratusan foto produk dengan langkah berulang (seperti mengubah ukuran, menambah kontras, dan menyimpan), buka panel "Actions" (Alt+F9), tekan tombol Rekam untuk merekam seluruh langkah pada satu foto, lalu jalankan otomatis ke seluruh folder foto lewat menu "File" -> "Automate" -> "Batch". Untuk koreksi pencahayaan, ketajaman, dan warna tingkat lanjut pada foto maupun layer Smart Object, buka menu "Filter" -> "Camera Raw Filter" (Ctrl+Shift+A) yang menyediakan penggeser lengkap layaknya Adobe Lightroom.

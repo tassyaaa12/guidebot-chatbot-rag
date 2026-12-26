@@ -1,0 +1,22 @@
+PANDUAN PENGGUNA APLIKASI VERCEL
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+VERCEL - ARTIKEL 1 - DEPLOY APLIKASI WEB DARI GITHUB DALAM HITUNGAN DETIK
+Vercel adalah platform cloud yang dioptimalkan untuk framework frontend dan full-stack seperti Next.js, React, Vite, Astro, dan SvelteKit. Untuk menayangkan proyek baru, masuk ke vercel.com dengan akun GitHub/GitLab/Bitbucket Anda, klik "Add New..." -> "Project", pilih repositori target, lalu klik "Deploy"; Vercel otomatis mendeteksi framework, menjalankan perintah build (`npm run build`), dan menerbitkan situs ke URL HTTPS global beserta jaringan Edge Network.
+
+VERCEL - ARTIKEL 2 - PREVIEW DEPLOYMENTS OTOMATIS DI SETIAP PULL REQUEST
+Salah satu fitur paling dicintai tim pengembang di Vercel adalah "Preview Deployments". Setiap kali developer mendorong commit ke branch fitur atau membuka Pull Request di GitHub, Vercel otomatis membangun versi pratinjau terpisah dengan URL unik (misalnya `proyek-git-fitur-tim.vercel.app`) dan menempelkan tautannya langsung di komentar Pull Request. Desainer, manajer produk, dan QA dapat menguji perubahan tampilan secara langsung di browser tanpa harus menjalankan proyek di komputer lokal, sementara domain utama Production tetap aman hingga PR di-merge.
+
+VERCEL - ARTIKEL 3 - ENVIRONMENT VARIABLES DOMAIN KUSTOM DAN LOGS
+Kunci API rahasia dan URL backend diatur melalui menu proyek "Settings" -> "Environment Variables". Pengguna dapat menetapkan nilai variabel berbeda secara terpisah untuk lingkungan "Production", "Preview", dan "Development", lalu menariknya ke komputer lokal menggunakan Vercel CLI (`vercel env pull .env.local`). Untuk memakai domain sendiri, buka "Settings" -> "Domains", ketik nama domain, lalu tambahkan record `A` atau `CNAME` sesuai instruksi. Pantau error runtime Serverless Functions dan analitik kecepatan melalui tab "Logs" dan "Speed Insights".
+
+
+VERCEL - ARTIKEL 4 - SERVERLESS FUNCTIONS EDGE MIDDLEWARE DAN CRON JOBS
+Di dalam proyek Next.js atau proyek standar di Vercel, setiap rute API di folder `/api/` otomatis dikemas menjadi "Serverless Functions" (atau "Edge Functions" yang berjalan di lokasi terdekat pengguna untuk respons instan) yang menskalakan diri sesuai trafik. Untuk menjalankan pemeriksaan autentikasi, pengalihan negara, atau A/B testing sebelum halaman dirender, buatlah berkas `middleware.ts` di root proyek. Selain itu, dengan menambahkan konfigurasi `crons` di berkas `vercel.json`, Vercel dapat memanggil endpoint API Anda secara terjadwal setiap jam atau setiap hari (Cron Jobs).
+
+VERCEL - ARTIKEL 5 - VERCEL CLI ROLLBACK INSTAN DAN TEAM COLLABORATION
+Bagi developer yang terbiasa bekerja dari terminal, pasang Vercel CLI (`npm i -g vercel`) untuk menautkan proyek (`vercel link`), menjalankan simulasi lingkungan lokal (`vercel dev`), serta melakukan deploy cepat dari terminal (`vercel --prod`). Jika suatu deploy produksi ternyata membawa bug, buka tab "Deployments" di dasbor Vercel, klik ikon titik tiga pada deploy versi sebelumnya yang stabil, lalu pilih "Instant Rollback" untuk mengembalikan situs ke versi lama dalam hitungan detik tanpa membangun ulang kode.
+
+VERCEL - ARTIKEL 6 - VERCEL STORAGE BLOB KV DAN WEB ANALYTICS
+Vercel menyediakan layanan penyimpanan terintegrasi langsung di tab "Storage" proyek, termasuk "Vercel Blob" untuk menyimpan gambar atau berkas unggahan pengguna dan "Edge Config" untuk membaca konfigurasi feature flags dengan latensi sub-milidetik. Untuk memantau jumlah pengunjung halaman dan metrik performa Core Web Vitals (LCP, INP, CLS) dari perangkat pengunjung asli tanpa cookie yang mengganggu privasi, aktifkan tab "Analytics" dan "Speed Insights" lalu pasang paket NPM resminya ke aplikasi.

@@ -1,0 +1,31 @@
+PANDUAN PENGGUNA APLIKASI GOOGLE SITES
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GOOGLE SITES - ARTIKEL 1 - MEMBUAT SITUS BARU DAN MEMILIH TEMA
+Google Sites memungkinkan pembuatan situs web tanpa menulis kode pemrograman melalui sites.google.com. Klik tombol "Blank" (+) untuk memulai situs kosong atau pilih dari galeri template seperti Portfolio, Event, atau Project. Pada panel kanan, buka tab "Themes" untuk memilih gaya visual bawaan (seperti Simple, Aristotle, atau Diplomat), menyesuaikan palet warna utama, dan memilih pasangan jenis huruf. Di bagian atas halaman pertama, ketik nama situs di pojok kiri atas, ubah judul pada area "Header", serta pilih "Header type" (Cover, Large banner, Banner, atau Title only) sesuai kebutuhan tampilan halaman pembuka.
+
+GOOGLE SITES - ARTIKEL 2 - MENYUSUN KONTEN DENGAN DRAG AND DROP
+Tab "Insert" di panel kanan menyediakan seluruh blok bangunan untuk mengisi halaman situs secara seret dan lepas (drag-and-drop). Klik "Text box" untuk menulis paragraf, "Images" untuk mengunggah atau mengambil gambar dari Google Drive, serta bagian "Content Blocks" untuk langsung menyisipkan tata letak kombinasi gambar dan teks yang sudah rapi. Elemen di kanvas dapat dipindahkan posisinya dengan menyeret, diubah lebarnya mengikuti garis grid 12 kolom otomatis, serta diberi warna latar bagian ("Section colors") melalui ikon palet di sebelah kiri setiap baris bagian.
+
+GOOGLE SITES - ARTIKEL 3 - MENAMBAH HALAMAN DAN MENU NAVIGASI
+Untuk situs dengan banyak halaman, buka tab "Pages" di panel sebelah kanan lalu klik tombol tambah (+) di bagian bawah guna membuat halaman baru atau tautan menu eksternal. Halaman dapat disusun bertingkat sebagai sub-halaman dengan menyeret satu halaman ke atas halaman induknya di panel Pages. Pengguna juga dapat mengatur letak bilah navigasi melalui ikon roda gigi "Settings" lalu bagian "Navigation", memilih mode "Top" (menu mendatar di atas) atau "Side" (menu lipat di samping kiri) sehingga pengunjung mudah berpindah antar halaman.
+
+GOOGLE SITES - ARTIKEL 4 - MENYISIPKAN KONTEN GOOGLE WORKSPACE DAN EMBED
+Salah satu kekuatan Google Sites adalah kemudahan menyematkan berkas langsung dari ekosistem Google melalui panel "Insert". Gulir ke bagian bawah tab Insert untuk menyisipkan "YouTube", "Calendar", "Map" (Google Maps), "Docs", "Slides", "Sheets", "Forms", maupun "Charts". Selain itu, tombol "Embed" di bagian atas tab Insert memungkinkan penyematan halaman web lain lewat URL atau penyisipan potongan kode HTML/CSS/JavaScript kustom lewat tab "Embed code". Pastikan izin berbagi berkas Google Drive yang disematkan sudah dibuka agar pengunjung situs dapat melihatnya.
+
+GOOGLE SITES - ARTIKEL 5 - PRATINJAU RESPONSIF DAN KOLABORASI TIM
+Sebelum situs dipublikasikan ke publik, klik ikon pratinjau ("Preview", gambar laptop dan ponsel) di bilah atas editor untuk menguji tampilan situs. Di pojok kanan bawah layar pratinjau terdapat tiga ikon perangkat (Large screen/desktop, Tablet, dan Phone) guna memastikan teks dan gambar tampil responsif di berbagai ukuran layar. Untuk mengerjakan situs bersama tim, klik ikon orang dengan tanda tambah ("Share with others") di bilah atas lalu tambahkan alamat email rekan kerja dengan izin "Editor" agar mereka dapat menyunting halaman situs secara real-time.
+
+GOOGLE SITES - ARTIKEL 6 - MEMPUBLIKASIKAN SITUS DAN MENGATUR DOMAIN
+Jika situs sudah siap diakses pengunjung, klik tombol biru "Publish" di pojok kanan atas. Pada dialog yang muncul, tentukan alamat web akhir di belakang sites.google.com/view/ pada kolom "Web address", serta atur bagian "Who can view my site" ("Manage") untuk memilih apakah situs terbuka untuk semua orang di internet ("Public") atau dibatasi hanya untuk akun tertentu dalam organisasi. Setiap kali ada perubahan isi halaman di editor setelah situs terbit, klik kembali tombol "Publish" agar pembaruan diterapkan ke versi live situs.
+
+
+GOOGLE SITES - ARTIKEL 7 - GALERI FOTO COLLAPSIBLE TEXT DAN CAROUSEL
+Tab "Insert" di Google Sites menyediakan berbagai komponen interaktif selain teks dan gambar tunggal. Pilih "Image carousel" untuk menampilkan beberapa foto bergantian seperti slideshow di satu area (dengan tombol panah atau putar otomatis). Pilih "Collapsible group" untuk membuat blok teks lipat (accordion) yang cocok untuk halaman Tanya Jawab (FAQ) agar halaman tidak terlalu panjang. Tersedia pula komponen "Button" untuk tombol tautan bergaya rapi, "Table of contents" otomatis berdasarkan heading halaman, serta "Divider" untuk garis pemisah bagian.
+
+GOOGLE SITES - ARTIKEL 8 - MENGATUR FOOTER LOGO BRANDING DAN ANALYTICS
+Untuk memberi identitas profesional di seluruh halaman situs, gulir ke bagian paling bawah halaman di editor lalu klik "Add footer" untuk menulis informasi hak cipta, alamat kontak, atau tautan media sosial yang tampil seragam di semua halaman. Di ikon roda gigi "Settings", buka tab "Brand images" untuk mengunggah Logo situs di pojok kiri atas serta Favicon (ikon kecil di tab browser), dan buka tab "Analytics" untuk menempelkan ID Google Analytics (GA4) agar pemilik situs dapat memantau jumlah pengunjung dan halaman terpopuler.
+
+GOOGLE SITES - ARTIKEL 9 - RIWAYAT VERSI DAN DUPLIKASI SITUS
+Setiap perubahan dan publikasi di Google Sites terekam dalam "Version history" yang dapat dibuka lewat ikon titik tiga di pojok kanan atas editor -> "Version history". Pengguna dapat meninjau kapan dan siapa kolaborator yang mengubah bagian halaman, serta menekan "Restore this version" bila ingin mengembalikan versi lama. Jika ingin membuat situs baru yang memiliki struktur menu dan tema persis sama (misalnya untuk proyek atau kelas semester baru), klik menu titik tiga -> "Make a copy" untuk menggandakan seluruh situs.

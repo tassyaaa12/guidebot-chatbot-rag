@@ -1,0 +1,25 @@
+PANDUAN PENGGUNA APLIKASI GOOGLE TRANSLATE
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GOOGLE TRANSLATE - ARTIKEL 1 - MENERJEMAHKAN TEKS DAN MENUKAR BAHASA
+Google Translate di translate.google.com dan aplikasi seluler mendukung penerjemahan lebih dari seratus bahasa secara instan. Di halaman utama, pilih bahasa sumber di sebelah kiri (atau pilih "Detect language" agar bahasa terdeteksi otomatis) dan bahasa tujuan di sebelah kanan; klik ikon panah dua arah di tengah untuk menukar bahasa sumber dan tujuan dengan cepat. Ketik atau tempel teks di kotak kiri hingga batas 5.000 karakter per sesi, maka terjemahan langsung muncul di kotak kanan lengkap dengan ikon speaker ("Listen") untuk mendengarkan pelafalan serta ikon salin ("Copy translation").
+
+GOOGLE TRANSLATE - ARTIKEL 2 - MENERJEMAHKAN DOKUMEN DAN SITUS WEB
+Selain mengetik teks pendek, Google Translate web menyediakan tab "Documents" di bagian atas untuk menerjemahkan seluruh berkas dokumen berformat `.docx`, `.pdf`, `.pptx`, atau `.xlsx` sekaligus sambil mempertahankan tata letak aslinya; cukup pilih bahasa tujuan, klik "Browse your computer", lalu klik "Translate" dan "Download translation". Sementara itu, tab "Websites" memungkinkan pengguna menempelkan URL situs web berbahasa asing lalu mengeklik tombol panah untuk membuka seluruh halaman web tersebut dalam bahasa terjemahan yang dapat diklik seperti situs biasa.
+
+GOOGLE TRANSLATE - ARTIKEL 3 - MENERJEMAHKAN GAMBAR KAMERA DAN SUARA
+Pada tab "Images" di web maupun ikon kamera di aplikasi ponsel Google Translate, pengguna dapat mengunggah foto atau mengarahkan kamera langsung ke papan petunjuk, menu restoran, atau dokumen cetak untuk menerjemahkan teks di dalam gambar secara langsung di atas tampilan foto ("Instant camera"). Untuk komunikasi langsung dengan penutur asing, aplikasi seluler menyediakan mode "Conversation" (ikon dua mikrofon) yang otomatis mendengarkan dua bahasa bergantian serta menampilkan teks dan suara terjemahan secara real-time.
+
+GOOGLE TRANSLATE - ARTIKEL 4 - PHRASEBOOK TERSIMPAN DAN PAKET BAHASA OFFLINE
+Ungkapan penting atau kosakata yang sering dipakai dapat disimpan dengan mengeklik ikon bintang ("Save") di pojok kanan atas kotak hasil terjemahan, lalu dibuka kembali lewat tombol "Saved" di bagian bawah atau diekspor ke Google Sheets. Ketika bepergian ke luar negeri tanpa kuota internet, buka aplikasi seluler Google Translate -> ketuk menu bahasa -> klik ikon unduh (panah ke bawah) di samping nama bahasa untuk mengunduh paket bahasa offline sehingga penerjemahan teks dan kamera tetap berfungsi tanpa koneksi internet.
+
+
+GOOGLE TRANSLATE - ARTIKEL 5 - ALTERNATIF TERJEMAHAN KAMUS DAN GENDER
+Saat menerjemahkan satu kata atau frasa pendek di Google Translate, kotak hasil di bawahnya menampilkan fitur kamus lengkap beserta jenis kata (kata benda, kata kerja, kata sifat), contoh kalimat penggunaan, dan sinonim kata. Mengeklik salah satu kata pada teks terjemahan di kotak kanan akan memunculkan menu dropdown berisi daftar alternatif terjemahan yang lebih sesuai konteks kalimat Anda. Untuk beberapa bahasa yang memiliki perbedaan bentuk maskulin dan feminin (seperti bahasa Prancis, Spanyol, atau Italia), Google Translate otomatis menampilkan kedua opsi variasi gender secara berdampingan.
+
+GOOGLE TRANSLATE - ARTIKEL 6 - INPUT TULISAN TANGAN DAN KEYBOARD VIRTUAL
+Jika ingin menerjemahkan kata dari bahasa dengan aksara non-Latin (seperti aksara Jepang, Mandarin, Korea, Arab, atau Rusia) yang tidak ada di keyboard fisik komputer Anda, klik ikon panah kecil di samping ikon mikrofon pada pojok kiri bawah kotak teks sumber di translate.google.com. Pengguna dapat memilih "Turn on virtual keyboard" untuk mengetik dengan keyboard layar sesuai aksara bahasa tersebut, atau memilih ikon pensil ("Handwriting") untuk menggambar karakter huruf secara langsung memakai mouse atau touchpad agar dikenali otomatis oleh sistem.
+
+GOOGLE TRANSLATE - ARTIKEL 7 - TAP TO TRANSLATE DAN EKSTENSI CHROME
+Di aplikasi Android, pengguna dapat mengaktifkan fitur "Tap to Translate" melalui menu ikon profil -> "Settings" -> "Tap to Translate" -> aktifkan sakelar. Setelah aktif, setiap kali Anda menyalin teks berbahasa asing di aplikasi apa saja (seperti WhatsApp, PDF reader, atau media sosial), gelembung mengambang Google Translate otomatis muncul untuk menerjemahkan teks tanpa meninggalkan aplikasi tersebut. Di komputer, memasang ekstensi resmi "Google Translate" di browser Chrome memungkinkan Anda menyorot kata di halaman web mana saja lalu mengeklik ikon ekstensi untuk melihat terjemahan instan di popup kecil.

@@ -1,0 +1,34 @@
+PANDUAN PENGGUNA APLIKASI ZENDESK
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+ZENDESK - ARTIKEL 1 - MEMAHAMI WORKSPACE TICKETS DAN STATUS TIKET
+Zendesk Support adalah sistem layanan pelanggan (Helpdesk) yang mengubah setiap permintaan bantuan dari email, chat, formulir web, atau media sosial menjadi sebuah "Ticket" bernomor unik. Di panel kiri Agent Workspace terdapat daftar "Views" (seperti "Your unsolved tickets" dan "Unassigned tickets") agar agen dapat memprioritaskan antrean. Setiap tiket memiliki lima status utama: "New" (baru masuk), "Open" (sedang dikerjakan agen), "Pending" (menunggu balasan pelanggan), "On-hold" (menunggu pihak ketiga/internal), dan "Solved" (terselesaikan).
+
+ZENDESK - ARTIKEL 2 - MEMBALAS TIKET PUBLIC REPLY VS INTERNAL NOTE
+Saat membuka sebuah tiket di Zendesk, kotak editor di bagian bawah menyediakan dua mode balasan yang sangat penting dibedakan. Mode "Public reply" (latar putih) mengirimkan pesan langsung kepada pelanggan melalui email atau saluran chat asal tiket tersebut. Sebaliknya, mode "Internal note" (latar kuning) hanya dapat dilihat oleh sesama agen dan tim internal di dalam Zendesk - sangat berguna untuk berdiskusi dengan teknisi atau mencatat hasil investigasi menggunakan `@mention` tanpa terlihat oleh pelanggan.
+
+ZENDESK - ARTIKEL 3 - MEMPERCEPAT KERJA DENGAN MACROS DAN TRIGGERS
+Untuk pertanyaan pelanggan yang sering berulang (seperti cara reset kata sandi atau kebijakan pengembalian barang), agen dapat menekan tombol "Apply macro" di bagian bawah editor tiket. "Macros" adalah templat balasan sekaligus aksi otomatis satu klik yang mengisi teks jawaban, mengubah status tiket menjadi Pending/Solved, dan menambahkan tag kategori. Di balik layar, administrator mengatur "Triggers" (aturan berbasis kejadian saat tiket dibuat/diperbarui, misalnya mengirim email konfirmasi otomatis) dan "Automations" (aturan berbasis waktu, misalnya menutup tiket Solved setelah 4 hari).
+
+ZENDESK - ARTIKEL 4 - HELP CENTER KNOWLEDGE BASE DAN SLA
+Zendesk Guide menyediakan portal mandiri "Help Center" tempat perusahaan menerbitkan artikel panduan dan FAQ agar pelanggan dapat mencari solusi sendiri sebelum membuat tiket. Saat agen membalas tiket, mereka juga dapat menyisipkan tautan artikel Help Center langsung dari panel Knowledge di sisi kanan. Untuk menjaga kualitas layanan, paket profesional menyediakan kebijakan "SLA" (Service Level Agreements) yang menampilkan penghitung waktu mundur target First Reply Time dan Resolution Time langsung di daftar antrean tiket.
+
+ZENDESK - ARTIKEL 5 - ANALITIK ZENDESK EXPLORE DAN KEPUASAN CSAT
+Menu "Zendesk Explore" menyajikan laporan dan dasbor analitik kinerja tim dukungan, mulai dari volume tiket harian per saluran, waktu respons pertama rata-rata (First Reply Time), hingga jumlah tiket yang diselesaikan tiap agen. Untuk mengukur kualitas pelayanan secara langsung, aktifkan survei "CSAT" (Customer Satisfaction) yang otomatis mengirimkan pertanyaan singkat "Good, I'm satisfied" atau "Bad, I'm unsatisfied" kepada pelanggan setelah tiket berstatus Solved.
+
+
+ZENDESK - ARTIKEL 6 - MEMBUAT VIEWS DAN PENYARINGAN ANTREAN TIKET
+Agar puluhan agen dukungan tidak berebut tiket yang sama atau melewatkan tiket mendesak, administrator dapat mengatur daftar "Views" di menu Admin Center -> Workspaces -> Agent tools -> Views. Setiap View menyaring daftar tiket secara dinamis berdasarkan kondisi seperti Status bukan Solved, Priority adalah Urgent, Group adalah Technical Support, atau Channel adalah WhatsApp/Email. Agen juga dapat menyusun urutan kolom View dan memfilter ulang berdasarkan tanggal SLA terdekat agar tiket paling kritis selalu ditangani paling awal.
+
+ZENDESK - ARTIKEL 7 - OMNICHANNEL MESSAGING DAN LIVE CHAT
+Dengan mengaktifkan "Zendesk Messaging", pelanggan dapat menghubungi bisnis melalui widget web, WhatsApp, Instagram Direct, dan Facebook Messenger, lalu seluruh percakapan tersebut masuk langsung ke satu Agent Workspace yang sama dengan tiket email. Agen dapat mengirim balasan cepat, gambar, maupun formulir bot otomatis (Answer Bot / Flow Builder) untuk mengumpulkan nama, nomor pesanan, dan kategori masalah sebelum percakapan diteruskan ke agen manusia.
+
+ZENDESK - ARTIKEL 8 - MENGGABUNGKAN TIKET MERGE DAN SIDE CONVERSATIONS
+Sering kali satu pelanggan mengirim dua email terpisah untuk masalah yang sama sehingga tercipta dua tiket ganda. Agen dapat membuka salah satu tiket, klik menu titik tiga di kanan atas -> "Merge into another ticket", lalu memilih tiket utama agar seluruh komentar dan lampiran digabungkan rapi ke satu tiket. Selain itu, fitur "Side conversations" memungkinkan agen mengirim email atau pesan Slack kepada pihak ketiga (seperti tim gudang atau vendor logistik) langsung dari dalam tiket tanpa mencampuradukkannya dengan balasan pelanggan.
+
+ZENDESK - ARTIKEL 9 - PENGATURAN ORGANISASI PENGGUNA DAN TAGS
+Zendesk mengelompokkan profil pelanggan di menu "Customers" dan perusahaan klien B2B di menu "Organizations". Setiap tiket dapat diberi label kata kunci pada kolom "Tags" (baik manual oleh agen maupun otomatis oleh Trigger saat formulir dikirim), misalnya `tag_refund` atau `vip_client`. Tags ini sangat berguna sebagai syarat pemicu otomatisasi routing tiket ke tim spesialis sekaligus sebagai dimensi pengelompokan laporan di Zendesk Explore.
+
+ZENDESK - ARTIKEL 10 - PINTASAN KEYBOARD DAN PENCARIAN TIKET ZENDESK
+Untuk mempercepat penanganan ratusan tiket per hari, aktifkan pintasan keyboard di ikon profil -> "View profile" -> "Keyboard shortcuts" (atau tekan Ctrl+Alt+Space / Ctrl+Shift+Alt untuk bantuan). Pintasan penting meliputi Ctrl+Alt+M untuk menerapkan Macro, Ctrl+Alt+P untuk beralih ke Public reply, Ctrl+Alt+N untuk Internal note, dan Ctrl+Enter untuk langsung mengirim pembaruan tiket. Gunakan kotak pencarian atas dengan operator seperti `status:open priority:urgent type:ticket` untuk menemukan riwayat kasus lama dengan cepat.

@@ -22,3 +22,13 @@ Setelah formulir selesai disusun, klik tombol "Kirim" ("Send") di pojok kanan at
 
 GOOGLE FORMS - ARTIKEL 7 - MELIHAT RESPONS DAN EKSPOR KE SPREADSHEET
 Semua jawaban yang dikirim responden otomatis terkumpul pada tab "Respons" ("Responses") di bagian atas editor. Tab ini menampilkan tiga sub-tampilan, yaitu "Ringkasan" berisi grafik statistik keseluruhan, "Pertanyaan" untuk meninjau per nomor soal, dan "Individual" untuk melihat jawaban per responden. Untuk mengolah data lebih lanjut, klik tombol "Link ke Spreadsheet" ("Link to Sheets") agar seluruh jawaban masuk secara langsung ke file Google Sheets baru atau yang sudah ada. Sakelar "Menerima respons" di tab ini juga dapat dimatikan untuk menutup pengisian formulir.
+
+
+GOOGLE FORMS - ARTIKEL 8 - MENGUNGGAH BERKAS FILE UPLOAD DAN SKALA LINEAR
+Selain pilihan ganda dan isian teks, Google Forms mendukung tipe pertanyaan "File upload" agar responden dapat mengirimkan tugas PDF, foto bukti transfer, atau CV langsung ke Google Drive pemilik formulir (memerlukan responden login akun Google); pembuat formulir dapat membatasi jenis berkas tertentu, jumlah maksimal berkas, dan batas ukuran file per kiriman. Untuk kuesioner kepuasan atau survei Likert, tersedia tipe "Linear scale" (skala 1 sampai 5 atau 1 sampai 10), "Multiple choice grid" (matriks pilihan per baris), serta "Checkbox grid".
+
+GOOGLE FORMS - ARTIKEL 9 - PRAISI TAUTAN PRE FILLED LINK DAN IMPOR PERTANYAAN
+Jika sebagian kolom formulir (seperti Nama Departemen atau ID Acara) sudah diketahui sebelumnya, klik ikon titik tiga di pojok kanan atas editor -> "Get pre-filled link", isi kolom yang diinginkan pada tampilan pratinjau, klik "Get link", lalu bagikan tautan khusus tersebut agar responden tidak perlu mengetik ulang data tersebut. Selain itu, saat membuat formulir baru, klik ikon "Import questions" (kertas dengan panah) di panel mengambang kanan untuk menyalin pertanyaan terpilih dari formulir Google Forms lain yang sudah pernah dibuat.
+
+GOOGLE FORMS - ARTIKEL 10 - PENGATURAN PRESENTASI KONFIRMASI DAN NOTIFIKASI EMAIL
+Pada tab "Settings" bagian "Presentation", pembuat formulir dapat mengaktifkan "Show progress bar" (untuk formulir multi-bagian), mengacak urutan pertanyaan ("Shuffle question order" untuk mencegah mencontek pada kuis), serta mengetik pesan khusus pada "Confirmation message" yang muncul setelah responden menekan Submit. Di tab "Responses", klik ikon titik tiga lalu centang "Get email notifications for new responses" agar pemilik formulir langsung menerima pemberitahuan email setiap ada jawaban baru yang masuk.

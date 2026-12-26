@@ -1,0 +1,18 @@
+PANDUAN PENGGUNA APLIKASI GOOGLE ADS
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GOOGLE ADS - ARTIKEL 1 - STRUKTUR AKUN CAMPAIGN AD GROUP DAN ADS
+Google Ads adalah platform periklanan berbayar di mesin pencari Google, YouTube, dan jaringan mitra Display. Struktur akun disusun dalam tiga tingkat hierarki: "Campaign" (tingkat tertinggi tempat menentukan tujuan pemasaran seperti Sales atau Leads, tipe jaringan seperti Search/Performance Max/YouTube, anggaran harian, dan penargetan lokasi/bahasa), "Ad Group" (kelompok kata kunci atau audiens yang bertema seragam), serta "Ads" (materi teks iklan, gambar, atau video yang dilihat calon pelanggan). Memisahkan Ad Group berdasarkan tema produk yang spesifik membantu meningkatkan relevansi iklan dan skor kualitas.
+
+GOOGLE ADS - ARTIKEL 2 - RISET KEYWORD DAN MATCH TYPES PENCARIAN
+Pada kampanye Search, pengiklan menawar kata kunci ("Keywords") yang diketik pengguna di Google menggunakan tiga tipe pencocokan ("Match Types"): "Broad Match" (`sepatu lari` - jangkauan luas termasuk sinonim dan niat terkait), "Phrase Match" (`"sepatu lari"` - harus memuat makna frasa tersebut), dan "Exact Match" (`[sepatu lari]` - paling ketat hanya untuk pencarian bermakna persis sama). Gunakan "Keyword Planner" di menu Tools untuk melihat estimasi volume pencarian bulanan dan biaya per klik (CPC), serta rutin tambahkan "Negative Keywords" untuk memblokir kata pencarian yang tidak relevan (seperti `gratis` atau `bekas`) agar anggaran tidak terbuang.
+
+GOOGLE ADS - ARTIKEL 3 - MEMBUAT RESPONSIVE SEARCH ADS DAN ASSETS
+Saat membuat iklan pencarian ("Responsive Search Ads" / RSA), masukkan hingga 15 variasi judul ("Headlines", maksimal 30 karakter) dan hingga 4 deskripsi ("Descriptions", maksimal 90 karakter) beserta URL tujuan. Sistem AI Google Ads otomatis mengombinasikan judul dan deskripsi paling relevan untuk setiap pencarian pengguna. Lengkapi iklan dengan "Assets" (sebelumnya Extensions) seperti Sitelinks (tautan tambahan di bawah iklan), Callouts, Call (nomor telepon), dan Image assets agar ukuran iklan lebih besar dan tingkat klik (CTR) meningkat.
+
+GOOGLE ADS - ARTIKEL 4 - STRATEGI BIDDING CONVERSION TRACKING DAN GA4
+Sebelum menjalankan iklan dengan anggaran besar, wajib memasang "Conversion Tracking" (lewat menu Goals -> Conversions atau mengimpor Key Events dari Google Analytics 4 yang tertaut) agar Google Ads mengetahui iklan mana yang benar-benar menghasilkan pembelian atau formulir terisi. Setelah data konversi terkumpul, beralihlah dari penawaran manual ke "Smart Bidding" otomatis seperti "Maximize Conversions" (dengan opsional Target CPA) atau "Maximize Conversion Value" (dengan Target ROAS) agar algoritma menaikkan tawaran hanya pada klik yang berpeluang tinggi menghasilkan penjualan.
+
+GOOGLE ADS - ARTIKEL 5 - MEMBACA LAPORAN KINERJA QUALITY SCORE DAN OPTIMASI
+Di dasbor kampanye Google Ads, pantau metrik inti seperti Impressions (tayangan), Clicks, CTR (Click-Through Rate), Avg. CPC, Conversions, dan Cost/conv. Tambahkan kolom "Quality Score" (skala 1-10) pada tingkat kata kunci yang dinilai dari tiga faktor: Expected CTR, Ad Relevance, dan Landing Page Experience - semakin tinggi Quality Score, semakin murah biaya klik yang dibayar pengiklan. Periksa juga tab "Search terms" secara rutin untuk menemukan kata pencarian asli pengguna yang mengklik iklan Anda.

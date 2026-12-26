@@ -1,0 +1,40 @@
+PANDUAN PENGGUNA APLIKASI EVERNOTE
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+EVERNOTE - ARTIKEL 1 - MEMBUAT CATATAN NOTEBOOK DAN STACKS
+Evernote mengorganisasi catatan dalam dua tingkat utama, yaitu "Notes" (catatan individu) dan "Notebooks" (buku catatan wadah pengelompokan). Klik tombol hijau "+ New" di sidebar kiri untuk membuat catatan baru, menulis teks berformat, daftar tugas, atau tabel. Untuk mengelompokkan beberapa notebook terkait (misalnya notebook Keuangan, Pajak, dan Proyek di bawah satu kelompok Bisnis), seret satu notebook ke atas notebook lain atau gunakan menu titik tiga untuk membuat "Notebook Stack".
+
+EVERNOTE - ARTIKEL 2 - PENGGUNAAN TAGS DAN SHORTCUTS
+Selain notebook, Evernote menyediakan sistem "Tags" agar satu catatan dapat memiliki banyak kategori lintas notebook tanpa harus menduplikasi catatan. Klik bagian "Add tag" di bagian bawah catatan untuk mengetik kata kunci label (misalnya #penting atau #referensi). Catatan, notebook, atau pencarian yang paling sering dibuka dapat disematkan ke bagian "Shortcuts" di sidebar kiri lewat menu titik tiga lalu "Add to Shortcuts" agar selalu siap diakses dengan satu klik.
+
+EVERNOTE - ARTIKEL 3 - EVERNOTE WEB CLIPPER DAN PEMINDAIAN DOKUMEN
+Ekstensi browser "Evernote Web Clipper" memudahkan penyimpanan halaman web, artikel berita, PDF daring, maupun cuplikan layar langsung ke notebook pilihan lengkap dengan tag dan komentar tambahan; mode "Simplified Article" otomatis membersihkan iklan agar bacaan nyaman. Di aplikasi seluler, ikon kamera memiliki mode pemindaian dokumen ("Scan") yang otomatis memotong tepi kertas, menajamkan tulisan struk atau catatan papan tulis, serta menyimpannya ke dalam catatan.
+
+EVERNOTE - ARTIKEL 4 - TASKS KALENDER DAN PENGINGAT DI DALAM CATATAN
+Evernote versi modern menggabungkan catatan dengan fitur "Tasks" agar rencana tindakan tidak terpisah dari konteks catatannya. Klik tombol "+ Task" di dalam catatan mana saja untuk menambahkan tugas lengkap dengan tanggal jatuh tempo, pengingat, penanda bendera prioritas, dan penugasan ke rekan kerja; seluruh tugas dari berbagai catatan terkumpul di tab "Tasks" pada sidebar kiri. Selain itu, halaman "Home" menyediakan widget kalender yang dapat dihubungkan dengan Google Calendar atau Outlook untuk melihat jadwal rapat dan langsung membuat catatan rapatnya.
+
+EVERNOTE - ARTIKEL 5 - PENCARIAN TEKS DI GAMBAR DAN PDF
+Keunggulan klasik Evernote adalah mesin pencariannya yang mampu membaca teks di dalam gambar hasil pindaian, foto papan tulis, maupun dokumen PDF terlampir (fitur OCR, tersedia di paket berbayar untuk PDF). Ketik kata kunci pada kolom "Search" di sidebar kiri atas; pengguna juga dapat memakai operator pencarian seperti `tag:nama` untuk mencari berdasarkan tag, `notebook:nama` untuk membatasi notebook tertentu, atau `created:day-7` untuk catatan yang dibuat dalam seminggu terakhir.
+
+EVERNOTE - ARTIKEL 6 - BERBAGI CATATAN RIWAYAT VERSI DAN EKSPOR
+Catatan atau seluruh notebook dapat dibagikan kepada rekan kerja lewat tombol "Share" di pojok kanan atas catatan dengan memilih izin "Can edit and invite", "Can edit", atau "Can view", maupun membuat tautan publik ("Anyone with the link"). Untuk mengantisipasi kesalahan hapus isi catatan, menu titik tiga di catatan menyediakan "Note history" (paket berbayar) untuk memulihkan versi sebelumnya, serta menu "Export" untuk menyimpan catatan sebagai berkas HTML, PDF, atau format ENEX.
+
+
+EVERNOTE - ARTIKEL 7 - MENGGUNAKAN TEMPLATES DAN MEETING NOTES
+Untuk mempercepat pembuatan catatan yang berulang seperti notulensi rapat, perencanaan proyek, atau jurnal mingguan, Evernote menyediakan galeri "Templates". Saat membuat catatan baru, klik tombol "Open gallery" (ikon template) di tengah halaman catatan kosong lalu pilih template siap pakai seperti "Meeting Notes", "Weekly Planner", atau "Project Tracker". Pengguna paket berbayar juga dapat menyimpan desain catatan buatannya sendiri menjadi template pribadi melalui menu titik tiga di pojok kanan atas catatan lalu memilih "Save as Template".
+
+EVERNOTE - ARTIKEL 8 - MENYIMPAN EMAIL KE EVERNOTE DAN INTERNAL NOTE LINKS
+Pengguna paket berbayar Evernote mendapatkan alamat email khusus pribadi yang dapat dilihat di menu "Account Info". Setiap email penting, tiket perjalanan, atau tagihan yang diteruskan (Forward) ke alamat email Evernote tersebut otomatis tersimpan sebagai catatan baru, dan Anda dapat menambahkan `@namabuku` serta `#tag` pada subjek email agar langsung masuk ke notebook dan kategori yang tepat. Selain itu, catatan dapat dihubungkan satu sama lain dengan klik kanan pada catatan -> "Copy internal link" lalu menempelkannya ke dalam catatan indeks atau daftar isi proyek.
+
+EVERNOTE - ARTIKEL 9 - MERAPIKAN TAMPILAN HOME DAN WIDGETS
+Halaman "Home" di Evernote berfungsi sebagai dasbor pribadi yang menampilkan ringkasan informasi penting dalam bentuk kartu widget. Pengguna dapat menyesuaikan isi Home (klik "Customize" di pojok kanan atas) dengan menambah atau menyusun ulang widget seperti "Notes" (catatan terbaru), "Scratch Pad" (kertas coretan cepat sementara), "Pinned Note", "Tasks", "Calendar", serta "Filtered Notes" untuk menampilkan catatan dari tag atau notebook tertentu secara langsung saat aplikasi dibuka.
+
+EVERNOTE - ARTIKEL 10 - REKAMAN AUDIO TRANSKRIPSI DAN ANOTASI GAMBAR
+Di dalam catatan Evernote, pengguna dapat menekan tombol "+" ("Insert") lalu memilih "Audio" untuk merekam diskusi rapat atau ide suara langsung ke dalam halaman catatan tanpa aplikasi perekam terpisah. Evernote versi terbaru juga menyediakan fitur transkripsi AI untuk mengubah rekaman audio dan teks di gambar menjadi tulisan yang dapat dicari. Untuk memberi umpan balik visual pada tangkapan layar atau foto, klik gambar lalu pilih ikon pensil ("Annotate") guna menambahkan panah, kotak sorot, teks, atau sensor piksel (blur) pada bagian sensitif.
+
+EVERNOTE - ARTIKEL 11 - MENGGABUNGKAN CATATAN MERGE NOTES DAN AKSES OFFLINE
+Jika beberapa catatan singkat membahas topik yang sama (misalnya beberapa bagian riset atau notulensi rapat berturut-turut), pilih beberapa catatan sekaligus sambil menahan tombol Ctrl (atau Cmd di Mac) lalu klik tombol "Merge" pada bilah aksi di bagian bawah untuk menggabungkannya menjadi satu catatan utuh lengkap dengan pembatas judul asli. Untuk membaca dan menyunting catatan saat naik pesawat atau tanpa internet, buka pengaturan Notebook di aplikasi desktop atau seluler lalu aktifkan "Make available offline" pada notebook yang dibutuhkan.
+
+EVERNOTE - ARTIKEL 12 - PINTASAN KEYBOARD PENTING EVERNOTE
+Navigasi Evernote di desktop jauh lebih cepat dengan pintasan keyboard. Tekan Ctrl+N untuk membuat catatan baru, Ctrl+Alt+T untuk membuat atau menambahkan tugas (Task) baru, Ctrl+Q (Windows) atau Cmd+J (Mac) untuk membuka Quick Switcher melompat cepat ke catatan atau notebook apa saja, serta Ctrl+Shift+F untuk langsung memfokuskan kursor ke kotak pencarian global. Di dalam editor catatan, gunakan sintaks Markdown cepat seperti `[] ` untuk langsung membuat kotak centang, `---` untuk garis pemisah, dan `# ` untuk heading.

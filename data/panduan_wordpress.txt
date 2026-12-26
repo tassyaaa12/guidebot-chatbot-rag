@@ -1,0 +1,34 @@
+PANDUAN PENGGUNA APLIKASI WORDPRESS
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+WORDPRESS - ARTIKEL 1 - MEMAHAMI DASHBOARD POSTS DAN PAGES
+WordPress adalah sistem manajemen konten (CMS) paling populer di dunia untuk membuat blog, profil perusahaan, maupun toko daring. Setelah login ke `/wp-admin`, bilah navigasi hitam di kiri menampilkan dua jenis konten utama: "Posts" untuk artikel berita atau blog berkala yang memiliki tanggal terbit, kategori, serta tag, dan "Pages" untuk halaman statis permanen seperti Beranda (Home), Tentang Kami (About), dan Kontak (Contact). Klik "Posts" -> "Add New Post" untuk mulai menulis artikel baru atau "Pages" -> "Add New Page" untuk menambah halaman menu situs.
+
+WORDPRESS - ARTIKEL 2 - MENGGUNAKAN EDITOR BLOK GUTENBERG
+Editor modern WordPress (Block Editor / Gutenberg) menyusun setiap bagian halaman sebagai "Blocks" modular. Ketik langsung untuk membuat blok Paragraf, atau klik ikon "+" ("Add block") atau ketik garis miring (`/`) untuk menyisipkan blok Heading, Image, Gallery, List, Quote, Buttons, Columns, maupun Embed video YouTube. Setiap blok memiliki bilah alat melayang di atasnya untuk perataan teks/tautan serta panel pengaturan detail ("Block settings") di sisi kanan untuk mengubah warna latar, ukuran huruf, dan spasi padding tanpa menulis kode CSS.
+
+WORDPRESS - ARTIKEL 3 - MENGATUR KATEGORI TAGS DAN FEATURED IMAGE
+Sebelum menekan tombol biru "Publish" di pojok kanan atas editor artikel, lengkapi metadata pada panel kanan tab "Post". Pilih atau buat "Categories" untuk pengelompokan topik besar (misalnya Teknologi atau Tutorial) dan tambahkan "Tags" sebagai kata kunci spesifik. Unggah gambar sampul utama artikel pada bagian "Featured image" agar gambar tampil rapi di halaman daftar blog dan saat tautan dibagikan ke media sosial. Anda juga dapat mengatur jadwal terbit otomatis di masa mendatang dengan mengeklik tautan di sebelah "Publish: Immediately".
+
+WORDPRESS - ARTIKEL 4 - MEMASANG THEMES DAN MENYESUAIKAN TAMPILAN
+Tampilan visual dan tata letak situs WordPress dikendalikan oleh "Themes" yang diakses lewat menu "Appearance" -> "Themes" di sidebar admin. Klik "Add New Theme" untuk menjelajahi ribuan tema gratis resmi (seperti Astra, GeneratePress, atau tema bawaan Twenty Twenty-Four), pratinjau tampilannya, lalu klik "Install" dan "Activate". Untuk mengubah logo situs, palet warna, susunan menu navigasi, serta header dan footer, buka menu "Appearance" -> "Customize" (atau "Editor" pada tema berbasis Full Site Editing modern).
+
+WORDPRESS - ARTIKEL 5 - MEMASANG PLUGINS MEDIA LIBRARY DAN PENGGUNA
+Kemampuan WordPress dapat diperluas tanpa batas melalui menu "Plugins" -> "Add New Plugin", misalnya memasang plugin SEO (Yoast SEO / Rank Math), formulir kontak, keamanan, atau WooCommerce untuk toko online; selalu perbarui plugin secara berkala untuk menjaga keamanan situs. Seluruh gambar, PDF, dan video yang pernah diunggah tersimpan di "Media" -> "Library" untuk dipakai ulang di berbagai halaman. Untuk mengundang penulis atau editor lain tanpa memberi kendali penuh situs, buka menu "Users" -> "Add New User" dan pilih peran yang sesuai seperti Administrator, Editor, Author, atau Contributor.
+
+
+WORDPRESS - ARTIKEL 6 - MENGATUR MENU NAVIGASI DAN PERMALINKS SEO
+Agar pengunjung mudah menelusuri situs dan URL artikel terlihat bersih di mesin pencari, buka menu "Settings" -> "Permalinks" lalu pilih struktur "Post name" (`domain.com/judul-artikel/`) alih-alih format tanggal atau angka ID bawaan. Untuk mengatur tautan menu di bagian atas (Header) dan bawah (Footer) situs, buka "Appearance" -> "Menus", buat menu baru, centang halaman atau kategori yang ingin ditampilkan, atur urutannya dengan drag-and-drop (geser sedikit ke kanan untuk membuat sub-menu dropdown), lalu centang lokasi tampilan seperti "Primary Menu" sebelum menekan "Save Menu".
+
+WORDPRESS - ARTIKEL 7 - MENGELOLA KOMENTAR DAN PENCEGAHAN SPAM
+Setiap komentar pengunjung pada artikel blog masuk ke menu "Comments" di dashboard admin untuk disetujui ("Approve"), dibalas, ditandai sebagai "Spam", atau dibuang ke "Trash". Agar situs tidak dibanjiri komentar bot promosi, buka "Settings" -> "Discussion" dan centang opsi "Comment must be manually approved" atau "Comment author must have a previously approved comment", serta aktifkan plugin anti-spam resmi seperti Akismet. Di menu Discussion yang sama, pemilik situs juga dapat menutup kolom komentar otomatis untuk artikel yang sudah berumur lebih dari sekian hari.
+
+WORDPRESS - ARTIKEL 8 - MENGGUNAKAN PATTERNS DAN REUSABLE BLOCKS
+Jika sering menyisipkan blok tata letak yang sama di banyak artikel - seperti kotak ajakan berlangganan newsletter, kotak profil penulis, atau tabel perbandingan produk - blok tersebut dapat disimpan sebagai "Synced Pattern" (sebelumnya Reusable Block) di Gutenberg. Sorot blok atau grup blok yang diinginkan, klik ikon titik tiga di bilah alat melayang -> "Create pattern", beri nama, dan aktifkan "Synced" bila ingin perubahan di satu tempat otomatis memperbarui seluruh artikel yang memakai pola tersebut.
+
+WORDPRESS - ARTIKEL 9 - PEMELIHARAAN SITUS BACKUP DAN SITE HEALTH
+Untuk menjaga keamanan dan kecepatan situs WordPress, periksa menu "Tools" -> "Site Health" secara berkala guna melihat rekomendasi perbaikan terkait versi PHP, sertifikat HTTPS, dan plugin yang tidak aktif. Sebelum melakukan pembaruan besar pada inti WordPress, tema, atau plugin, sangat disarankan membuat cadangan penuh (database dan folder `wp-content`) memakai fitur backup hosting atau plugin seperti UpdraftPlus, serta menggunakan menu "Tools" -> "Export" untuk mengunduh salinan XML seluruh tulisan.
+
+WORDPRESS - ARTIKEL 10 - MEMBUAT TOKO ONLINE DENGAN WOOCOMMERCE
+Untuk mengubah situs WordPress biasa menjadi toko e-commerce lengkap, pasang dan aktifkan plugin resmi "WooCommerce" melalui menu "Plugins" -> "Add New Plugin". Setelah wizard penyiapan selesai (mengisi alamat toko, mata uang Rupiah, dan metode pembayaran/ongkos kirim), menu baru "WooCommerce" dan "Products" muncul di sidebar admin untuk menambah produk fisik maupun digital, mengelola variasi warna/ukuran, membuat kupon diskon, serta memantau pesanan masuk dan laporan penjualan.

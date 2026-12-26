@@ -1,0 +1,18 @@
+PANDUAN PENGGUNA APLIKASI LINKEDIN
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+LINKEDIN - ARTIKEL 1 - MENGOPTIMALKAN PROFIL PENGALAMAN DAN HEADLINE
+LinkedIn adalah jejaring sosial profesional terbesar untuk membangun reputasi karier, mencari pekerjaan, dan menjalin koneksi bisnis B2B. Pada halaman profil Anda, ubah foto profil menjadi potret profesional berlatar bersih serta tambahkan gambar sampul (Banner) yang relevan dengan bidang keahlian. Tulis "Headline" di bawah nama Anda dengan jelas - menggabungkan jabatan saat ini, keahlian utama, atau nilai yang ditawarkan - lalu lengkapi bagian "About" (ringkasan karier), "Experience" (pencapaian terukur di tiap pekerjaan), "Education", serta daftar "Skills" agar profil mudah ditemukan oleh perekrut melalui pencarian kata kunci.
+
+LINKEDIN - ARTIKEL 2 - MENCARI PEKERJAAN JOB ALERTS DAN EASY APPLY
+Menu "Jobs" di bilah navigasi atas memungkinkan pencari kerja menelusuri jutaan lowongan berdasarkan jabatan, kota, mode kerja ("On-site", "Hybrid", "Remote"), tingkat pengalaman, dan tanggal posting ("Past 24 hours" atau "Past week"). Aktifkan sakelar "Set alert" pada hasil pencarian agar LinkedIn mengirimkan notifikasi begitu lowongan baru yang cocok dibuka. Lowongan bertanda "Easy Apply" dapat dilamar langsung menggunakan profil dan CV yang tersimpan di LinkedIn tanpa berpindah ke situs eksternal, sementara bingkai foto "#OpenToWork" memberi tahu perekrut bahwa Anda siap menerima tawaran kerja.
+
+LINKEDIN - ARTIKEL 3 - MEMBANGUN KONEKSI NETWORKING DAN PESAN INMAIL
+Di menu "My Network", pengguna dapat mengirim permintaan koneksi kepada rekan kerja, alumni kampus, atau profesional di industri yang sama - selalu klik "Add a note" untuk menyertakan pesan perkenalan singkat yang sopan daripada mengirim undangan kosong. Untuk mengikuti pemikiran tokoh industri tanpa harus berteman langsung, gunakan tombol "Follow". Pengguna akun gratis hanya dapat mengirim pesan langsung kepada koneksi tingkat pertama, sedangkan pelanggan "LinkedIn Premium" mendapat kuota "InMail" untuk mengirim pesan kepada siapa saja di luar daftar koneksi.
+
+LINKEDIN - ARTIKEL 4 - MEMBUAT POSTINGAN ARTIKEL DAN LINKEDIN PAGES
+Untuk berbagi wawasan profesional, klik "Start a post" di halaman beranda guna menulis pembaruan teks, mengunggah dokumen PDF sebagai presentasi geser (Carousel), membuat jajak pendapat ("Poll"), atau menuliskan artikel panjang lewat "Write article". Bagi perusahaan, kampus, atau komunitas, buatlah halaman resmi melalui "For Business" -> "Create a Company Page" agar dapat memublikasikan lowongan kerja, menampilkan profil karyawan, dan melihat analitik pertumbuhan pengikut.
+
+LINKEDIN - ARTIKEL 5 - PENGATURAN PRIVASI MODE ANONIM DAN LINKEDIN LEARNING
+Melalui ikon "Me" -> "Settings & Privacy" -> "Visibility", pengguna dapat mengatur "Profile viewing options": pilih "Private mode" jika ingin melihat profil orang lain secara anonim tanpa nama Anda muncul di riwayat "Who's viewed your profile" mereka (catatan: di akun gratis, mode privat juga menyembunyikan siapa yang melihat profil Anda). Bagi pelanggan Premium atau organisasi mitra, platform "LinkedIn Learning" menyediakan ribuan kursus video bersertifikat di bidang bisnis, teknologi, dan desain yang sertifikatnya otomatis dapat ditampilkan di profil LinkedIn.

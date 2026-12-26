@@ -1,0 +1,12 @@
+PANDUAN PENGGUNA APLIKASI BLENDER
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+BLENDER - ARTIKEL 1 - NAVIGASI VIEWPORT 3D DAN TRANSFORMASI OBJEK
+Blender adalah perangkat lunak grafis 3D gratis dan open-source untuk pemodelan (modeling), animasi, simulasi, dan rendering. Di dalam ruang kerja utama "3D Viewport", tahan tombol tengah mouse (MMB) lalu geser untuk memutar sudut pandang (Orbit), tahan Shift+MMB untuk menggeser (Pan), dan putar gulir mouse untuk Zoom (atau tekan tombol Numpad 1, 3, 7 untuk tampilan Depan, Kanan, dan Atas). Pilih objek dengan klik kiri, lalu gunakan pintasan paling dasar di Blender: tekan G untuk memindahkan (Grab), R untuk memutar (Rotate), dan S untuk mengubah ukuran (Scale) - diikuti huruf X, Y, atau Z untuk mengunci sumbu.
+
+BLENDER - ARTIKEL 2 - OBJECT MODE VS EDIT MODE DAN MODIFIERS
+Blender membedakan "Object Mode" (untuk memindahkan dan menata objek utuh) dengan "Edit Mode" (tekan tombol Tab untuk beralih) guna membentuk geometri secara detail. Di dalam Edit Mode, tekan angka 1, 2, atau 3 untuk memilih mode seleksi Vertex (titik), Edge (garis tepi), atau Face (bidang), lalu tekan E untuk "Extrude" (menarik keluar bidang baru), I untuk "Inset", Ctrl+B untuk "Bevel" (menghaluskan sudut tajam), dan Ctrl+R untuk "Loop Cut". Di panel kanan ikon kunci pas ("Modifiers"), tambahkan modifier non-destruktif seperti "Subdivision Surface" untuk menghaluskan bentuk atau "Mirror" untuk pemodelan simetris.
+
+BLENDER - ARTIKEL 3 - SHADING MATERIAL PENCAHAYAAN DAN RENDERING
+Untuk memberi warna, tekstur logam, atau kaca pada objek 3D, beralih ke ruang kerja "Shading" di bilah atas (atau buka tab Material Properties di kanan) dan atur node "Principled BSDF" (Base Color, Metallic, Roughness). Atur pencahayaan adegan menggunakan objek "Light" (Point, Sun, Spot, Area) dan posisikan "Camera" (tekan Ctrl+Alt+Numpad 0 untuk menyelaraskan kamera ke sudut pandang saat ini). Pilih mesin render di tab Render Properties - antara "EEVEE" yang super cepat secara real-time atau "Cycles" untuk pencahayaan ray-tracing fotorealistis - lalu tekan F12 untuk merender gambar akhir.

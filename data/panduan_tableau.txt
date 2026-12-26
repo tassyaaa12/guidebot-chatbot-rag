@@ -1,0 +1,25 @@
+PANDUAN PENGGUNA APLIKASI TABLEAU
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+TABLEAU - ARTIKEL 1 - MENGHUBUNGKAN DATA DIMENSIONS DAN MEASURES
+Tableau adalah platform visualisasi data dan Business Intelligence (BI) terkemuka untuk mengubah data mentah menjadi dasbor interaktif. Di halaman awal Tableau Desktop atau Tableau Public, hubungkan sumber data di panel kiri ("Connect") seperti Excel, CSV, Google Sheets, PostgreSQL, atau SQL Server, lalu seret tabel ke kanvas Data Source. Saat berpindah ke "Sheet 1", Tableau otomatis membagi kolom di sidebar kiri menjadi "Dimensions" berwarna biru (data kualitatif/kategori seperti Nama Produk, Wilayah, Tanggal) dan "Measures" berwarna hijau (data numerik yang dapat dihitung seperti Penjualan dan Profit).
+
+TABLEAU - ARTIKEL 2 - MEMBUAT VISUALISASI WORKSHEET DAN SHOW ME
+Untuk membuat grafik pertama di Worksheet, seret kolom Dimension ke rak "Columns" dan kolom Measure ke rak "Rows", atau gunakan panel "Show Me" di pojok kanan atas untuk langsung beralih antara grafik batang, garis tren, peta geografis, treemap, maupun scatter plot. Panel "Marks" di sebelah kiri kanvas grafik mengendalikan tampilan visual secara detail - seret kolom kategori ke kotak "Color" untuk membedakan warna batang, ke "Size" untuk mengatur ketebalan atau besar titik, ke "Label" untuk menampilkan angka di atas grafik, serta ke "Tooltip" untuk info tambahan saat kursor diarahkan.
+
+TABLEAU - ARTIKEL 3 - CALCULATED FIELDS FILTERS DAN DASHBOARDS INTERAKTIF
+Ketika membutuhkan metrik baru seperti Rasio Profit (`SUM([Profit]) / SUM([Sales])`), klik panah dropdown di panel Data -> "Create Calculated Field". Seret kolom ke kotak "Filters" lalu klik kanan filter -> "Show Filter" agar pembaca dapat menyaring data secara interaktif. Setelah membuat beberapa Worksheet grafik, klik ikon "New Dashboard" di bilah bawah, seret sheet-sheet grafik ke kanvas dasbor, lalu klik ikon corong ("Use as Filter") pada salah satu grafik agar mengeklik batang wilayah tertentu otomatis menyaring seluruh grafik lain di dasbor.
+
+TABLEAU - ARTIKEL 4 - STORY POINTS DAN PUBLIKASI KE TABLEAU PUBLIC CLOUD
+Untuk menyajikan temuan data secara berurutan seperti presentasi naratif, klik "New Story" di bilah bawah untuk menyusun beberapa Dashboard atau Sheet sebagai langkah-langkah berurutan ("Story Points") lengkap dengan kotak keterangan teks. Hasil karya di Tableau dapat dibagikan ke rekan kerja melalui "Server" -> "Publish Workbook" ke Tableau Cloud/Server (privat untuk perusahaan) atau ke Tableau Public secara gratis untuk portofolio publik, serta diekspor sebagai gambar PNG, PDF, atau berkas kemasan `.twbx`.
+
+
+TABLEAU - ARTIKEL 5 - PARAMETER DINAMIS DAN LEVEL OF DETAIL LOD EXPRESSIONS
+Untuk membuat dasbor yang fleksibel, buatlah "Parameters" (klik panah dropdown di panel Data -> "Create Parameter") agar pembaca dapat mengganti nilai ambang batas target, memilih metrik yang ingin ditampilkan (Penjualan vs Profit), atau menentukan jumlah Top-N produk secara interaktif. Untuk perhitungan agregasi lanjutan yang tidak terikat langsung pada dimensi yang sedang tampil di grafik, Tableau menyediakan ekspresi "LOD" (Level of Detail) seperti `{ FIXED [Pelanggan] : MIN([Tanggal Order]) }` guna menemukan tanggal pembelian pertama setiap pelanggan untuk analisis kohort retensi.
+
+TABLEAU - ARTIKEL 6 - DUAL AXIS TABLE CALCULATIONS DAN FORMATTING
+Sering kali analis perlu membandingkan dua metrik berbeda skala pada satu grafik (misalnya batang Penjualan dalam Rupiah dan garis Persentase Margin Profit). Seret kedua Measure ke rak Rows, klik kanan Measure kedua -> pilih "Dual Axis", lalu atur bentuk Marks masing-masing secara terpisah (Bar dan Line). Untuk menghitung persentase dari total, pertumbuhan tahun-ke-tahun (YoY Growth), atau rata-rata bergerak, klik kanan pill Measure -> "Quick Table Calculation" lalu pilih "Percent of Total" atau "Running Total".
+
+TABLEAU - ARTIKEL 7 - EXTRACT VS LIVE CONNECTION DAN DATA INTERPRETER
+Saat menghubungkan sumber data di tab Data Source, Tableau menawarkan dua mode di pojok kanan atas: "Live" (mengirim kueri langsung ke database setiap kali grafik diklik, cocok untuk data yang berubah tiap detik) dan "Extract" (mengambil salinan terkompresi `.hyper` ke memori Tableau untuk performa super cepat pada jutaan baris). Jika berkas Excel sumber memiliki baris judul berantakan atau sel gabungan di bagian atas, centang kotak "Use Data Interpreter" di panel kiri tab Data Source agar Tableau otomatis merapikan header tabel sebelum dianalisis.

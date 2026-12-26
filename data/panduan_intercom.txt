@@ -1,0 +1,18 @@
+PANDUAN PENGGUNA APLIKASI INTERCOM
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+INTERCOM - ARTIKEL 1 - MESSENGER INBOX BERSAMA DAN PERCAKAPAN PELANGGAN
+Intercom adalah platform layanan pelanggan dan komunikasi produk yang menghubungkan bisnis dengan pengguna melalui widget "Intercom Messenger" di dalam situs web atau aplikasi seluler. Seluruh pesan masuk dari Messenger, email dukungan, WhatsApp, dan media sosial terkumpul di "Inbox" terpadu. Agen dapat melihat profil lengkap pengguna di panel kanan (paket langganan, halaman yang sedang dibuka, riwayat percakapan sebelumnya), membalas dengan cepat, menambah catatan internal kuning untuk rekan tim, serta menandai percakapan sebagai "Snooze" atau "Close".
+
+INTERCOM - ARTIKEL 2 - FIN AI AGENT DAN WORKFLOWS OTOMATISASI SUPPORT
+Untuk menangani pertanyaan pelanggan berulang selama 24 jam tanpa menunggu agen manusia, aktifkan "Fin AI Agent" yang membaca artikel pusat bantuan perusahaan Anda dan langsung menjawab pertanyaan pelanggan secara akurat di dalam chat lengkap dengan kutipan sumbernya; jika pertanyaan terlalu rumit, Fin otomatis meneruskannya ke agen manusia. Selain itu, gunakan menu "Workflows" untuk merancang alur perutean otomatis - seperti mengumpulkan detail masalah terlebih dahulu, memprioritaskan pelanggan VIP, dan mengarahkan chat ke tim Billing atau Technical Support.
+
+INTERCOM - ARTIKEL 3 - HELP CENTER KNOWLEDGE BASE DAN ARTIKEL BANTUAN
+Di menu "Knowledge" -> "Help Center", tim dapat menulis dan menerbitkan ratusan artikel panduan, tutorial bergambar, dan FAQ yang terorganisasi dalam berbagai Collections. Keunggulan Help Center Intercom adalah integrasinya langsung di dalam widget Messenger sehingga pengguna dapat mencari dan membaca artikel panduan tanpa meninggalkan halaman aplikasi Anda, dan agen dukungan cukup menekan tombol penyisip artikel saat membalas chat tanpa mengetik ulang instruksi panjang.
+
+INTERCOM - ARTIKEL 4 - OUTBOUND MESSAGES PRODUCT TOURS DAN SURVEYS
+Selain dukungan reaktif, menu "Outbound" di Intercom memungkinkan tim produk dan pemasaran mengirim pesan proaktif di dalam aplikasi ("In-app messages"), email pengumuman fitur baru, maupun "Product Tours" interaktif langkah-demi-langkah yang memandu pengguna baru mengenal antarmuka aplikasi saat pertama kali login. Tim juga dapat mengirim "Surveys" singkat langsung di layar aplikasi untuk mengukur kepuasan pengguna (NPS atau CSAT) pada momen yang paling tepat.
+
+INTERCOM - ARTIKEL 5 - SEGMENTASI PENGGUNA TAGS DAN REPORTS ANALITIK
+Di menu "Contacts", Intercom menyimpan daftar Leads dan Users yang dapat disaring serta diberi "Tags" untuk pengelompokan dinamis. Menu "Reports" menyediakan dasbor kinerja tim dukungan pelanggan, meliputi volume percakapan masuk, median waktu respons pertama (First Response Time), tingkat penyelesaian oleh Fin AI Agent vs agen manusia, serta skor kepuasan pelanggan (CSAT) per anggota tim.

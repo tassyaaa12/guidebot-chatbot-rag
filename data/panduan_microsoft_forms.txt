@@ -1,0 +1,18 @@
+PANDUAN PENGGUNA APLIKASI MICROSOFT FORMS
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+MICROSOFT FORMS - ARTIKEL 1 - MEMBUAT FORMULIR SURVEI DAN KUIS BARU
+Microsoft Forms (forms.office.com) adalah alat pembuat survei, formulir pendaftaran, dan kuis daring yang terintegrasi dengan ekosistem Microsoft 365. Di halaman beranda, pilih "+ New Form" untuk survei pengumpulan data atau "+ New Quiz" untuk kuis dengan skor dan kunci jawaban otomatis. Beri judul beserta deskripsi formulir, lalu klik "+ Add new" untuk memilih jenis pertanyaan seperti "Choice" (pilihan ganda), "Text" (jawaban singkat/panjang), "Rating" (bintang atau angka), "Date", "Ranking" (mengurutkan pilihan), atau "Likert" (tabel skala persetujuan).
+
+MICROSOFT FORMS - ARTIKEL 2 - KUIS OTOMATIS KUNCI JAWABAN DAN MATH MODE
+Saat membuat "Quiz", setiap pertanyaan "Choice" memiliki ikon centang di sebelah tiap opsi untuk menandai "Correct answer", kotak pesan masukan untuk jawaban benar/salah, serta kolom "Points" untuk bobot nilai soal. Khusus untuk guru dan dosen matematika atau fisika, klik ikon titik tiga di pojok kanan bawah kotak pertanyaan lalu aktifkan "Math" guna mengetik persamaan matematika memakai editor rumus bawaan yang otomatis membuat pilihan jawaban pengalih yang relevan.
+
+MICROSOFT FORMS - ARTIKEL 3 - PERCABANGAN BRANCHING TEMA DAN PENGATURAN
+Untuk membuat formulir dinamis yang melompati pertanyaan tidak relevan berdasarkan jawaban responden, klik ikon titik tiga pada soal lalu pilih "Add branching" guna menentukan ke nomor soal mana atau ke "End of the form" responden diarahkan untuk setiap pilihan jawaban. Perindah tampilan formulir lewat tombol "Style" (ikon palet) untuk memilih tema latar atau musik latar kuis. Di menu "Settings" (ikon roda gigi), atur siapa yang boleh mengisi ("Anyone can respond" atau "Only people in my organization"), batas satu respons per orang, tanggal mulai/tutup formulir, dan pesan terima kasih kustom.
+
+MICROSOFT FORMS - ARTIKEL 4 - MEMBAGIKAN FORMULIR DAN KOLABORASI PENYUNTINGAN
+Setelah formulir siap, klik tombol "Collect responses" di pojok kanan atas untuk menyalin tautan pendek, mengunduh kode QR siap cetak untuk poster acara, menyalin kode embed iframe, atau mengirim undangan langsung lewat Outlook dan Teams. Jika ingin menyusun pertanyaan bersama rekan kerja atau menyimpan template formulir untuk tim, klik ikon titik tiga di bilah atas -> "Collaborate or Duplicate" untuk mendapatkan tautan berbagi penyuntingan atau tautan duplikasi template.
+
+MICROSOFT FORMS - ARTIKEL 5 - MELIHAT HASIL RESPONS DAN BUKA DI EXCEL
+Setiap jawaban yang masuk langsung diolah menjadi grafik ringkasan otomatis di tab "Responses" pada bagian atas editor formulir, lengkap dengan tombol "Review answers" untuk meninjau hasil per individu responden dan memberi komentar nilai esai pada kuis. Untuk analisis data lebih lanjut, klik tombol "Open in Excel" guna mengunduh atau membuka seluruh jawaban di Microsoft Excel secara terstruktur (jika formulir dibuat dari OneDrive/SharePoint, file Excel otomatis tersinkronisasi secara langsung setiap ada kiriman baru).

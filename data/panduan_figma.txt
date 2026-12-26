@@ -25,3 +25,22 @@ Elemen desain, ikon, atau seluruh frame dapat diekspor menjadi berkas gambar ata
 
 FIGMA - ARTIKEL 8 - PINTASAN KEYBOARD PENTING FIGMA
 Menggunakan pintasan keyboard mempercepat alur kerja desain di Figma. Tekan V untuk Move tool, F untuk Frame, R untuk Rectangle, O untuk Ellipse, T untuk Text, dan C untuk Comment. Tekan Shift+1 untuk Zoom to Fit, Shift+2 untuk Zoom to Selection, Shift+A untuk Auto Layout, Ctrl+Alt+K untuk Create Component, serta Ctrl+\ (backslash) untuk menyembunyikan atau menampilkan antarmuka panel samping. Tekan Ctrl+P atau Ctrl+/ untuk membuka pencarian perintah cepat (Quick Actions).
+
+
+FIGMA - ARTIKEL 9 - MEMBUAT VARIABLES UNTUK DESIGN TOKENS DAN MODE TEMA
+Fitur "Variables" di Figma (dapat dibuka lewat panel kanan "Local variables" saat tidak ada objek terpilih) memungkinkan tim menyimpan nilai warna, angka (spasi/radius), teks, dan boolean sebagai design tokens yang dapat dipakai ulang. Kelebihan Variables dibanding Styles adalah kemampuannya memiliki beberapa "Modes" dalam satu koleksi, misalnya mode Light dan Dark untuk warna, atau mode Mobile dan Desktop untuk ukuran padding. Cukup ubah mode pada sebuah frame di panel kanan "Layer" -> ikon "Change variable mode", maka seluruh elemen di dalamnya otomatis berganti tema secara instan.
+
+FIGMA - ARTIKEL 10 - CONSTRAINTS DAN RESIZING UNTUK TATA LETAK RESPONSIF
+Agar elemen di dalam Frame tetap berada di posisi yang tepat ketika ukuran frame diubah (misalnya dari layar ponsel kecil ke tablet), gunakan pengaturan "Constraints" di panel sebelah kanan saat memilih objek di dalam frame biasa. Pengguna dapat menambatkan objek ke Left, Right, Center, atau Left and Right (meregang mendatar), serta Top, Bottom, atau Scale. Sementara untuk objek di dalam Frame Auto Layout, perilaku ukuran dikendalikan oleh menu Resizing dengan pilihan "Fixed width", "Hug contents" (menyesuaikan isi), atau "Fill container" (memenuhi ruang wadah).
+
+FIGMA - ARTIKEL 11 - BOOLEAN OPERATIONS PEN TOOL DAN VEKTOR
+Figma menyediakan alat menggambar vektor presisi langsung di kanvas tanpa perlu berpindah ke Illustrator. Gunakan "Pen tool" (pintasan P) untuk menggambar kurva Bezier dan ikon kustom, lalu tekan Enter untuk masuk ke mode edit titik simpul (Vector Network). Untuk membentuk ikon kompleks dari bentuk geometri sederhana, pilih dua atau lebih shape lalu klik ikon "Boolean groups" di bilah atas guna menggabungkan ("Union"), memotong ("Subtract"), mengambil irisan ("Intersect"), atau mengecualikan ("Exclude") secara non-destruktif sehingga bentuk aslinya tetap bisa disunting ulang.
+
+FIGMA - ARTIKEL 12 - PLUGINS DAN WIDGETS DARI FIGMA COMMUNITY
+Ekosistem "Figma Community" menyediakan ribuan plugin dan widget gratis yang dapat dipasang lewat menu ikon Resources (Shift+I) di bilah atas atau klik kanan kanvas -> "Plugins". Plugin populer membantu pekerjaan sehari-hari seperti "Unsplash" untuk memasukkan foto bebas lisensi, "Iconify" atau "Material Symbols" untuk ribuan ikon vektor, "Lorem ipsum" untuk teks pengisi, serta "Stark" atau "Contrast" untuk memeriksa rasio kontras warna aksesibilitas WCAG. Sementara itu, "Widgets" adalah objek interaktif di kanvas seperti pemungutan suara atau penghitung waktu.
+
+FIGMA - ARTIKEL 13 - DEV MODE DAN INSPEKSI KODE UNTUK DEVELOPER
+Untuk menjembatani desainer dan programmer, Figma menyediakan "Dev Mode" (ikon `</>` di bilah atas atau pintasan Shift+D, tersedia pada paket berbayar). Di dalam Dev Mode, developer dapat mengeklik elemen mana saja untuk langsung melihat ukuran jarak antar objek dalam piksel, menyalin cuplikan kode CSS, iOS (SwiftUI), atau Android (Compose), membandingkan perubahan versi desain antar-commit, serta mengunduh aset ikon SVG/PNG yang telah ditandai siap produksi oleh desainer tanpa risiko menggeser layer desain secara tidak sengaja.
+
+FIGMA - ARTIKEL 14 - RIWAYAT VERSI BRANCHING DAN LIBRARIES
+Figma secara otomatis menyimpan riwayat perubahan dokumen yang dapat diakses lewat panah dropdown di sebelah nama file -> "Show version history" (atau Ctrl+Alt+S untuk menyimpan titik versi bernama secara manual). Bagi tim desain berskala besar pada paket Organization/Enterprise, fitur "Team Libraries" memungkinkan penerbitan Components, Styles, dan Variables ke seluruh file proyek tim sehingga pembaruan satu tombol di file Design System otomatis memunculkan notifikasi update di seluruh file proyek lain, sedangkan "Branching" memungkinkan eksplorasi desain terpisah sebelum di-merge ke file utama.

@@ -32,3 +32,16 @@ Pengguna dapat menampilkan status aktivitas terkini (seperti "In a meeting", "Wo
 
 SLACK - ARTIKEL 10 - APLIKASI INTEGRASI DAN PINTASAN KEYBOARD
 Slack Marketplace menyediakan ribuan integrasi aplikasi pihak ketiga seperti Google Drive, Zoom, Trello, Jira, dan GitHub agar notifikasi serta tindakan lintas aplikasi berjalan langsung di dalam channel. Untuk navigasi cepat, tekan Ctrl+K (atau Cmd+K di Mac) guna membuka Quick Switcher untuk melompat antar channel dan DM, Ctrl+N untuk menulis pesan baru, Ctrl+Shift+H untuk memulai Huddle, dan Ctrl+/ untuk melihat seluruh daftar pintasan keyboard Slack.
+
+
+SLACK - ARTIKEL 11 - SLACK CONNECT UNTUK KOLABORASI LINTAS PERUSAHAAN
+"Slack Connect" (tersedia di paket berbayar) memungkinkan tim Anda berkolaborasi langsung di dalam satu channel atau DM bersama mitra eksternal, klien, atau vendor dari perusahaan lain tanpa harus bertukar email atau masuk ke workspace terpisah. Klik "+" di sebelah Channels -> "Create a channel", aktifkan opsi berbagi di luar organisasi, atau buka menu pengaturan channel -> "Settings" -> "Invite external people" untuk mengirim tautan undangan Slack Connect. Setiap organisasi tetap memegang kendali keamanan dan kebijakan retensi datanya masing-masing.
+
+SLACK - ARTIKEL 12 - MENGATUR SIDEBAR SECTIONS DAN BOOKMARKS CHANNEL
+Saat bergabung dengan puluhan channel, rapikan sidebar kiri dengan membuat bagian khusus ("Custom Sections") melalui tombol "+" atau klik kanan di bagian Channels -> "Create new section", lalu seret channel penting ke kelompok seperti "Proyek Aktif" atau "Tim Inti" serta sembunyikan channel yang jarang dibuka. Di bagian atas setiap channel tepat di bawah nama channel, gunakan "+ Add a bookmark" untuk menyematkan tautan Google Drive, papan Trello, dokumen spesifikasi, atau Canvas penting agar seluruh anggota channel selalu melihat referensi utama.
+
+SLACK - ARTIKEL 13 - JADWAL PESAN SCHEDULED SEND DAN SAVED ITEMS
+Di kotak ketik pesan Slack, pengguna tidak harus selalu mengirim pesan saat itu juga; klik panah kecil di sebelah tombol hijau "Send" lalu pilih "Schedule for later" untuk menjadwalkan pesan terkirim otomatis pada jam kerja atau tanggal tertentu (semua pesan terjadwal dapat disunting atau dibatalkan di menu "Scheduled" di sidebar kiri). Jika ada pesan dari rekan yang penting tetapi belum sempat ditindaklanjuti, arahkan kursor ke pesan lalu klik ikon pita ("Save for later") agar terkumpul rapi di tab "Later" pada bilah kiri.
+
+SLACK - ARTIKEL 14 - MENGELOLA AUDIO VIDEO CLIPS DAN POLLS
+Selain Huddle langsung, Slack mendukung pengiriman pesan suara maupun video layar singkat ("Clips") untuk pembaruan asinkron antar zona waktu. Klik ikon mikrofon untuk merekam pesan suara atau ikon kamera video di pojok kanan bawah kotak ketik pesan guna merekam wajah dan layar (screen recording) hingga lima menit yang otomatis memiliki transkrip teks. Untuk jajak pendapat cepat di channel, pasang aplikasi seperti Polly atau gunakan emoji reaksi angka pada pesan pengumuman agar anggota cukup mengeklik reaksi sebagai suara.

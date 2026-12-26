@@ -1,0 +1,52 @@
+PANDUAN PENGGUNA APLIKASI AIRTABLE
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+AIRTABLE - ARTIKEL 1 - MEMAHAMI BASE TABLE RECORD DAN FIELD
+Airtable menggabungkan kemudahan spreadsheet dengan kekuatan basis data relasional. Unit tertinggi disebut "Base" yang menampung seluruh data satu proyek atau sistem, di dalamnya terdapat beberapa "Tables" (tab tabel seperti Proyek, Klien, dan Tugas). Setiap baris di dalam tabel disebut "Record", sedangkan setiap kolom disebut "Field" yang memiliki tipe data ketat seperti Single line text, Attachment, Single select, Multiple select, Date, Checkbox, URL, hingga Formula.
+
+AIRTABLE - ARTIKEL 2 - RELASI ANTAR TABEL LINKED RECORDS DAN LOOKUP
+Kekuatan utama Airtable adalah kemampuannya menghubungkan data antar tabel tanpa duplikasi menggunakan tipe kolom "Link to another record". Misalnya, pada tabel Tugas Anda dapat menautkan setiap baris tugas ke satu klien di tabel Klien. Setelah tautan dibuat, tipe kolom "Lookup" dapat menarik informasi otomatis dari tabel tertaut (seperti email klien), sedangkan kolom "Rollup" dapat menghitung agregasi seperti jumlah atau total anggaran seluruh tugas milik klien tersebut.
+
+AIRTABLE - ARTIKEL 3 - BERAGAM TAMPILAN GRID KANBAN GALLERY DAN FORM
+Di sidebar kiri sebuah tabel, bagian "Views" memungkinkan satu set data yang sama ditampilkan dalam berbagai format visual. Tampilan "Grid" menyerupai spreadsheet klasik dengan fitur Group, Filter, dan Sort. Tampilan "Kanban" mengelompokkan record menjadi kartu berdasarkan kolom Single select. Tampilan "Gallery" menonjolkan gambar lampiran dalam bentuk kartu katalog, tampilan "Calendar" memetakan record bertanggal, dan tampilan "Form" mengubah kolom tabel menjadi formulir pengumpulan data yang jawabannya langsung masuk sebagai record baru.
+
+AIRTABLE - ARTIKEL 4 - RUMUS FORMULA DAN FIELD RINGKASAN
+Kolom bertipe "Formula" di Airtable menghitung nilai secara otomatis untuk setiap record berdasarkan nilai di kolom lain pada baris yang sama (bukan per sel seperti Excel). Contohnya `DATETIME_DIFF({Tenggat}, TODAY(), 'days')` untuk menghitung sisa hari menuju tenggat, atau `IF({Status} = "Selesai", 100, 0)` untuk logika kondisional. Berbeda dari spreadsheet biasa, satu rumus Formula otomatis berlaku konsisten untuk seluruh baris pada kolom tersebut.
+
+AIRTABLE - ARTIKEL 5 - OTOMATISASI AIRTABLE AUTOMATIONS
+Tab "Automations" di bagian atas Base menyediakan pembuat alur kerja otomatis tanpa kode. Pilih pemicu ("Trigger") seperti "When a form is submitted", "When a record matches conditions", atau "At a scheduled time", lalu tambahkan satu atau beberapa aksi ("Actions") seperti mengirim email, mengirim pesan ke Slack atau Microsoft Teams, membuat record baru di tabel lain, atau memperbarui kolom secara otomatis. Tersedia pula logika percabangan kondisional untuk skenario yang lebih kompleks.
+
+AIRTABLE - ARTIKEL 6 - INTERFACES DESIGNER DAN BERBAGI BASE
+Tab "Interfaces" memungkinkan pembuat Base merancang halaman aplikasi khusus (seperti dasbor eksekutif, portal persetujuan, atau tampilan ringkas untuk tim) hanya dengan menyeret elemen grafik, daftar, dan kartu tanpa memperlihatkan seluruh tabel mentah. Untuk berkolaborasi, klik tombol "Share" di pojok kanan atas untuk mengundang anggota ke Base atau membuat tautan berbagi "Read-only" bagi tampilan View tertentu agar pihak eksternal dapat melihat data terkini dengan aman.
+
+
+AIRTABLE - ARTIKEL 7 - MENYARING MENGELOMPOKKAN DAN MENGURUTKAN DATA
+Pengguna dapat menyaring tampilan tabel agar hanya menampilkan baris yang relevan memakai tombol "Filter" di bilah alat atas view, lalu menambahkan kondisi seperti "Status is not Done" atau "Tanggal is within the next week", termasuk menggabungkan logika AND/OR untuk filter kompleks. Tombol "Group" mengelompokkan record berdasarkan kolom tertentu (misalnya berdasarkan Penanggung Jawab atau Bulan) lengkap dengan ringkasan jumlah di setiap header grup. Tombol "Sort" mengurutkan record secara alfabetis, numerik, atau kronologis dari yang terbaru ke terlama, dan setiap konfigurasi ini tersimpan khusus pada View yang sedang dibuka tanpa memengaruhi View lain.
+
+AIRTABLE - ARTIKEL 8 - KOLOM ATTACHMENT DAN PREVIEW BERKAS
+Kolom bertipe "Attachment" memungkinkan pengguna mengunggah berbagai dokumen seperti PDF, gambar produk, kontrak, maupun video langsung ke dalam sel record. Pengguna cukup menyeret berkas dari komputer ke sel atau mengeklik tanda "+" untuk mengunggah dari komputer, Google Drive, atau Dropbox. Mengeklik thumbnail berkas akan membuka jendela pratinjau penuh lengkap dengan opsi melihat detail ukuran berkas, menuliskan komentar langsung di samping lampiran, mengunduh berkas satu per satu, atau mengunduh seluruh lampiran sekaligus.
+
+AIRTABLE - ARTIKEL 9 - FORM VIEW UNTUK PENGUMPULAN DATA EKSTERNAL
+Tampilan "Form" mengubah kolom-kolom tabel menjadi formulir daring yang rapi untuk mengumpulkan data survei, pendaftaran acara, atau permintaan desain dari orang luar tanpa memberi mereka akses ke Base. Di panel "Views" kiri, pilih "Form", lalu seret field yang ingin ditampilkan ke kanvas formulir, ubah label pertanyaan, tandai kolom wajib ("Required"), dan aktifkan logika bersyarat ("Show field only when conditions are met") agar pertanyaan lanjutan muncul sesuai jawaban sebelumnya. Setelah formulir dibagikan lewat tombol "Share form", setiap pengiriman otomatis membuat satu record baru di tabel.
+
+AIRTABLE - ARTIKEL 10 - TIMELINE DAN CALENDAR VIEW UNTUK JADWAL
+Selain Grid dan Kanban, "Timeline View" dan "Calendar View" membantu tim memantau jadwal proyek yang memiliki tanggal mulai dan tanggal selesai. Pada Calendar View, record tampil di kalender bulanan atau mingguan berdasarkan satu atau dua kolom tanggal, dan tanggal dapat diubah langsung dengan menggeser blok record ke hari lain. Pada Timeline View (tersedia di paket berbayar), durasi pekerjaan tampil mendatar seperti Gantt chart dan dapat dikelompokkan per anggota tim atau per proyek sehingga potensi bentrok jadwal langsung terlihat.
+
+AIRTABLE - ARTIKEL 11 - SINKRONISASI ANTAR BASE DENGAN AIRTABLE SYNC
+Fitur "Airtable Sync" memungkinkan sebuah tabel di satu Base disinkronkan secara otomatis ke Base lain agar tim berbeda tetap memakai sumber data tunggal yang selalu mutakhir (Single Source of Truth). Pada View sumber yang ingin dibagikan, klik "Share view" lalu aktifkan opsi "Allow data in this view to be synced to other bases". Di Base tujuan, klik "+" untuk menambah tabel baru lalu pilih "Airtable base", tempelkan tautan view sumber, dan atur apakah sinkronisasi berjalan otomatis atau manual, serta apakah penyuntingan dua arah (Two-way sync) diaktifkan.
+
+AIRTABLE - ARTIKEL 12 - EXTENSION DAN SCRIPTING DI APPS PANEL
+Panel "Extensions" di pojok kanan atas Base menyediakan aplikasi mini resmi dan buatan komunitas untuk memperluas fungsi Airtable, seperti "Chart" untuk membuat grafik analitik, "Page Designer" untuk mencetak faktur atau kartu ID PDF dari data record, "Pivot Table" untuk ringkasan silang, serta "Dedupe" untuk mencari dan menggabungkan record ganda. Bagi pengguna dengan kemampuan JavaScript, ekstensi "Scripting" memungkinkan penulisan skrip otomatis untuk memproses ratusan record, memanggil API eksternal, atau membersihkan format data secara massal.
+
+AIRTABLE - ARTIKEL 13 - RIWAYAT PERUBAHAN RECORD DAN SNAPSHOTS
+Setiap perubahan pada suatu baris data tercatat di panel riwayat aktivitas di sebelah kanan jendela detail record (dibuka dengan menekan Spasi pada record terpilih). Pengguna dapat melihat siapa yang mengubah nilai kolom tertentu, kapan perubahan terjadi, serta berdiskusi lewat kolom komentar dengan @mention. Selain itu, ikon jam "History" di pojok kanan atas Base menyediakan fitur "Snapshots" yang menyimpan salinan cadangan otomatis seluruh Base secara berkala sehingga admin dapat memulihkan Base ke titik waktu tertentu bila terjadi kesalahan penghapusan massal.
+
+AIRTABLE - ARTIKEL 14 - MENGIMPOR DAN MENGEKSPOR DATA CSV EXCEL
+Data yang sudah ada di Excel atau Google Sheets dapat dipindahkan ke Airtable dengan mengeklik "+ Add or import" pada tab tabel lalu memilih "Microsoft Excel", "Google Sheets", atau "CSV file". Airtable menyediakan pratinjau pemetaan kolom agar tipe field (seperti angka, tanggal, atau pilihan) langsung sesuai sebelum diimpor. Sebaliknya, untuk mencadangkan atau mengolah data secara luring, klik panah dropdown di sebelah nama View lalu pilih "Download CSV" agar seluruh baris dan kolom yang tampak pada View tersebut terunduh rapi.
+
+AIRTABLE - ARTIKEL 15 - PENGATURAN IZIN AKSES FIELD DAN TABLE
+Untuk menjaga keamanan data sensitif seperti gaji atau kontrak klien, Airtable menyediakan pengaturan izin bertingkat pada level Base, Table, hingga Field. Pemilik Base dapat membuka menu pengaturan kolom lalu memilih "Edit field permissions" untuk membatasi siapa saja yang boleh mengubah isi kolom tersebut (misalnya hanya Creator atau pengguna tertentu). Pada tingkat tabel, admin juga dapat mengatur siapa yang diizinkan membuat atau menghapus record agar data master tidak terhapus secara tidak sengaja oleh kolaborator baru.
+
+AIRTABLE - ARTIKEL 16 - PINTASAN KEYBOARD PENTING AIRTABLE
+Navigasi di Grid View Airtable terasa cepat dengan pintasan keyboard yang mirip spreadsheet. Tekan Shift+Enter untuk menyisipkan record baru tepat di bawah baris terpilih, tekan Spacebar (Spasi) untuk membuka jendela detail record secara penuh, dan tekan Esc untuk menutupnya. Gunakan Ctrl+F untuk mencari teks di dalam View aktif, Ctrl+J untuk melompat cepat ke tabel atau view lain, Ctrl+Shift+K untuk mengurutkan atau memfilter lebih cepat, serta tekan ? (tanda tanya) kapan saja untuk membuka daftar lengkap pintasan keyboard Airtable.

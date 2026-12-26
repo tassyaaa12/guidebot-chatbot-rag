@@ -1,0 +1,22 @@
+PANDUAN PENGGUNA APLIKASI NGINX
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+NGINX - ARTIKEL 1 - MELAYANI SITUS STATIS DAN STRUKTUR KONFIGURASI
+Nginx (dibaca "engine-x") adalah server web berkinerja tinggi yang banyak digunakan untuk melayani berkas statis HTML/CSS/JS sekaligus sebagai reverse proxy dan load balancer. Konfigurasi utamanya berada di `/etc/nginx/nginx.conf` dengan konfigurasi situs di `/etc/nginx/sites-available/` yang ditautkan ke `sites-enabled/`. Di dalam blok `server { listen 80; server_name contoh.com; root /var/www/html; index index.html; location / { try_files $uri $uri/ =404; } }`, Nginx melayani situs statis dengan efisiensi memori sangat rendah. Setiap kali mengubah konfigurasi, selalu uji sintaks terlebih dahulu dengan `sudo nginx -t` sebelum memuat ulang tanpa downtime memakai `sudo systemctl reload nginx`.
+
+NGINX - ARTIKEL 2 - REVERSE PROXY UNTUK APLIKASI BACKEND
+Dalam arsitektur web modern, aplikasi backend seperti Node.js (port 3000), Python FastAPI/Django (port 8000), atau Go berjalan di port lokal internal, lalu Nginx berdiri di depan pada port 80/443 sebagai "Reverse Proxy" yang meneruskan permintaan publik ke aplikasi tersebut. Pada blok `location /`, tambahkan `proxy_pass http://127.0.0.1:8000;` disertai header penting seperti `proxy_set_header Host $host;` dan `proxy_set_header X-Real-IP $remote_addr;` agar aplikasi backend mengetahui domain asal dan alamat IP asli pengunjung.
+
+NGINX - ARTIKEL 3 - MENGATUR HTTPS SSL DENGAN CERTBOT DAN LOAD BALANCING
+Untuk mengamankan lalu lintas situs dengan HTTPS gratis, gunakan alat `certbot --nginx -d contoh.com` (Let's Encrypt) yang otomatis memasang sertifikat SSL, menambahkan blok `listen 443 ssl;`, dan mengalihkan HTTP ke HTTPS secara otomatis. Ketika trafik situs membesar dan dijalankan di beberapa server backend sekaligus, definisikan grup `upstream backend_app { server 10.0.0.1:8000; server 10.0.0.2:8000; }` di luar blok `server`, lalu arahkan `proxy_pass http://backend_app;` agar Nginx membagi beban permintaan (Load Balancing) secara merata (Round Robin) atau memakai metode `least_conn`.
+
+
+NGINX - ARTIKEL 4 - KOMPRESI GZIP CACHING HEADER DAN PERFORMA STATIS
+Agar situs web terasa jauh lebih cepat di browser pengunjung dan menghemat bandwidth server, aktifkan kompresi teks HTML, CSS, JavaScript, dan JSON di `/etc/nginx/nginx.conf` dengan menambahkan `gzip on; gzip_types text/plain text/css application/json application/javascript;`. Untuk aset statis seperti gambar, ikon, dan berkas JS/CSS yang memiliki hash versi, tambahkan blok `location ~* \.(jpg|jpeg|png|css|js|svg)$ { expires 30d; add_header Cache-Control "public, immutable"; }` agar browser pengunjung menyimpan aset di cache lokal selama 30 hari.
+
+NGINX - ARTIKEL 5 - RATE LIMITING PROXY WEBSOCKET DAN UPLOAD BESAR
+Untuk melindungi endpoint sensitif seperti `/login` atau API dari serangan spam dan DDoS ringan, definisikan zona batas laju di blok `http`: `limit_req_zone $binary_remote_addr zone=api_limit:10m rate=10r/s;` lalu terapkan di `location` dengan `limit_req zone=api_limit burst=20 nodelay;`. Bila aplikasi backend menggunakan koneksi WebSocket (seperti Socket.io atau Streamlit), pastikan menambahkan `proxy_http_version 1.1; proxy_set_header Upgrade $http_upgrade; proxy_set_header Connection "upgrade";`. Jika pengguna sering mengunggah file besar dan mendapat error `413 Request Entity Too Large`, tingkatkan batasnya dengan `client_max_body_size 50M;`.
+
+NGINX - ARTIKEL 6 - MEMBACA ACCESS LOG ERROR LOG DAN HEADER KEAMANAN
+Saat mendiagnosis masalah 502 Bad Gateway atau 404 Not Found, periksa catatan Nginx di `/var/log/nginx/error.log` dan `/var/log/nginx/access.log` (misalnya memakai `tail -f /var/log/nginx/error.log`). Untuk meningkatkan skor keamanan situs web dari serangan XSS dan clickjacking, tambahkan header keamanan standar pada blok `server`, seperti `add_header X-Frame-Options "SAMEORIGIN" always;` dan `add_header X-Content-Type-Options "nosniff" always;`, serta sembunyikan nomor versi Nginx dari header respons dengan `server_tokens off;`.

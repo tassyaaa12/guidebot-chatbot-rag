@@ -1,0 +1,28 @@
+PANDUAN PENGGUNA APLIKASI MICROSOFT TODO
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+MICROSOFT TODO - ARTIKEL 1 - MERENCANAKAN HARIAN DENGAN MY DAY
+Microsoft To Do berpusat pada tampilan "My Day" (Hari Saya) yang dirancang sebagai perencana harian pribadi setiap pagi. Tampilan My Day otomatis dikosongkan setiap pergantian hari agar pengguna dapat memilih ulang pekerjaan paling prioritas hari ini. Klik ikon bola lampu ("Suggestions") di pojok kanan atas tampilan My Day untuk melihat saran tugas dari daftar lain atau tugas yang belum selesai kemarin, lalu tekan tanda "+" untuk memasukkannya ke daftar fokus hari ini.
+
+MICROSOFT TODO - ARTIKEL 2 - MEMBUAT TUGAS LANGKAH STEPS DAN PRIORITAS
+Untuk menambah pekerjaan baru, ketik judul tugas pada kolom "Add a task" lalu tekan Enter. Klik baris tugas untuk membuka panel detail di sebelah kanan, lalu klik "+ Add step" guna memecah tugas besar menjadi langkah-langkah kecil (subtasks) yang bisa dicentang satu per satu. Tugas yang sangat mendesak dapat ditandai dengan mengeklik ikon bintang di sebelah kanan judul tugas agar muncul di daftar khusus "Important", atau disematkan langsung ke daftar "My Day" dengan tombol "Add to My Day".
+
+MICROSOFT TODO - ARTIKEL 3 - MENGATUR REMINDER DUE DATE DAN REPEAT
+Pada panel detail tugas, pengguna dapat mengatur jadwal pelaksanaan secara presisi menggunakan tiga tombol utama. Tombol "Remind me" menetapkan alarm pengingat pada jam tertentu agar notifikasi muncul di komputer atau ponsel. Tombol "Add due date" menentukan tanggal batas waktu penyelesaian (hari ini, besok, minggu depan, atau tanggal kustom), sedangkan tombol "Repeat" membuat tugas otomatis muncul kembali secara harian, hari kerja (Weekdays), mingguan, bulanan, atau tahunan setelah tugas dicentang selesai.
+
+MICROSOFT TODO - ARTIKEL 4 - MENGELOLA DAFTAR LISTS DAN GRUP DAFTAR
+Pengguna dapat mengelompokkan tugas berdasarkan proyek, hobi, atau belanjaan dengan menekan "+ New list" di bagian bawah sidebar kiri. Setiap daftar dapat diberi ikon emoji di depan namanya serta warna atau foto tema latar belakang berbeda lewat menu titik tiga di kanan atas daftar. Jika jumlah daftar sudah banyak, seret satu daftar ke atas ikon "+ Create a new group" di sebelah kanan tombol New list untuk menggabungkan beberapa daftar ke dalam satu folder grup yang dapat dilipat.
+
+MICROSOFT TODO - ARTIKEL 5 - BERBAGI DAFTAR DAN MENUGASKAN ANGGOTA
+Daftar di Microsoft To Do dapat dibagikan untuk kolaborasi proyek kecil, daftar belanja keluarga, atau agenda tim. Buka daftar yang ingin dibagikan, klik ikon orang ("Share") di pojok kanan atas, lalu pilih "Create invitation link" dan bagikan tautannya kepada rekan yang menggunakan akun Microsoft. Setelah rekan bergabung, setiap tugas di dalam daftar bersama dapat ditugaskan ke orang tertentu lewat tombol "Assign to" di panel detail tugas sehingga pembagian tanggung jawab menjadi jelas.
+
+MICROSOFT TODO - ARTIKEL 6 - INTEGRASI DENGAN OUTLOOK DAN MICROSOFT PLANNER
+Microsoft To Do tersinkronisasi penuh dengan Microsoft Outlook dan Microsoft Planner dalam ekosistem Microsoft 365. Setiap email yang diberi tanda bendera ("Flag") di Outlook otomatis muncul di daftar "Flagged email" pada Microsoft To Do, lengkap dengan tombol untuk membuka kembali email aslinya. Selain itu, tugas yang ditugaskan kepada Anda pada papan proyek Microsoft Planner otomatis muncul di daftar "Assigned to me" di To Do sehingga seluruh pekerjaan pribadi dan tim terpantau dalam satu aplikasi.
+
+
+MICROSOFT TODO - ARTIKEL 7 - MELAMPIRKAN BERKAS DAN CATATAN DI PANEL DETAIL
+Setiap tugas di Microsoft To Do dapat dilengkapi konteks tambahan agar pengguna tidak lupa detail pekerjaannya. Klik tugas untuk membuka panel detail di sebelah kanan, lalu klik "Add file" di bagian bawah untuk melampirkan gambar, dokumen PDF, atau berkas dari komputer (hingga batas ukuran 25 MB per tugas). Di bawahnya terdapat kotak "Add note" untuk menuliskan catatan bebas, tautan referensi, atau ringkasan singkat yang otomatis tersimpan dan tersinkronisasi ke aplikasi seluler maupun web.
+
+MICROSOFT TODO - ARTIKEL 8 - PINTASAN KEYBOARD DAN WIDGET WINDOWS
+Pengguna aplikasi Microsoft To Do di Windows dapat memakai pintasan keyboard untuk mempercepat pencatatan: tekan Ctrl+N untuk membuat tugas baru, Ctrl+L untuk membuat daftar baru, Ctrl+F untuk mencari tugas di seluruh daftar, dan Ctrl+T untuk menambahkan tugas terpilih ke "My Day". Di ponsel Android dan iOS, pengguna dapat memasang widget Microsoft To Do di layar utama untuk melihat daftar My Day sekaligus mencentang tugas yang selesai tanpa perlu membuka aplikasi terlebih dahulu.

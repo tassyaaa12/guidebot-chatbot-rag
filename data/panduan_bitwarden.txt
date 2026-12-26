@@ -1,0 +1,22 @@
+PANDUAN PENGGUNA APLIKASI BITWARDEN
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+BITWARDEN - ARTIKEL 1 - MENYIMPAN KATA SANDI DI VAULT DAN MASTER PASSWORD
+Bitwarden adalah pengelola kata sandi (Password Manager) open-source yang mengenkripsi seluruh kredensial Anda secara ujung-ke-ujung (zero-knowledge encryption) di Vault pribadi. Saat membuat akun di vault.bitwarden.com, Anda hanya perlu mengingat satu "Master Password" yang sangat kuat dan unik karena seluruh kata sandi situs web lain akan disimpan dengan aman di dalam Vault. Di dalam Vault, klik "+ New item" untuk menyimpan empat jenis item: "Login" (username, password, dan URL situs), "Card" (kartu pembayaran), "Identity" (data KTP/alamat untuk isi formulir), dan "Secure Note" (catatan rahasia).
+
+BITWARDEN - ARTIKEL 2 - EKSTENSI BROWSER AUTOFILL DAN GENERATOR PASSWORD
+Untuk kenyamanan sehari-hari, pasang ekstensi browser Bitwarden (Chrome, Firefox, Edge, Safari) dan aplikasi seluler Android/iOS. Saat membuka halaman login situs mana saja, tekan pintasan Ctrl+Shift+L (Windows) atau klik item di ekstensi Bitwarden untuk mengisi otomatis ("Auto-fill") username dan kata sandi secara aman - bahkan mencegah penipuan phishing karena Bitwarden hanya mengisi jika URL domain cocok persis. Saat mendaftar akun baru, buka tab "Generator" di ekstensi untuk membuat kata sandi acak yang panjang dan rumit (misalnya 16-20 karakter) atau frasa sandi ("Passphrase") yang mudah dibaca sekaligus sangat kuat.
+
+BITWARDEN - ARTIKEL 3 - KEAMANAN DUA LANGKAH 2FA VAULT HEALTH DAN SEND
+Untuk melindungi Vault agar tidak bisa dibuka meski Master Password bocor, aktifkan "Two-step Login" (2FA) melalui web vault -> "Settings" -> "Security" -> "Two-step login" menggunakan aplikasi autentikator (TOTP) atau kunci keamanan fisik seperti YubiKey. Di web vault, menu "Reports" (tersedia di paket Premium) menyediakan "Vault Health Reports" untuk mendeteksi kata sandi yang lemah, dipakai ulang di banyak situs, atau pernah bocor dalam pelanggaran data. Selain itu, fitur "Bitwarden Send" memungkinkan pengiriman teks rahasia atau berkas terenkripsi melalui tautan sekali lihat yang otomatis kedaluwarsa.
+
+
+BITWARDEN - ARTIKEL 4 - BERBAGI PASSWORD AMAN DENGAN ORGANIZATIONS DAN COLLECTIONS
+Untuk tim kerja, perusahaan, atau keluarga yang perlu berbagi kata sandi akun bersama (seperti akun media sosial kantor, Wi-Fi, atau server) tanpa mengirimnya lewat chat WhatsApp yang tidak aman, buatlah "Organization" di Bitwarden. Di dalam Organization, item kredensial dikelompokkan ke dalam "Collections" (misalnya koleksi Marketing, DevOps, Keuangan), dan admin menentukan siapa saja anggota yang boleh melihat atau mengedit koleksi tertentu, bahkan dapat mencabut akses langsung saat ada karyawan yang mengundurkan diri.
+
+BITWARDEN - ARTIKEL 5 - PASSKEYS FOLDERS DAN CUSTOM FIELDS
+Selain kata sandi tradisional, Bitwarden mendukung penyimpanan dan login menggunakan "Passkeys" modern (standar autentikasi tanpa password berbasis kriptografi) langsung di ekstensi browser maupun aplikasi seluler. Untuk merapikan ratusan login pribadi di Vault, buat "Folders" melalui sidebar kiri web vault. Jika sebuah situs memiliki formulir login dengan kolom tambahan selain username dan password (seperti Nomor Rekening atau PIN Keamanan), tambahkan "Custom Fields" pada item tersebut dengan nama persis sesuai atribut `id`/`name` kolom HTML agar ikut terisi otomatis.
+
+BITWARDEN - ARTIKEL 6 - EKSPOR IMPOR VAULT DAN EMERGENCY ACCESS
+Jika sebelumnya menyimpan kata sandi di Google Chrome, LastPass, 1Password, atau KeePass, Anda dapat memindahkan semuanya sekaligus lewat menu "Tools" -> "Import data" di web vault Bitwarden dengan memilih format sumber dan mengunggah berkas CSV/JSON (segera hapus berkas ekspor mentah dari komputer setelah impor selesai). Pada paket Premium, fitur "Emergency Access" memungkinkan Anda menunjuk anggota keluarga tepercaya yang dapat meminta akses darurat ke Vault Anda jika terjadi sesuatu, dengan masa tunggu persetujuan yang bisa dikonfigurasi (misalnya 7 hari).

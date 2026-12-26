@@ -1,0 +1,25 @@
+PANDUAN PENGGUNA APLIKASI POWER BI
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+POWER BI - ARTIKEL 1 - GET DATA TRANSFORM DATA DAN POWER QUERY EDITOR
+Microsoft Power BI Desktop adalah alat Business Intelligence gratis di Windows untuk mengolah, memodelkan, dan memvisualisasikan data bisnis. Klik tombol "Get data" di tab Home untuk menghubungkan ratusan sumber data seperti Excel, CSV, SQL Server, PostgreSQL, SharePoint, atau Web API. Sebelum memuat data ke laporan, sangat disarankan mengeklik "Transform data" untuk membuka "Power Query Editor", tempat Anda dapat menghapus baris kosong, mengganti tipe data kolom, memisahkan kolom ("Split Column"), menggabungkan tabel ("Merge/Append Queries"), dan mencatat setiap langkah pembersihan agar otomatis terulang saat data diperbarui ("Refresh").
+
+POWER BI - ARTIKEL 2 - MODEL VIEW RELASI TABEL DAN RUMUS DAX
+Setelah data bersih dimuat ("Close & Apply"), buka tampilan "Model view" (ikon diagram di bilah paling kiri) untuk menghubungkan tabel fakta transaksi dengan tabel dimensi referensi (seperti Produk, Pelanggan, dan Kalender) menggunakan relasi satu-ke-banyak (One-to-many). Untuk membuat perhitungan dinamis yang merespons filter pengguna secara real-time, gunakan bahasa rumus "DAX" (Data Analysis Expressions) dengan mengeklik "New measure" di tab Home - misalnya `Total Penjualan = SUM(Penjualan[Total])` atau `Penjualan Tahun Lalu = CALCULATE([Total Penjualan], SAMEPERIODLASTYEAR(Kalender[Date]))`.
+
+POWER BI - ARTIKEL 3 - MEMBANGUN LAPORAN VISUAL DAN SLICER DI REPORT VIEW
+Pada tampilan "Report view" (ikon grafik batang di bilah kiri), panel "Visualizations" di sebelah kanan menyediakan berbagai jenis grafik mulai dari Clustered Bar Chart, Line Chart, Card angka KPI, Matrix, hingga Map. Klik jenis visual lalu centang atau seret kolom dari panel "Data" ke bidang X-axis, Y-axis, dan Legend. Tambahkan visual "Slicer" untuk membuat filter interaktif seperti pemilih rentang tanggal atau dropdown cabang, serta atur tampilan warna dan judul melalui ikon kuas ("Format your visual").
+
+POWER BI - ARTIKEL 4 - PUBLISH KE POWER BI SERVICE DAN JADWAL REFRESH
+Setelah laporan selesai dirancang di Power BI Desktop (`.pbix`), klik tombol "Publish" di tab Home untuk mengunggahnya ke portal cloud "Power BI Service" (app.powerbi.com). Di Power BI Service, pengguna dapat menyusun "Dashboards" dengan menyematkan kartu visual dari satu atau beberapa laporan, membagikan tautan interaktif kepada rekan organisasi atau menyematkannya ke Microsoft Teams, serta mengatur "Scheduled refresh" pada pengaturan Semantic Model (dengan On-premises data gateway bila data berasal dari komputer lokal) agar laporan selalu mutakhir otomatis setiap hari.
+
+
+POWER BI - ARTIKEL 5 - ROW LEVEL SECURITY RLS DAN TOOLTIP HALAMAN
+Ketika satu laporan Power BI dibagikan ke banyak manajer cabang, Anda dapat membatasi agar setiap manajer hanya melihat data cabangnya sendiri menggunakan "Row-Level Security" (RLS). Buka tab "Modeling" -> "Manage roles" di Power BI Desktop, buat peran (misalnya `Cabang_Jakarta`), lalu tulis filter DAX `[Cabang] = "Jakarta"`. Setelah dipublikasikan ke Power BI Service, masukkan akun email masing-masing manajer ke peran terkait pada menu Security dataset. Selain itu, Anda dapat membuat halaman laporan kecil khusus yang tampil sebagai "Report Page Tooltip" saat pengguna mengarahkan kursor ke grafik utama.
+
+POWER BI - ARTIKEL 6 - DRILLTHROUGH BOOKMARKS DAN BUTTONS INTERAKTIF
+Untuk membuat pengalaman dasbor terasa seperti aplikasi web interaktif, Power BI menyediakan "Drillthrough" dan "Bookmarks". Tambahkan kolom kategori (misalnya Nama Produk) ke kotak "Drill through" di panel Visualizations halaman rincian, sehingga pengguna di halaman ringkasan cukup klik kanan satu produk -> "Drill through" untuk melompat ke halaman detail produk tersebut. Sementara itu, menu "View" -> "Bookmarks" menyimpan status filter atau visibilitas grafik tertentu yang dapat dihubungkan ke tombol ("Insert" -> "Buttons") untuk mengganti tampilan grafik atau mengatur ulang seluruh filter dengan satu klik.
+
+POWER BI - ARTIKEL 7 - MENYISIPKAN Q&A BAHASA ALAMI DAN NARRATIVE AI
+Power BI memiliki dua visual berbasis kecerdasan buatan yang mudah dipasang dari panel Visualizations: visual "Q&A" memungkinkan pembaca laporan mengetik pertanyaan dalam bahasa Inggris sehari-hari (misalnya `total sales by region in 2025 as pie chart`) dan langsung menghasilkan grafik jawabannya secara otomatis, sedangkan visual "Smart narrative" secara otomatis menghasilkan paragraf ringkasan teks yang menjelaskan tren naik-turun angka pada halaman laporan dan ikut berubah setiap kali Slicer diklik.

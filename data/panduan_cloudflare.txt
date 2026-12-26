@@ -1,0 +1,25 @@
+PANDUAN PENGGUNA APLIKASI CLOUDFLARE
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+CLOUDFLARE - ARTIKEL 1 - MENGHUBUNGKAN DOMAIN DAN MENGELOLA DNS
+Cloudflare berfungsi sebagai DNS tercepat sekaligus lapisan keamanan dan CDN (Content Delivery Network) di depan situs web Anda. Untuk menambahkan situs, masuk ke dasbor Cloudflare, klik "Add a site", masukkan nama domain Anda, pilih paket Free atau berbayar, lalu salin dua alamat "Nameservers" Cloudflare untuk menggantikan nameserver lama di tempat Anda membeli domain (registrar). Di menu "DNS" -> "Records", kelola record seperti `A`, `AAAA`, `CNAME`, `MX`, dan `TXT`; ikon awan oranye ("Proxied") mengaktifkan CDN dan proteksi Cloudflare, sedangkan awan abu-abu ("DNS only") meneruskan trafik langsung.
+
+CLOUDFLARE - ARTIKEL 2 - PENGATURAN SSL TLS DAN KEAMANAN HTTPS
+Pada menu "SSL/TLS" -> "Overview", Cloudflare otomatis menyediakan sertifikat HTTPS Universal gratis untuk domain Anda. Pilih mode enkripsi "Full (strict)" apabila server asal Anda sudah memiliki sertifikat SSL yang valid (seperti Let's Encrypt atau Cloudflare Origin Certificate) agar koneksi terenkripsi penuh dari pengunjung ke Cloudflare hingga ke server asal. Di menu "SSL/TLS" -> "Edge Certificates", aktifkan "Always Use HTTPS" untuk mengalihkan seluruh pengunjung HTTP secara otomatis ke HTTPS yang aman.
+
+CLOUDFLARE - ARTIKEL 3 - CACHING CDN WAF DAN PROTEKSI DDOS
+Saat record DNS berstatus Proxied (awan oranye), Cloudflare secara otomatis menyimpan cache aset statis (gambar, CSS, JS) di ratusan pusat data di seluruh dunia sehingga situs terasa cepat diakses dari mana saja sekaligus mengurangi beban server asal; gunakan menu "Caching" -> "Configuration" -> "Purge Cache" bila perlu membersihkan cache lama setelah pembaruan situs. Menu "Security" -> "WAF" (Web Application Firewall) dan proteksi DDoS bawaan otomatis menyaring bot berbahaya, serangan injeksi, dan lonjakan trafik mencurigakan sebelum menyentuh server Anda.
+
+CLOUDFLARE - ARTIKEL 4 - CLOUDFLARE PAGES DAN WORKERS SERVERLESS
+Selain CDN, Cloudflare menyediakan platform hosting gratis untuk situs web statis dan aplikasi full-stack bernama "Workers & Pages" di menu sidebar kiri. Hubungkan repositori GitHub atau GitLab ke "Cloudflare Pages" agar setiap kali Anda melakukan `git push`, Cloudflare otomatis membangun dan menayangkan situs web dengan bandwidth tak terbatas. Sementara itu, "Cloudflare Workers" memungkinkan eksekusi kode JavaScript/TypeScript ringan di server edge terdekat dari pengguna dalam waktu respons milidetik tanpa cold start.
+
+
+CLOUDFLARE - ARTIKEL 5 - CLOUDFLARE TUNNEL ZERO TRUST TANPA IP PUBLIK
+Dengan "Cloudflare Tunnel" (bagian dari Cloudflare Zero Trust), Anda dapat menayangkan server web lokal, aplikasi internal, atau Raspberry Pi di rumah ke domain publik HTTPS tanpa perlu membuka port 80/443 di router maupun memiliki alamat IP publik statis. Cukup jalankan daemon ringan `cloudflared` di server lokal yang membuat koneksi keluar terenkripsi ke jaringan Cloudflare; seluruh trafik masuk disaring Cloudflare terlebih dahulu sebelum diteruskan ke layanan lokal Anda, dan menu "Access" memungkinkan penambahan layar login Google/GitHub sebelum pengunjung menyentuh aplikasi internal.
+
+CLOUDFLARE - ARTIKEL 6 - R2 OBJECT STORAGE DAN D1 DATABASE DI EDGE
+Selain Workers untuk komputasi serverless, Cloudflare menyediakan penyimpanan objek "Cloudflare R2" yang kompatibel dengan API Amazon S3 tetapi memiliki keunggulan bebas biaya keluar (zero egress fees) untuk aset media, lampiran, dan cadangan aplikasi. Untuk basis data relasional ringan berbasis SQLite yang berjalan langsung di jaringan edge bersama Workers, tersedia "Cloudflare D1" serta penyimpanan kunci-nilai global berkecepatan tinggi "Workers KV".
+
+CLOUDFLARE - ARTIKEL 7 - PAGE RULES REDIRECTS DAN ANALITIK TRAFIK
+Untuk mengalihkan URL lama ke URL baru (301 Redirect) atau meneruskan domain `www` ke domain utama (`non-www`), buka menu "Rules" -> "Redirect Rules" di dasbor Cloudflare tanpa perlu mengubah konfigurasi Nginx di server asal. Menu "Analytics & Logs" di sidebar kiri menampilkan grafik jumlah permintaan unik, persentase bandwidth yang dihemat oleh cache CDN, rincian negara asal pengunjung, serta laporan ancaman serangan bot yang berhasil diblokir.

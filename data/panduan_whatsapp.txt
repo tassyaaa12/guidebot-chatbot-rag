@@ -1,0 +1,28 @@
+PANDUAN PENGGUNA APLIKASI WHATSAPP
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+WHATSAPP - ARTIKEL 1 - PESAN GRUP PANGGILAN DAN FORMAT TEKS
+WhatsApp menyediakan perpesanan instan dan panggilan suara/video terenkripsi ujung ke ujung (end-to-end encryption) di ponsel maupun WhatsApp Web dan Desktop. Di dalam chat, pengguna dapat memformat teks menggunakan tanda bintang `*tebal*`, garis bawah `_miring_`, tilde `~coret~`, serta membuat daftar berpoin dengan awalan `- ` atau daftar bernomor `1. `. Untuk diskusi banyak orang, buat grup baru lewat menu "New group", tambahkan peserta, atur foto dan deskripsi grup, serta sematkan pesan penting ("Pin") agar tetap berada di bagian atas layar chat.
+
+WHATSAPP - ARTIKEL 2 - WHATSAPP COMMUNITIES DAN CHANNELS
+"Communities" mengelompokkan beberapa grup WhatsApp yang saling berkaitan (seperti lingkungan RT, sekolah, atau divisi kantor) di bawah satu atap dengan satu grup pengumuman pusat ("Announcements") tempat admin mengirim info ke seluruh anggota komunitas sekaligus. Sementara itu, "Channels" di tab Updates adalah saluran siaran satu arah yang terpisah dari chat pribadi; admin dapat mengirim teks, foto, video, dan jajak pendapat kepada pengikut dalam jumlah tak terbatas tanpa menampilkan nomor telepon pengikut satu sama lain.
+
+WHATSAPP - ARTIKEL 3 - BROADCAST LISTS DAN WHATSAPP BUSINESS
+Fitur "Broadcast Lists" memungkinkan pengguna mengirim satu pesan sekaligus ke banyak kontak secara pribadi tanpa membuat grup; syaratnya, penerima harus menyimpan nomor telepon pengirim di buku kontak mereka dan setiap balasan akan masuk sebagai chat pribadi terpisah. Bagi pemilik usaha kecil, aplikasi gratis "WhatsApp Business" menambahkan fitur profil bisnis (jam buka, alamat, situs web), katalog produk/jasa ("Catalog"), pesan salam otomatis ("Greeting message"), pesan di luar jam kerja ("Away message"), serta balasan cepat ("Quick replies") memakai pintasan garis miring (/).
+
+WHATSAPP - ARTIKEL 4 - KEAMANAN PRIVASI DAN VERIFIKASI DUA LANGKAH
+Seluruh pesan dan panggilan pribadi di WhatsApp dilindungi enkripsi ujung ke ujung sehingga hanya pengirim dan penerima yang dapat membacanya. Untuk melindungi akun dari pengambilalihan nomor, aktifkan "Two-step verification" melalui menu "Settings" -> "Account" -> "Two-step verification", lalu buat PIN 6 digit dan tambahkan alamat email pemulihan. Di menu "Settings" -> "Privacy", pengguna juga dapat mengatur siapa yang boleh melihat Last Seen, foto profil, Status, mengaktifkan "Disappearing messages" agar pesan terhapus otomatis setelah 24 jam, 7 hari, atau 90 hari, serta mengunci chat tertentu dengan "Chat Lock".
+
+WHATSAPP - ARTIKEL 5 - CADANGAN CHAT BACKUP DAN PERANGKAT TERTAUT
+Agar riwayat percakapan dan media tidak hilang saat mengganti ponsel, cadangkan chat ke cloud melalui menu "Settings" -> "Chats" -> "Chat backup" (menggunakan Google Drive di Android atau iCloud di iPhone) dengan opsi mengaktifkan "End-to-end encrypted backup". Untuk memakai WhatsApp di komputer atau tablet tanpa ponsel harus selalu menyala online, buka menu "Linked devices" di ponsel, tekan "Link a device", lalu pindai kode QR pada WhatsApp Web atau aplikasi WhatsApp Desktop hingga maksimal empat perangkat tambahan tertaut sekaligus.
+
+
+WHATSAPP - ARTIKEL 6 - POLLS EVENTS DAN BERBAGI LAYAR DI PANGGILAN
+Di dalam chat pribadi maupun grup WhatsApp, pengguna dapat membuat jajak pendapat cepat lewat ikon tambah (+) atau klip lampiran -> "Poll", menuliskan pertanyaan serta hingga 12 pilihan jawaban, dan menentukan apakah pemilih boleh memilih lebih dari satu opsi. Untuk grup dan komunitas, fitur "Event" di menu lampiran memudahkan pembuatan undangan acara lengkap dengan tanggal, lokasi atau tautan panggilan WhatsApp, serta konfirmasi kehadiran anggota. Saat panggilan video berlangsung, klik ikon "Share" (layar dengan panah) di bilah bawah untuk membagikan layar ponsel atau komputer Anda secara langsung.
+
+WHATSAPP - ARTIKEL 7 - MENGELOLA PENYIMPANAN DAN CHAT FILTERS
+Agar memori ponsel tidak penuh oleh ribuan foto dan video grup, buka menu "Settings" -> "Storage and data" -> "Manage storage" untuk melihat daftar file berukuran lebih dari 5 MB maupun media yang sering diteruskan, lalu hapus sekaligus per obrolan tanpa menghapus teks pesan. Di layar utama daftar chat, gunakan tombol filter di bagian atas ("All", "Unread", "Favorites", dan "Groups") untuk menyaring pesan belum dibaca atau kontak favorit dengan cepat, serta gunakan bilah pencarian untuk menyaring berdasarkan Photos, Videos, Links, GIFs, Audio, dan Documents.
+
+WHATSAPP - ARTIKEL 8 - KATALOG PRODUK LABEL DAN PESAN OTOMATIS BISNIS
+Pengguna aplikasi WhatsApp Business dapat membangun etalase toko digital langsung di profil melalui menu "Business tools" -> "Catalog" dengan menambahkan foto produk, harga, deskripsi, dan tautan situs web sehingga pelanggan bisa memesan lewat keranjang belanja chat. Selain itu, fitur "Labels" berwarna (misalnya "New customer", "Pending payment", "Paid") membantu menandai setiap chat pelanggan agar mudah ditindaklanjuti, sementara "Quick replies" memungkinkan penyimpanan pesan balasan panjang yang cukup dipanggil dengan mengetik `/` diikuti kata kunci.

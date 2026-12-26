@@ -1,0 +1,34 @@
+PANDUAN PENGGUNA APLIKASI ONENOTE
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+ONENOTE - ARTIKEL 1 - STRUKTUR NOTEBOOK SECTION DAN PAGE
+Microsoft OneNote mengorganisasi catatan layaknya buku catatan fisik dalam tiga tingkat hierarki, yaitu Notebook, Section, dan Page. "Notebook" adalah buku utama (misalnya Kuliah atau Pekerjaan), "Section" adalah tab pembatas warna di dalam buku (misalnya per mata kuliah atau proyek), dan "Page" adalah lembaran catatan di dalam setiap section. Untuk menambah section baru, klik "+ Add section", dan untuk menambah halaman baru klik "+ Add page". Pengguna juga dapat membuat sub-halaman dengan klik kanan pada judul halaman lalu memilih "Make Subpage" agar catatan bertingkat lebih rapi.
+
+ONENOTE - ARTIKEL 2 - MENULIS CATATAN BEBAS DAN DAFTAR TAGS
+Berbeda dengan pengolah kata biasa, kanvas OneNote bersifat bebas sehingga pengguna dapat mengeklik di posisi mana saja pada halaman untuk mulai mengetik kotak teks, menyeretnya, atau menyandingkan beberapa kolom catatan. Untuk menandai poin penting, buka tab "Home" lalu gunakan menu "Tags" seperti "To Do" (kotak centang), "Important" (bintang), atau "Question" (tanda tanya). Tag "To Do" (pintasan Ctrl+1) membuat kotak centang interaktif yang mudah dicari kembali menggunakan tombol "Find Tags" di tab Home.
+
+ONENOTE - ARTIKEL 3 - CORETAN TINTA DIGITAL DAN KONVERSI TULISAN TANGAN
+Pada perangkat layar sentuh atau tablet dengan stylus, tab "Draw" menyediakan berbagai pilihan pena, pensil, dan stabilo (highlighter) dengan ketebalan dan warna yang dapat disesuaikan. Pengguna dapat menulis catatan tangan, menggambar sketsa, atau memberi anotasi langsung di atas dokumen PDF yang disisipkan. Fitur "Ink to Text" di tab Draw memungkinkan tulisan tangan dikonversi otomatis menjadi teks ketikan standar, sedangkan "Ink to Math" mengubah rumus matematika tulisan tangan menjadi persamaan digital yang rapi.
+
+ONENOTE - ARTIKEL 4 - MENYISIPKAN REKAMAN AUDIO GAMBAR DAN OCR
+OneNote mendukung catatan multimedia melalui tab "Insert". Klik "Audio" untuk merekam suara rapat atau kuliah langsung di dalam halaman catatan; kelebihannya, OneNote menandai bagian teks yang diketik selama rekaman berlangsung sehingga pengguna bisa melompat ke detik audio yang tepat. Untuk menyisipkan gambar atau hasil pindaian, klik "Pictures" atau "File Printout". OneNote memiliki fitur Optical Character Recognition (OCR) bawaan: klik kanan pada gambar berisi teks lalu pilih "Copy Text from Picture" untuk menyalin teks dari dalam gambar.
+
+ONENOTE - ARTIKEL 5 - ONENOTE WEB CLIPPER DAN STICKY NOTES
+Ekstensi browser "OneNote Web Clipper" memungkinkan pengguna menyimpan artikel web, resep, atau cuplikan halaman situs langsung ke Notebook dan Section pilihan dengan satu klik, baik dalam mode Full Page, Region, maupun Article yang bersih dari iklan. Selain itu, OneNote di Windows dan aplikasi seluler terhubung dengan "Sticky Notes" untuk mencatat ide singkat seperti memo tempel digital yang otomatis tersinkronisasi ke akun Microsoft di berbagai perangkat.
+
+ONENOTE - ARTIKEL 6 - BERBAGI NOTEBOOK DAN PROTEKSI PASSWORD SECTION
+Notebook yang disimpan di OneDrive dapat dibagikan kepada rekan tim atau keluarga lewat tombol "Share" di pojok kanan atas untuk dikerjakan bersama secara real-time dengan izin "Can edit" atau "Can view". Jika ada section berisi catatan pribadi atau rahasia di dalam notebook bersama, klik kanan pada tab section tersebut lalu pilih "Password Protection" dan "Add Password" untuk menguncinya dengan kata sandi khusus. Section yang terkunci tidak akan terbaca oleh kolaborator tanpa memasukkan password yang benar.
+
+
+ONENOTE - ARTIKEL 7 - MENYISIPKAN TEMPLAT HALAMAN DAN TABEL
+Untuk mempercepat pencatatan rapat atau agenda kuliah yang terstruktur, buka tab "Insert" -> "Page Templates" di aplikasi desktop OneNote untuk memilih templat halaman siap pakai seperti "Simple Lecture Notes", "Formal Meeting Notes", atau "To-do list", atau menyimpan halaman desain sendiri sebagai templat default untuk section tersebut. Pengguna juga dapat membuat tabel cepat di mana saja dengan mengetik teks lalu menekan tombol Tab di keyboard untuk langsung mengubahnya menjadi kolom tabel baru, atau melalui menu "Insert" -> "Table".
+
+ONENOTE - ARTIKEL 8 - INTEGRASI OUTLOOK DAN RIWAYAT VERSI HALAMAN
+OneNote desktop terhubung langsung dengan Microsoft Outlook sehingga pengguna dapat memasukkan detail rapat kalender (judul, tanggal, lokasi, dan daftar peserta) ke dalam catatan lewat tab "Home" -> "Meeting Details", serta menandai baris catatan sebagai tugas Outlook lewat "Outlook Tasks". Untuk mencegah kehilangan catatan pada notebook bersama di OneDrive, buka tab "History" -> "Page Versions" untuk melihat dan memulihkan revisi halaman sebelumnya, atau buka "Notebook Recycle Bin" untuk mengembalikan halaman atau section yang terhapus.
+
+ONENOTE - ARTIKEL 9 - PENCARIAN GLOBAL DAN PINTASAN KEYBOARD ONENOTE
+Kotak pencarian di pojok kanan atas OneNote (pintasan Ctrl+E untuk mencari di seluruh notebook atau Ctrl+F di halaman aktif) mampu menemukan teks ketikan, tulisan tangan, maupun teks di dalam gambar dan lampiran PDF printout. Pintasan keyboard penting lainnya di OneNote meliputi Ctrl+N untuk membuat halaman baru, Ctrl+1 untuk menandai/mencabut kotak centang To Do, Ctrl+2 untuk tag Important, Alt+Shift+Up/Down untuk memindahkan baris paragraf ke atas atau ke bawah, serta Ctrl+Shift+N untuk menghapus seluruh pemformatan teks.
+
+ONENOTE - ARTIKEL 10 - EKSPOR CATATAN KE PDF WORD DAN SINKRONISASI
+Meskipun notebook OneNote otomatis tersinkronisasi ke OneDrive di semua perangkat, pengguna tetap dapat mengekspor halaman, section, atau seluruh notebook menjadi berkas statis untuk dibagikan atau diarsipkan secara luring. Di OneNote desktop, buka menu "File" -> "Export", pilih cakupan ekspor ("Page", "Section", atau "Notebook"), lalu pilih format keluaran seperti "PDF (*.pdf)", "Word Document (*.docx)", atau format arsip "OneNote Package (*.onepkg)" sebelum menekan tombol "Export".

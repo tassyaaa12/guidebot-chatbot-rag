@@ -1,0 +1,28 @@
+PANDUAN PENGGUNA APLIKASI BITBUCKET
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+BITBUCKET - ARTIKEL 1 - REPOSITORIES WORKSPACES DAN BRANCHING
+Bitbucket adalah layanan hosting repositori Git milik Atlassian yang terintegrasi erat dengan Jira dan Trello. Kode disimpan di dalam "Repositories" yang berada di bawah "Projects" dan "Workspaces". Klik "+ Create" -> "Repository" untuk memulai repo baru, memilih tingkat akses Private atau Public, dan mengatur model percabangan ("Branching model") di Repository settings untuk membedakan branch `main`, `develop`, `feature/`, dan `hotfix/`.
+
+BITBUCKET - ARTIKEL 2 - PULL REQUESTS REVIEW DAN MERGE CHECKS
+Untuk menggabungkan perubahan dari branch fitur ke branch utama, buka menu "Pull requests" di sidebar kiri -> "Create pull request", pilih branch sumber dan tujuan, tambahkan daftar "Reviewers", serta isi deskripsi perubahan. Peninjau dapat melihat perbandingan kode ("Diff"), menulis komentar baris kode maupun tugas perbaikan ("Tasks"), lalu menekan "Approve". Melalui "Branch restrictions" di pengaturan repo, admin dapat mewajibkan jumlah minimal persetujuan dan lulusnya build sebelum tombol "Merge" aktif.
+
+BITBUCKET - ARTIKEL 3 - BITBUCKET PIPELINES UNTUK CI CD OTOMATIS
+Bitbucket memiliki fitur CI/CD awan terintegrasi bernama "Bitbucket Pipelines" yang diaktifkan melalui menu "Pipelines" di sidebar kiri dan dikonfigurasi lewat berkas `bitbucket-pipelines.yml` di root repositori. Setiap push ke branch atau pembuatan Pull Request otomatis memicu container Docker untuk menjalankan pengujian unit, linter, serta deployment ke server AWS, Azure, atau Google Cloud tanpa perlu memasang server Jenkins terpisah.
+
+BITBUCKET - ARTIKEL 4 - INTEGRASI JIRA SMART COMMITS DAN SNIPPETS
+Keunggulan utama Bitbucket bagi pengguna Atlassian adalah integrasi mulus dengan Jira melalui "Smart Commits": cukup cantumkan kunci issue Jira (misalnya `PROJ-42 #comment Selesai diperbaiki`) di pesan commit atau nama branch agar status branch, commit, dan Pull Request tampil otomatis di panel Development pada tiket Jira terkait. Selain repo penuh, Bitbucket menyediakan "Snippets" di menu Create untuk berbagi potongan kode kecil atau skrip konfigurasi secara cepat dengan tim.
+
+
+BITBUCKET - ARTIKEL 5 - PERMISSIONS ACCESS KEYS DAN BRANCH RESTRICTIONS
+Keamanan repositori di Bitbucket diatur melalui menu "Repository settings" di sidebar kiri. Pada bagian "Repository permissions", admin dapat menentukan hak akses grup maupun individu secara terpisah sebagai Read, Write, atau Admin. Pada bagian "Branch restrictions", admin dapat mengunci branch `main` dan `release/*` dengan melarang force push, melarang penghapusan branch, serta mewajibkan minimal dua persetujuan reviewer dan seluruh status checks Bitbucket Pipelines berwarna hijau sebelum Pull Request dapat di-merge.
+
+BITBUCKET - ARTIKEL 6 - CODE INSIGHTS DAN INTEGRASI CI CD EKSTERNAL
+Saat Pull Request dibuka di Bitbucket, panel kanan menampilkan bagian "Code Insights" yang merangkum laporan kualitas kode, cakupan pengujian (code coverage), hasil pemindaian keamanan (seperti Snyk atau SonarCloud), dan status build dari Bitbucket Pipelines maupun server CI eksternal seperti Jenkins atau CircleCI. Pengembang dapat mengonfigurasi aturan agar PR otomatis terblokir bila laporan Code Insights mendeteksi kerentanan kritis atau penurunan cakupan tes di bawah ambang batas yang ditentukan.
+
+BITBUCKET - ARTIKEL 7 - BITBUCKET WIKI ISSUE TRACKER DAN DOWNLOADS
+Setiap repositori Bitbucket dapat mengaktifkan fitur bawaan ringan di "Repository settings" -> "Features", termasuk "Wiki" untuk menulis dokumentasi proyek berbasis Markdown/Creole dan "Issue tracker" sederhana bila tim belum memakai Jira. Selain itu, menu "Downloads" di sidebar kiri menyediakan ruang penyimpanan praktis untuk mengunggah berkas rilis biner (seperti installer `.zip` atau `.apk`) maupun artefak build yang dihasilkan oleh pipeline agar mudah diunduh oleh tim QA dan pengguna.
+
+BITBUCKET - ARTIKEL 8 - GIT LFS DAN MANAJEMEN BERKAS BESAR DI REPO
+Ketika proyek gim, desain, atau data science perlu menyimpan aset berukuran besar (seperti gambar beresolusi tinggi, audio, video, atau bobot model AI di atas puluhan megabita) di repositori Git, Bitbucket mendukung penuh "Git LFS" (Large File Storage). Pengembang cukup memasang Git LFS secara lokal (`git lfs install`), melacak ekstensi berkas besar (`git lfs track "*.psd"` atau `"*.bin"`), lalu melakukan commit dan push seperti biasa; Bitbucket menyimpan pointer ringan di Git dan menaruh berkas besarnya di penyimpanan LFS khusus agar clone tetap cepat.

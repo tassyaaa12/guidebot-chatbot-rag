@@ -1,0 +1,18 @@
+PANDUAN PENGGUNA APLIKASI FIGJAM
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+FIGJAM - ARTIKEL 1 - MEMAHAMI KANVAS STICKY NOTES DAN CONNECTOR
+FigJam adalah papan tulis daring kolaboratif buatan Figma yang dirancang khusus untuk sesi brainstorming, retrospektif, diagram alur, dan lokakarya tim secara real-time. Klik "+ New FigJam board" di beranda Figma untuk membuka papan baru. Bilah alat mengambang di bagian bawah menyediakan perangkat utama: tekan S untuk menempelkan "Sticky note" berwarna (ketik teks lalu tekan Tab untuk membuat sticky note baru di sebelahnya), tekan M untuk Marker gambar bebas, tekan O untuk Shapes, dan tekan X atau Shift+L untuk menarik garis panah "Connector" antar objek.
+
+FIGJAM - ARTIKEL 2 - TEMPLATES SECTIONS DAN STAMPS REAKSI
+Untuk mempercepat persiapan rapat, klik tombol "Templates" di pojok kiri atas (atau bilah alat) guna memilih ratusan templat siap pakai seperti Crazy 8s, User Journey Map, Kanban, dan Sprint Retrospective. Gunakan alat "Sections" (Shift+S) untuk mengelompokkan beberapa sticky notes ke dalam area berkotak yang bisa diberi judul, warna, dan disembunyikan sementara ("Hide section"). Agar sesi diskusi tetap seru dan ekspresif, tekan E untuk membuka roda "Stamps" (stempel jempol, bintang, hati) dan "Emotes" melayang di layar.
+
+FIGJAM - ARTIKEL 3 - TIMER VOTING DAN SPOTLIGHT FASILITATOR
+FigJam dilengkapi alat fasilitasi rapat di bilah atas sebelah kanan tombol Share. Klik ikon jam ("Timer") untuk menyalakan penghitung waktu mundur yang terlihat dan berbunyi bagi seluruh peserta saat waktu brainstorming habis, lengkap dengan opsi musik latar tenang. Untuk mengambil keputusan kelompok secara demokratis, klik ikon jempol/suara ("Voting") guna memulai sesi pemungutan suara berbatas jumlah suara per peserta. Fasilitator juga dapat mengeklik avatarnya sendiri di bilah atas ("Spotlight me") agar layar seluruh peserta mengikuti arah pandangan dan zoom-nya.
+
+FIGJAM - ARTIKEL 4 - FIGJAM AI DAN INTEGRASI FIGMA DESIGN
+Pada menu "Generate" (ikon kilau AI di bilah atas), pengguna dapat mengetik perintah teks untuk langsung membuat papan kerangka rapat, bagan organisasi, atau garis waktu proyek dalam hitungan detik, serta memakai fitur "Sort" dan "Summarize" untuk mengelompokkan puluhan sticky notes berdasarkan tema secara otomatis dan merangkum kesimpulannya. Karena berada di ekosistem yang sama, sticky notes dan diagram di FigJam dapat disalin langsung (`Ctrl+C` -> `Ctrl+V`) ke file Figma Design, dan komponen Figma Design dapat ditarik masuk ke FigJam.
+
+FIGJAM - ARTIKEL 5 - WIDGETS AUDIO CALLS DAN EKSPOR PAPAN
+Bilah alat bawah menyediakan tombol "More" (`...`) untuk mencari "Widgets" dan "Plugins" interaktif seperti dadu acak, penghitung suara, atau pengimpor tiket Jira/Asana/Linear langsung ke papan. Untuk diskusi suara cepat tanpa berpindah ke Zoom, klik ikon headphone di bilah atas kanan ("Start audio conversation") guna berbicara langsung bersama kolaborator di papan. Setelah sesi selesai, buka menu ikon FigJam di kiri atas -> "File" -> "Export as" untuk menyimpan papan sebagai gambar PNG, JPG, PDF, atau mengekspor sticky notes ke berkas CSV.

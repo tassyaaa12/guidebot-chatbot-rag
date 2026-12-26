@@ -25,3 +25,16 @@ Seluruh berkas yang dikirimkan di dalam percakapan channel maupun chat tersimpan
 
 MICROSOFT TEAMS - ARTIKEL 8 - STATUS KETERSEDIAAN DAN NOTIFIKASI
 Status ketersediaan (Available, Busy, Do not disturb, Be right back, Appear away) dapat diubah dengan mengeklik foto profil di pojok kanan atas aplikasi Teams. Mode "Do not disturb" menahan notifikasi popup yang masuk selama pengguna sedang presentasi atau fokus bekerja. Pengguna juga dapat mengatur pesan status kustom ("Set status message") serta mengatur preferensi notifikasi pesan, @mention, dan bunyi peringatan melalui menu "Settings" lalu "Notifications and activity".
+
+
+MICROSOFT TEAMS - ARTIKEL 9 - TABS APLIKASI PLANNER DAN WHITEBOARD DI CHANNEL
+Setiap channel di Microsoft Teams dapat disesuaikan dengan menambahkan aplikasi kerja langsung ke bilah tab bagian atas channel melalui tombol "+". Tim dapat menyematkan dokumen Word atau Excel penting sebagai tab khusus agar selalu mudah dibuka, menambahkan papan tugas "Planner" (atau "Tasks by Planner and To Do") untuk melacak tugas proyek di dalam channel, menambahkan halaman "Microsoft Whiteboard" untuk curah pendapat visual, serta menghubungkan situs web atau Power BI dashboard.
+
+MICROSOFT TEAMS - ARTIKEL 10 - LIVE CAPTIONS LATAR BELAKANG DAN TOGETHER MODE
+Selama rapat video di Microsoft Teams, pengguna dapat mengaburkan ruangan atau mengganti latar belakang kamera melalui menu "Effects and avatars" -> "Background effects" sebelum bergabung, atau klik "More" -> "Effects and avatars" saat rapat berjalan. Untuk membantu pemahaman ucapan dalam rapat multibahasa, aktifkan "Turn on live captions" di menu "More" -> "Language and speech". Selain itu, menu "View" di bilah kontrol atas menyediakan opsi tata letak "Gallery", "Large gallery", serta "Together mode" yang menempatkan seluruh peserta dalam satu ruang auditorium virtual bersama.
+
+MICROSOFT TEAMS - ARTIKEL 11 - KEAMANAN RAPAT LOBBY DAN PERAN PRESENTER
+Penyelenggara rapat dapat mengendalikan siapa saja yang boleh langsung masuk ke rapat dan siapa yang boleh berbagi layar melalui menu "Meeting options" (di undangan kalender atau menu "More" -> "Settings" -> "Meeting options" saat rapat). Atur "Who can bypass the lobby?" menjadi "People in my organization" agar tamu eksternal menunggu di ruang tunggu (Lobby) sebelum diizinkan masuk. Atur pula "Who can present?" menjadi "Only organizers and co-organizers" atau "Specific people" agar peserta biasa berstatus Attendee tidak bisa membajak presentasi atau membisukan peserta lain.
+
+MICROSOFT TEAMS - ARTIKEL 12 - PINTASAN KEYBOARD PENTING MICROSOFT TEAMS
+Aplikasi desktop Microsoft Teams menyediakan pintasan keyboard untuk navigasi cepat dan kontrol rapat. Tekan Ctrl+Shift+M untuk membisukan atau menyalakan mikrofon, Ctrl+Shift+O untuk menyalakan atau mematikan kamera, Ctrl+Shift+K untuk mengangkat atau menurunkan tangan, dan Ctrl+Shift+E untuk membuka menu berbagi layar (Share). Untuk berpindah menu utama di luar rapat, tekan Ctrl+1 (Activity), Ctrl+2 (Chat), Ctrl+3 (Teams), Ctrl+4 (Calendar), serta Ctrl+E (atau `/`) untuk melompat ke kotak pencarian perintah di bagian atas.

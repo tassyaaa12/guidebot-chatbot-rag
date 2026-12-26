@@ -1,0 +1,34 @@
+PANDUAN PENGGUNA APLIKASI PYTHON
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+PYTHON - ARTIKEL 1 - INSTALASI VIRTUAL ENVIRONMENT VENV DAN PIP
+Python adalah bahasa pemrograman serbaguna untuk pengembangan web, otomasi, analisis data, dan kecerdasan buatan. Untuk menjaga agar pustaka tiap proyek tidak saling bentrok, selalu buat lingkungan terisolasi menggunakan modul bawaan `venv` dengan menjalankan `python -m venv .venv` di folder proyek. Aktifkan lingkungan tersebut di Windows PowerShell dengan `.venv\Scripts\Activate.ps1` (atau `source .venv/bin/activate` di Linux/macOS). Setelah aktif, gunakan manajer paket `pip install nama-paket` untuk memasang pustaka, lalu simpan daftar seluruh dependensi proyek ke berkas teks dengan `pip freeze > requirements.txt` agar mudah dipasang ulang di komputer lain memakai `pip install -r requirements.txt`.
+
+PYTHON - ARTIKEL 2 - TIPE DATA DASAR LIST DICTIONARY SET DAN TUPLE
+Python memiliki empat struktur data koleksi bawaan yang paling sering digunakan dalam pemrograman sehari-hari. `list` (`[1, 2, 3]`) adalah daftar berurutan yang isinya dapat diubah, ditambah (`append`), atau dihapus (`pop`). `tuple` (`(10, 20)`) mirip dengan list tetapi bersifat tetap (immutable) sehingga aman untuk data yang tidak boleh berubah. `dict` (`{"nama": "Ani", "nilai": 90}`) menyimpan pasangan kunci-nilai (key-value) untuk pencarian super cepat berdasarkan kunci, sedangkan `set` (`{"a", "b"}`) menyimpan elemen unik tanpa duplikat dan mendukung operasi himpunan seperti irisan dan gabungan.
+
+PYTHON - ARTIKEL 3 - FUNGSI ARGUMEN DEFAULT LAMBDA DAN LIST COMPREHENSION
+Fungsi di Python didefinisikan dengan kata kunci `def nama_fungsi(parameter, opsi="default"):` dan mengembalikan nilai menggunakan `return`. Untuk fungsi singkat satu baris yang sering dipakai sebagai argumen pengurutan (`sorted(..., key=lambda x: x[1])`), gunakan fungsi anonim `lambda`. Salah satu fitur Python yang paling ekspresif adalah "List Comprehension", misalnya `[x * 2 for x in angka if x > 0]` yang membuat daftar baru secara ringkas dan jauh lebih cepat dibaca dibandingkan menulis perulangan `for` dan `.append()` berbaris-baris.
+
+PYTHON - ARTIKEL 4 - MEMBACA MENULIS BERKAS JSON CSV DAN PATHLIB
+Untuk bekerja dengan jalur berkas lintas sistem operasi (Windows vs Linux) secara aman, gunakan modul standar `pathlib` (`from pathlib import Path`) alih-alih menggabungkan string garis miring manual. Membaca dan menulis berkas teks cukup memakai `Path("data.txt").read_text(encoding="utf-8")` atau blok `with open("data.txt", "r", encoding="utf-8") as f:` yang otomatis menutup berkas meski terjadi error. Untuk data terstruktur, modul standar `json` menyediakan `json.loads()` / `json.dumps()` (dan `json.load` / `json.dump` untuk file), sedangkan modul `csv` menyediakan `csv.DictReader` untuk membaca tabel CSV baris demi baris sebagai dictionary.
+
+PYTHON - ARTIKEL 5 - PENANGANAN ERROR TRY EXCEPT DAN PENGUJIAN PYTEST
+Agar program tidak langsung berhenti mendadak saat menemui input yang salah atau koneksi terputus, bungkus kode berisiko di dalam blok `try: ... except ValueError as err: ...` untuk menangkap jenis pengecualian spesifik dan memberi pesan atau tindakan pemulihan yang jelas, serta blok `finally:` untuk pembersihan sumber daya. Untuk memastikan fungsi berjalan benar seiring bertambahnya kode, tulis pengujian otomatis di folder `tests/` menggunakan kerangka kerja `pytest` (fungsi diawali `test_`) dengan pernyataan `assert`, lalu jalankan perintah `pytest` di terminal.
+
+
+PYTHON - ARTIKEL 6 - PEMROGRAMAN BERORIENTASI OBJEK CLASS DAN DATACLASS
+Python mendukung pemrograman berorientasi objek (OOP) menggunakan kata kunci `class` untuk membungkus data (atribut) dan perilaku (method) dalam satu cetak biru. Konstruktor `__init__(self, ...)` otomatis berjalan saat objek dibuat untuk menginisialisasi atribut, sedangkan method seperti `__str__` mengatur tampilan teks objek. Untuk kelas yang fungsi utamanya hanya menyimpan data terstruktur tanpa boilerplate `__init__` dan `__repr__` yang panjang, gunakan dekorator `@dataclass` dari modul standar `dataclasses` sehingga definisi kelas menjadi jauh lebih ringkas, bersih, dan mendukung type hints secara alami.
+
+PYTHON - ARTIKEL 7 - MODUL STANDAR DATETIME COLLECTIONS DAN ITERTOOLS
+Pustaka standar Python ("Batteries Included") menyediakan alat kuat tanpa instalasi pihak ketiga. Gunakan `datetime` (`from datetime import datetime, timedelta`) untuk mengolah tanggal, memformat teks waktu lewat `strftime`, dan menghitung selisih hari. Gunakan `collections.Counter` untuk menghitung frekuensi kemunculan item dalam daftar dengan satu baris kode, serta `defaultdict` agar tidak perlu memeriksa keberadaan kunci dictionary sebelum menambah isi. Untuk kombinasi, permutasi, dan pengelompokan data efisien, gunakan `itertools`.
+
+PYTHON - ARTIKEL 8 - KONEKSI API HTTP DENGAN REQUESTS DAN HTTPX
+Untuk mengambil data dari REST API atau mengirim payload JSON ke layanan web lain dari skrip Python, pasang pustaka `requests` (`pip install requests`) atau `httpx` yang juga mendukung eksekusi asinkron (`async`/`await`). Lakukan permintaan dengan `resp = requests.get("https://api.contoh.com/data", params={"q": "ai"}, timeout=10)`, periksa status keberhasilan dengan `resp.raise_for_status()`, lalu ubah respons JSON menjadi dictionary Python memakai `data = resp.json()`. Selalu sertakan parameter `timeout` agar skrip tidak menggantung selamanya saat server tujuan lambat.
+
+PYTHON - ARTIKEL 9 - PEMROGRAMAN ASINKRON ASYNCIO DAN SUBPROCESS
+Ketika aplikasi Python harus melakukan ratusan permintaan jaringan atau pembacaan I/O secara bersamaan tanpa saling menunggu, gunakan modul `asyncio` dengan kata kunci `async def` dan `await`, serta `asyncio.gather()` untuk menjalankan banyak coroutine secara konkuren. Sementara itu, jika skrip Python perlu menjalankan perintah sistem operasi atau program CLI eksternal (seperti Git, FFmpeg, atau Docker) dan menangkap keluarannya, gunakan modul `subprocess.run(["git", "status"], capture_output=True, text=True, check=True)` alih-alih `os.system()`.
+
+PYTHON - ARTIKEL 10 - LOGGING TYPE HINTS DAN FORMATTER RUFF BLACK
+Untuk aplikasi produksi, ganti penggunaan `print()` dengan modul standar `logging` (`logging.basicConfig(level=logging.INFO)`) agar setiap pesan memiliki stempel waktu, tingkat keparahan (`INFO`, `WARNING`, `ERROR`), dan dapat diarahkan ke berkas log. Tambahkan "Type Hints" pada parameter dan nilai kembali fungsi (`def hitung(x: int) -> int:`) untuk memudahkan deteksi bug dini lewat IDE dan `mypy`. Untuk menjaga kerapian gaya penulisan kode (PEP 8), jalankan alat modern `ruff check` dan `ruff format` (atau `black`) di proyek Anda.

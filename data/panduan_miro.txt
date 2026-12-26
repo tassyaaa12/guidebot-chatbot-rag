@@ -1,0 +1,34 @@
+PANDUAN PENGGUNA APLIKASI MIRO
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+MIRO - ARTIKEL 1 - MEMAHAMI INFINITE CANVAS DAN NAVIGASI PAPAN
+Miro adalah papan tulis kolaboratif daring dengan kanvas tak terbatas ("Infinite Canvas") untuk brainstorming, pemetaan ide, dan perencanaan visual. Setelah membuka atau membuat board baru, gunakan tombol panah/klik kanan (atau tahan tombol Spasi + seret) untuk menggeser kanvas, dan gunakan gulir mouse atau tombol "+" / "-" di pojok kanan bawah untuk memperbesar dan memperkecil tampilan (Zoom). Peta mini ("Minimap") di pojok kanan bawah membantu melompat cepat ke area papan yang jauh.
+
+MIRO - ARTIKEL 2 - STICKY NOTES SHAPES DAN CONNECTOR
+Bilah alat di sisi kiri kanvas menyediakan perangkat utama untuk menuangkan ide. Klik ikon "Sticky note" (atau tekan N) untuk menempelkan catatan tempel berwarna-warni, ketik teks, lalu tekan Tab untuk langsung membuat catatan baru di sebelahnya; fitur "Bulk mode" memungkinkan mengetik banyak ide sekaligus lalu mengubah setiap baris menjadi sticky note terpisah. Gunakan "Shapes" (S) untuk menggambar kotak atau lingkaran, dan "Connection line" (L) untuk menarik garis panah penghubung antar objek guna membuat diagram alur atau peta konsep.
+
+MIRO - ARTIKEL 3 - MENGGUNAKAN TEMPLATES DAN FRAMES
+Untuk mempercepat sesi kerja, klik ikon "Templates" di bilah alat kiri guna memilih ribuan kerangka kerja siap pakai seperti Mind Map, Flowchart, Kanban, User Story Mapping, hingga Sprint Retrospective. Agar area papan yang luas tetap terstruktur dan mudah dipresentasikan, gunakan alat "Frames" (tekan F) untuk membungkus sekelompok objek ke dalam bingkai bernomor; daftar seluruh frame dapat diakses lewat panel ikon Frames di pojok kiri bawah dan diekspor sekaligus menjadi dokumen PDF multi-halaman.
+
+MIRO - ARTIKEL 4 - KOLABORASI REAL TIME VOTING DAN TIMER
+Miro mendukung kerja bersama ratusan peserta secara bersamaan dengan kursor bernama yang terlihat langsung di layar. Fasilitator lokakarya dapat mengaktifkan fitur "Bring everyone to me" dengan mengeklik avatar dirinya di bilah atas agar layar semua peserta mengikuti pandangannya. Untuk pengambilan keputusan kelompok, buka alat kolaborasi di bilah atas untuk menjalankan sesi "Voting" (setiap peserta memberi suara pada sticky note pilihan) serta menyalakan "Timer" hitung mundur agar diskusi tetap tepat waktu.
+
+MIRO - ARTIKEL 5 - MIRO AI DAN KOMENTAR ASINKRON
+Fitur "Miro AI" membantu merangkum ratusan sticky note menjadi poin kesimpulan, mengelompokkan catatan berdasarkan tema secara otomatis ("Cluster by topic"), atau membuat kerangka diagram alur dari perintah teks. Untuk kolaborasi asinkron (tidak bersamaan), tekan C untuk menempelkan "Comment" di bagian papan tertentu dan menyebut rekan dengan @mention, atau gunakan fitur "Talktrack" untuk merekam video panduan suara sambil mengarahkan kursor di atas papan.
+
+MIRO - ARTIKEL 6 - BERBAGI PAPAN DAN EKSPOR HASIL KERJA
+Klik tombol biru "Share" di pojok kanan atas untuk mengundang anggota melalui email atau menyalin tautan dengan izin "Can edit", "Can comment", atau "Can view" (termasuk akses tamu tanpa login untuk paket tertentu). Untuk menyimpan dokumentasi hasil rapat atau diagram, klik menu ekspor di bilah atas kiri lalu pilih "Save as image" (PNG/JPG), "Save as PDF" (dalam resolusi Vector atau Small file size), atau ekspor daftar sticky note menjadi berkas CSV untuk diolah di spreadsheet.
+
+
+MIRO - ARTIKEL 7 - MIND MAP DAN DIAGRAM ALUR OTOMATIS
+Miro memudahkan pembuatan peta pikiran (Mind Map) terstruktur untuk memecah topik besar menjadi cabang-cabang ide. Klik ikon "More tools" (+) di bilah kiri lalu pilih "Mind map", ketik topik pusat, lalu tekan Tab untuk membuat cabang anak (child node) atau Enter untuk membuat cabang sejajar (sibling node). Pengguna juga dapat memilih tata letak otomatis vertikal maupun horizontal, mengganti warna tiap cabang agar mudah dibedakan, serta mengubah node mind map menjadi sticky note atau kartu tugas Jira/Asana bila terhubung integrasi.
+
+MIRO - ARTIKEL 8 - INTEGRASI JIRA ASANA FIGMA DAN ZOOM
+Miro terhubung dengan berbagai alat kerja populer melalui tombol "Apps & Integrations" (+) di bilah kiri. Tim pengembang dapat mengimpor issue dari Jira atau tugas dari Asana langsung ke papan Miro sebagai "Miro Cards" interaktif (perubahan status di Miro otomatis sinkron ke Jira/Asana). Desainer dapat menyematkan frame dari Figma ke papan, dan pengguna dapat membuka Miro langsung di dalam jendela rapat Zoom, Google Meet, atau Microsoft Teams agar peserta bisa berkolaborasi di papan tanpa berpindah tab.
+
+MIRO - ARTIKEL 9 - MODE PRESENTASI DAN SEMBUNYIKAN FRAME
+Saat menggunakan Miro untuk memaparkan hasil kerja kepada klien atau tim, klik tombol "Present" di pojok kanan atas untuk memasuki mode presentasi layar penuh yang melompat mulus dari satu Frame ke Frame berikutnya menggunakan tombol panah keyboard. Jika ada area papan yang berisi catatan persiapan pribadi atau materi yang belum siap ditampilkan saat lokakarya berlangsung, klik ikon mata ("Hide frame") pada judul Frame tersebut sehingga isi frame tertutup tirai abu-abu bagi peserta lain hingga fasilitator membukanya kembali.
+
+MIRO - ARTIKEL 10 - PINTASAN KEYBOARD PENTING MIRO
+Menguasai pintasan keyboard di Miro mempercepat sesi brainstorming visual. Tekan V untuk Select tool, H untuk Hand tool (menggeser kanvas), N untuk Sticky note, T untuk Text, S untuk Shape, L untuk Connection line, P untuk Pen gambar bebas, dan F untuk Frame. Tekan Ctrl+D untuk menduplikasi objek terpilih dengan cepat di posisi sejajar, Ctrl+G untuk mengelompokkan objek (Group), Ctrl+Shift+L untuk mengunci objek (Lock) agar tidak bergeser, serta tekan Ctrl+1 (atau Shift+1) untuk menampilkan seluruh isi papan ke layar (Zoom to fit).

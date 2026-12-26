@@ -1,0 +1,37 @@
+PANDUAN PENGGUNA APLIKASI POSTMAN
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+POSTMAN - ARTIKEL 1 - MENGIRIM REQUEST HTTP PERTAMA DAN MEMBACA RESPONSE
+Postman adalah platform populer untuk menguji, mendokumentasikan, dan mengotomatiskan API (Application Programming Interface). Untuk menguji endpoint baru, klik tombol "+" di tab atas untuk membuka tab request baru, pilih metode HTTP dari dropdown (seperti `GET`, `POST`, `PUT`, `PATCH`, atau `DELETE`), masukkan URL endpoint, lalu klik tombol biru "Send". Di panel bawah akan tampil "Response" lengkap dengan kode status (misalnya `200 OK`, `201 Created`, `404 Not Found`), waktu respons dalam milidetik, ukuran payload, serta tampilan isi JSON/HTML yang rapi di tab "Body" -> "Pretty".
+
+POSTMAN - ARTIKEL 2 - MENGATUR PARAMS HEADERS AUTHORIZATION DAN BODY
+Sebelum menekan Send pada endpoint yang membutuhkan parameter atau autentikasi, gunakan empat tab utama di bawah kolom URL. Tab "Params" memudahkan penambahan Query Parameters (`?page=1&limit=10`) dalam bentuk tabel kunci-nilai. Tab "Authorization" menyediakan konfigurasi otomatis untuk Bearer Token, Basic Auth, API Key, maupun OAuth 2.0 tanpa mengetik header manual. Tab "Headers" mengatur metadata seperti `Content-Type: application/json`, sedangkan tab "Body" dipakai saat mengirim data `POST`/`PUT` menggunakan mode `raw` -> `JSON` atau `form-data` untuk mengunggah berkas.
+
+POSTMAN - ARTIKEL 3 - MENGORGANISASI REQUEST DALAM COLLECTIONS
+Agar ratusan endpoint proyek tidak tercecer di tab sementara, simpan setiap request ke dalam "Collection" dengan menekan tombol "Save" (Ctrl+S). Buka menu "Collections" di sidebar kiri untuk membuat folder-folder pengelompokan di dalam satu collection (misalnya folder Auth, Users, dan Products), menambahkan deskripsi dokumentasi di tiap folder maupun endpoint, serta menyimpan "Examples" (contoh respons sukses dan error) agar rekan tim front-end langsung mengetahui struktur data API yang diharapkan.
+
+POSTMAN - ARTIKEL 4 - VARIABLES DAN ENVIRONMENTS DEVELOPMENT PRODUCTION
+Mengetik ulang URL dasar dan token rahasia di puluhan endpoint sangat rawan kesalahan. Postman menyediakan fitur "Environments" (ikon mata dan dropdown di pojok kanan atas) untuk menyimpan variabel seperti `base_url` dan `auth_token` secara terpisah untuk lingkungan Local, Staging, dan Production. Di dalam URL atau Header request, panggil variabel tersebut memakai kurung kurawal ganda seperti `{{base_url}}/api/users`. Cukup ganti pilihan Environment di pojok kanan atas untuk langsung menguji server Staging atau Production tanpa mengubah satu huruf pun di request.
+
+POSTMAN - ARTIKEL 5 - MENULIS SCRIPT PENGUJIAN OTOMATIS DI TAB SCRIPTS
+Postman memungkinkan penulisan skrip JavaScript pada tab "Scripts" (sebelumnya Tests & Pre-request Script) di setiap request. Pada bagian "Pre-request", skrip berjalan sebelum request dikirim (misalnya untuk membuat timestamp dinamis). Pada bagian "Post-response", gunakan potongan kode bawaan `pm.test("Status code is 200", () => { pm.response.to.have.status(200); });` untuk memvalidasi respons secara otomatis, serta `pm.environment.set("token", pm.response.json().access_token)` untuk menangkap token login otomatis dan menyimpannya ke variabel environment bagi request berikutnya.
+
+POSTMAN - ARTIKEL 6 - COLLECTION RUNNER DAN KOLABORASI WORKSPACE
+Untuk menjalankan seluruh skenario uji API dalam satu collection secara berurutan, klik ikon titik tiga di sebelah nama Collection -> "Run collection" untuk membuka "Collection Runner". Atur jumlah iterasi, jeda waktu antar request, atau unggah berkas CSV/JSON berisi data uji, lalu tekan "Run" untuk melihat laporan berapa tes yang Pass dan Fail. Di dalam "Team Workspace", seluruh anggota tim dapat berbagi Collection dan Environment secara real-time, mengekspor dokumentasi web interaktif, atau mengekspor/mengimpor Collection sebagai berkas JSON.
+
+
+POSTMAN - ARTIKEL 7 - MENGATUR AUTHENTICATION OAUTH 2 DAN BEARER TOKEN
+Banyak API modern memakai standar OAuth 2.0 atau JWT Bearer Token untuk memverifikasi identitas klien sebelum mengizinkan akses data. Pada tab "Authorization" di Postman, pilih Type "Bearer Token" lalu tempelkan token atau variabel `{{jwt_token}}` agar Postman otomatis menyisipkan header `Authorization: Bearer ...` saat mengirim request. Untuk API yang memakai OAuth 2.0 penuh (seperti Google API atau GitHub API), pilih Type "OAuth 2.0", isi Client ID, Client Secret, Auth URL, dan Access Token URL di panel konfigurasi, lalu klik tombol "Get New Access Token" agar Postman membuka jendela login browser dan menangkap token secara otomatis.
+
+POSTMAN - ARTIKEL 8 - GRAPHQL DAN WEBSOCKET TESTING DI POSTMAN
+Selain REST API berbasis HTTP standar, Postman juga mendukung pengujian GraphQL, WebSocket, dan gRPC dalam satu aplikasi yang sama. Untuk menguji endpoint GraphQL, buat request baru lalu ubah jenis body menjadi "GraphQL" (atau buat tab bertipe GraphQL); Postman otomatis mengambil skema API ("Schema Introspection") sehingga menyediakan pelengkap otomatis saat Anda mengetik query dan variables. Untuk koneksi real-time dua arah seperti aplikasi chat atau harga saham live, klik "New" -> "WebSocket", masukkan URL `wss://`, klik "Connect", lalu kirim dan pantau pesan masuk-keluar secara langsung.
+
+POSTMAN - ARTIKEL 9 - MOCK SERVERS UNTUK PENGEMBANGAN PARALEL
+Ketika tim front-end harus mulai membangun antarmuka sementara tim back-end belum selesai membuat endpoint API, fitur "Mock Servers" di Postman menjadi penyelamat. Simpan terlebih dahulu struktur request beserta contoh respons JSON yang disepakati pada bagian "Examples" di dalam Collection. Kemudian klik menu "Mock Servers" di sidebar kiri -> "Create Mock Server", pilih Collection tersebut, dan Postman langsung menghasilkan URL server tiruan daring yang mengembalikan data contoh persis seperti API sungguhan sehingga kedua tim bisa bekerja paralel.
+
+POSTMAN - ARTIKEL 10 - MONITORS TERJADWAL DAN EKSPOR DOKUMENTASI
+Agar tim segera mengetahui jika endpoint produksi tiba-tiba lambat atau mengembalikan error 500, gunakan fitur "Monitors" di sidebar kiri untuk menjadwalkan Collection Runner berjalan otomatis di cloud Postman setiap 5 menit, setiap jam, atau setiap hari, lengkap dengan notifikasi email/Slack bila ada tes yang gagal. Untuk membagikan panduan API kepada developer lain, klik ikon titik tiga di Collection -> "View documentation" lalu tekan "Publish" guna menghasilkan halaman web dokumentasi API interaktif yang memuat contoh request dalam berbagai bahasa pemrograman (cURL, Python, JavaScript).
+
+POSTMAN - ARTIKEL 11 - MENGGUNAKAN POSTMAN CONSOLE DAN IMPOR CURL
+Saat sebuah request gagal atau mengembalikan error yang membingungkan, buka "Postman Console" di pojok kiri bawah (pintasan Ctrl+Alt+C) untuk memeriksa seluruh detail mentah HTTP yang sebenarnya dikirim dan diterima, termasuk header tersembunyi, sertifikat SSL, dan log `console.log()` dari skrip. Selain membuat request dari nol, jika Anda menyalin perintah `curl` dari dokumentasi API di internet, cukup klik tombol "Import" di pojok kiri atas lalu tempelkan teks cURL tersebut; Postman otomatis mengubahnya menjadi request siap kirim lengkap dengan header dan body-nya.

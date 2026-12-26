@@ -1,0 +1,18 @@
+PANDUAN PENGGUNA APLIKASI GOOGLE CHROME
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GOOGLE CHROME - ARTIKEL 1 - MENGELOLA TAB TAB GROUPS DAN BOOKMARKS
+Google Chrome memungkinkan pengelompokan puluhan tab agar bilah atas tetap rapi menggunakan fitur "Tab Groups". Klik kanan pada salah satu tab lalu pilih "Add tab to new group", beri nama grup serta pilih warna penanda; klik nama grup untuk melipat atau membuka seluruh tab di dalamnya. Untuk menyimpan situs penting agar mudah dibuka kembali, tekan Ctrl+D (atau klik ikon bintang di bilah alamat) untuk menambahkan "Bookmark", dan tekan Ctrl+Shift+B untuk menampilkan atau menyembunyikan Bilah Bookmark di bawah kolom alamat.
+
+GOOGLE CHROME - ARTIKEL 2 - PROFIL PENGGUNA DAN SINKRONISASI AKUN
+Jika satu komputer dipakai bergantian atau ingin memisahkan akun kerja dan pribadi, klik ikon foto profil di pojok kanan atas Chrome lalu pilih "Add" untuk membuat "Chrome Profile" terpisah; setiap profil memiliki riwayat, bookmark, ekstensi, dan kata sandi sendiri. Aktifkan "Turn on sync" dengan masuk ke akun Google Anda agar seluruh bookmark, ekstensi, dan tab terbuka otomatis tersinkronisasi antara laptop, PC kantor, dan ponsel.
+
+GOOGLE CHROME - ARTIKEL 3 - EKSTENSI CHROME WEB STORE DAN MANAJER TUGAS
+Kemampuan Chrome dapat ditambah dengan memasang ekstensi dari Chrome Web Store (chromewebstore.google.com). Setelah memasang ekstensi (seperti pemblokir iklan, pengelola kata sandi, atau penerjemah), klik ikon potongan puzzle ("Extensions") di pojok kanan atas lalu tekan ikon pin agar ekstensi tampil permanen di bilah alat. Apabila ada tab yang terasa berat atau membuat kipas laptop berisik, tekan Shift+Esc untuk membuka "Chrome Task Manager" dan melihat tab atau ekstensi mana yang memakan RAM/CPU terbesar, lalu klik "End process".
+
+GOOGLE CHROME - ARTIKEL 4 - MODE INCOGNITO KEAMANAN DAN PASSWORD MANAGER
+Untuk menjelajah tanpa menyimpan riwayat kunjungan, cookie, dan data formulir ke perangkat lokal, tekan Ctrl+Shift+N (Windows) atau Cmd+Shift+N (Mac) untuk membuka jendela "Incognito". Di menu titik tiga pojok kanan atas -> "Settings" -> "Privacy and security", aktifkan "Safe Browsing" (pilih Enhanced protection untuk perlindungan phishing waktu nyata) serta kelola kata sandi tersimpan di "Google Password Manager" yang otomatis memeriksa apakah ada sandi Anda yang bocor.
+
+GOOGLE CHROME - ARTIKEL 5 - MEMORY SAVER READING LIST DAN PINTASAN KEYBOARD
+Untuk menghemat RAM pada laptop dengan puluhan tab terbuka, buka "Settings" -> "Performance" dan aktifkan "Memory Saver" agar tab yang lama tidak dibuka otomatis ditidurkan sementara hingga Anda mengekliknya kembali. Pintasan keyboard wajib Chrome meliputi Ctrl+T untuk tab baru, Ctrl+W untuk menutup tab, Ctrl+Shift+T untuk membuka kembali tab yang baru saja tidak sengaja ditutup, Ctrl+L untuk langsung menyorot bilah alamat URL, serta Ctrl+F untuk mencari kata di halaman aktif.

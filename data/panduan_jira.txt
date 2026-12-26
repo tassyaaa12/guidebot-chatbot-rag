@@ -1,0 +1,34 @@
+PANDUAN PENGGUNA APLIKASI JIRA
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+JIRA - ARTIKEL 1 - MEMAHAMI PROJECT ISSUE DAN WORKFLOW
+Atlassian Jira adalah platform manajemen proyek yang dirancang khusus untuk tim pengembangan perangkat lunak dan metode Agile. Pekerjaan di Jira dicatat sebagai "Issues" yang memiliki tipe berbeda seperti "Epic" (inisiatif besar), "Story" (fitur dari sudut pandang pengguna), "Task" (tugas teknis), dan "Bug" (laporan kesalahan program). Setiap issue bergerak melalui tahapan "Workflow" seperti "To Do", "In Progress", "In Review", dan "Done" sesuai alur kerja proyek yang telah dikonfigurasi.
+
+JIRA - ARTIKEL 2 - MEMBUAT DAN MENGELOLA ISSUE SERTA SUBTASK
+Untuk membuat item kerja baru, klik tombol biru "+ Create" di bilah navigasi atas. Pilih "Project" dan "Issue Type" yang sesuai, isi ringkasan ("Summary"), deskripsi detail, prioritas ("Priority"), penanggung jawab ("Assignee"), serta label atau "Story Points" untuk estimasi usaha. Di dalam detail issue, tim dapat memecah pekerjaan menjadi beberapa "Child issues" (Subtasks), melampirkan tangkapan layar, menghubungkan issue terkait ("Link issue"), dan berdiskusi melalui kolom komentar dengan fitur @mention.
+
+JIRA - ARTIKEL 3 - SCRUM BOARD BACKLOG DAN SPRINT PLANNING
+Proyek bertipe Scrum di Jira memiliki dua area utama, yaitu "Backlog" dan "Active sprints". Di halaman "Backlog", Product Owner menyusun daftar seluruh Story dan Task berdasarkan prioritas, lalu menekan tombol "Create sprint" dan menyeret issue ke dalam sprint tersebut. Setelah estimasi Story Points dan durasi sprint (misalnya 2 minggu) ditetapkan, klik "Start sprint". Selama sprint berjalan, tim memantau progres harian di "Active sprints" board dengan menggeser kartu issue antar kolom status hingga menekan "Complete sprint" di akhir periode.
+
+JIRA - ARTIKEL 4 - KANBAN BOARD DAN WIP LIMITS
+Berbeda dengan Scrum yang berjalan dalam siklus sprint tetap, proyek "Kanban" di Jira berfokus pada aliran kerja berkelanjutan tanpa batas waktu sprint. Kartu issue langsung masuk ke kolom "To Do" atau "Backlog" di papan Kanban dan bergerak terus ke kanan hingga "Done". Untuk mencegah penumpukan pekerjaan setengah jadi, admin proyek dapat mengatur "WIP Limits" (Work in Progress Limits) pada menu pengaturan kolom board; bila jumlah kartu di kolom "In Progress" melebihi batas maksimal, kolom tersebut otomatis disorot merah sebagai peringatan bagi tim.
+
+JIRA - ARTIKEL 5 - PENCARIAN ISSUE DENGAN JQL DAN FILTERS
+Selain pencarian cepat di bilah atas, Jira menyediakan bahasa kueri khusus bernama JQL (Jira Query Language) di menu "Filters" lalu "Advanced issue search" untuk menyaring ribuan issue secara presisi. Contoh kueri JQL antara lain `project = APP AND status = "In Progress" AND assignee = currentUser()` untuk melihat semua tugas yang sedang Anda kerjakan, atau `issuetype = Bug AND priority = High ORDER BY created DESC`. Hasil pencarian JQL dapat disimpan sebagai "Filter" dan dipakai sebagai sumber data dasbor maupun papan proyek.
+
+JIRA - ARTIKEL 6 - AUTOMATION FOR JIRA DAN INTEGRASI REPOSITORI
+Fitur "Automation" di menu "Project settings" memungkinkan tim membuat aturan tanpa kode menggunakan pola Trigger, Condition, dan Action; misalnya ketika seluruh subtask selesai, otomatis ubah status parent issue menjadi "Done" dan kirim notifikasi ke Slack. Jira juga terintegrasi erat dengan GitHub, Bitbucket, dan GitLab sehingga developer cukup mencantumkan kunci issue (misalnya APP-123) pada nama branch atau pesan commit agar status pull request dan deployment tampil langsung di panel Development pada detail issue Jira.
+
+
+JIRA - ARTIKEL 7 - MEMBUAT DASHBOARD DAN GADGET LAPORAN PROYEK
+Menu "Dashboards" di bilah navigasi atas Jira memungkinkan tim dan manajer memantau progres proyek secara visual dalam satu layar. Klik "Create dashboard", beri nama serta atur hak aksesnya, lalu klik "Add gadget" untuk menambahkan berbagai widget laporan seperti "Pie Chart" (distribusi issue per status atau assignee), "Assigned to Me", "Filter Results", dan "Sprint Health Gadget". Setiap gadget dapat dihubungkan ke Project atau Saved Filter JQL tertentu dan diperbarui otomatis secara real-time.
+
+JIRA - ARTIKEL 8 - ROADMAPS DAN TIMELINE UNTUK PERENCANAAN EPIC
+Setiap proyek Jira memiliki tampilan "Timeline" (sebelumnya Roadmap) di sidebar kiri proyek untuk merencanakan jadwal jangka panjang pada level Epic dan Story. Manajer produk dapat menarik batang durasi Epic di atas garis waktu bulanan atau kuartalan, melihat progres penyelesaian anak issue di dalamnya lewat bilah kemajuan, serta menambahkan garis ketergantungan ("Dependencies") antar-Epic agar potensi keterlambatan jadwal rilis terlihat sejak dini.
+
+JIRA - ARTIKEL 9 - VERSIONS RELEASES DAN PENGELOLAAN BUG
+Untuk proyek pengembangan aplikasi yang memiliki rilis berkala, aktifkan fitur "Releases" di Project settings agar tim dapat membuat versi rilis (misalnya `v2.1.0`) lengkap dengan tanggal target. Setiap Bug atau Story yang dikerjakan diisi kolom "Fix versions" dengan versi rilis tersebut. Di halaman Releases, tim dapat melihat berapa banyak issue yang sudah selesai vs masih berjalan sebelum menekan tombol "Release" untuk menutup versi dan menghasilkan catatan rilis otomatis.
+
+JIRA - ARTIKEL 10 - BULK CHANGE DAN PINTASAN KEYBOARD JIRA
+Ketika perlu memindahkan status, mengubah label, atau menugaskan ulang puluhan issue sekaligus, buka hasil pencarian di "Advanced issue search", klik ikon titik tiga di pojok kanan atas -> "Bulk change all issues", centang issue target, lalu pilih operasi seperti "Edit Issues", "Transition Issues", atau "Move Issues". Untuk bekerja lebih cepat di papan Jira, tekan huruf C untuk membuat issue baru dari halaman mana saja, tombol `/` untuk melompat ke kotak pencarian, huruf M untuk langsung menugaskan issue terbuka ke diri sendiri, dan tanda tanya (?) untuk melihat seluruh pintasan keyboard Jira.

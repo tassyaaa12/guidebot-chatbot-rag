@@ -1,0 +1,28 @@
+PANDUAN PENGGUNA APLIKASI AWS
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+AWS - ARTIKEL 1 - KEAMANAN IAM USERS ROLES DAN MFA
+Amazon Web Services (AWS) mengamankan seluruh akses sumber daya cloud melalui layanan "IAM" (Identity and Access Management). Praktik terbaik keamanan mewajibkan tidak memakai akun "Root user" untuk pekerjaan sehari-hari: aktifkan MFA (Multi-Factor Authentication) pada akun root, lalu buat pengguna IAM individual atau gunakan "IAM Identity Center" dengan hak akses minimal ("Least privilege"). Untuk izin antar layanan AWS (misalnya server EC2 membaca berkas di S3), gunakan "IAM Roles" alih-alih menyimpan Access Key dan Secret Key secara permanen di dalam kode.
+
+AWS - ARTIKEL 2 - PENYIMPANAN OBJEK AMAZON S3 DAN BUCKET POLICY
+Amazon S3 (Simple Storage Service) adalah penyimpanan objek berskala tak terbatas untuk menyimpan gambar, video, cadangan database, dan situs web statis. Data disimpan sebagai objek di dalam wadah bernama "Bucket" yang namanya harus unik secara global di seluruh AWS. Di konsol S3, pengguna dapat mengaktifkan "Versioning" untuk mencegah terhapusnya file akibat tertimpa, mengatur "Lifecycle rules" untuk memindahkan arsip lama ke kelas penyimpanan murah seperti S3 Glacier, serta menjaga pengaturan "Block all public access" tetap aktif kecuali bucket memang khusus untuk aset publik.
+
+AWS - ARTIKEL 3 - SERVER VIRTUAL EC2 SECURITY GROUPS DAN KEY PAIRS
+Amazon EC2 (Elastic Compute Cloud) menyediakan server virtual (Instances) di cloud dengan berbagai pilihan sistem operasi (Ubuntu, Amazon Linux, Windows) dan tipe CPU/RAM. Saat meluncurkan instance di konsol EC2, buat atau pilih "Key Pair" (`.pem` / `.ppk`) untuk login aman via SSH, lalu konfigurasi "Security Group" yang bertindak sebagai firewall virtual untuk membuka hanya port yang dibutuhkan (misalnya port 22 untuk SSH dari IP Anda, serta port 80 dan 443 untuk lalu lintas web publik).
+
+AWS - ARTIKEL 4 - SERVERLESS AWS LAMBDA DAN DATABASE TERKELOLA RDS
+Untuk menjalankan kode backend (Python, Node.js, Go) tanpa mengelola server sama sekali dan hanya membayar saat kode dieksekusi, gunakan "AWS Lambda" yang dipicu oleh API Gateway, unggahan S3, atau jadwal EventBridge. Sementara untuk basis data relasional (PostgreSQL, MySQL, MariaDB), gunakan "Amazon RDS" (Relational Database Service) yang otomatis menangani patching sistem operasi, pencadangan harian (Automated Backups), serta replikasi Multi-AZ agar database tetap aktif jika satu pusat data mengalami gangguan.
+
+AWS - ARTIKEL 5 - PEMANTAUAN BILLING BUDGETS DAN CLOUDWATCH
+Agar biaya cloud tidak membengkak di luar perkiraan, buka menu "Billing and Cost Management" -> "Budgets" untuk membuat anggaran bulanan (AWS Budgets) yang otomatis mengirim peringatan email saat pemakaian mencapai 80% atau melebihi batas gratis (Free Tier). Untuk memantau kesehatan aplikasi, metrik penggunaan CPU, serta membaca log eksekusi Lambda dan EC2 secara terpusat, gunakan layanan "Amazon CloudWatch" untuk membuat dasbor metrik dan alarm otomatis.
+
+
+AWS - ARTIKEL 6 - JARINGAN PRIVAT VPC SUBNETS DAN NAT GATEWAY
+Amazon VPC (Virtual Private Cloud) adalah jaringan virtual terisolasi tempat seluruh sumber daya AWS seperti EC2 dan RDS dijalankan. Di dalam VPC, administrator membagi rentang IP menjadi "Public Subnets" (memiliki rute ke Internet Gateway untuk web server atau Load Balancer publik) dan "Private Subnets" (tidak memiliki IP publik sehingga database RDS dan server backend terlindung dari akses langsung internet). Bila server di Private Subnet perlu mengunduh pembaruan keamanan atau memanggil API luar, lalu lintas keluarnya diarahkan melalui "NAT Gateway" di Public Subnet.
+
+AWS - ARTIKEL 7 - ELASTIC LOAD BALANCING DAN AUTO SCALING GROUP
+Untuk membangun aplikasi dengan ketersediaan tinggi (High Availability) yang tidak tumbang saat satu server rusak atau trafik melonjak tajam, tempatkan beberapa instans EC2 di beberapa Availability Zone berbeda di belakang "Application Load Balancer" (ALB) yang otomatis membagi trafik HTTPS masuk. Hubungkan ALB ke "Auto Scaling Group" (ASG) dengan aturan otomatis menambah jumlah server EC2 baru ketika rata-rata penggunaan CPU melebihi 70%, dan menguranginya kembali saat malam hari ketika trafik sepi untuk menghemat biaya.
+
+AWS - ARTIKEL 8 - DISTRIBUSI KONTEN GLOBAL CLOUDFRONT DAN ROUTE 53
+"Amazon Route 53" adalah layanan DNS awan dengan ketersediaan 100% SLA untuk mengelola domain, record DNS, serta health check failover otomatis antar region. Di depannya, pasang "Amazon CloudFront" sebagai CDN global yang menyimpan cache berkas statis dari S3 maupun halaman dinamis dari ALB di ratusan Edge Locations terdekat dari pengguna, lengkap dengan sertifikat SSL gratis dari "AWS Certificate Manager" (ACM) dan proteksi firewall aplikasi web dari "AWS WAF".

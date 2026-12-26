@@ -1,0 +1,34 @@
+PANDUAN PENGGUNA APLIKASI JUPYTER
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+JUPYTER - ARTIKEL 1 - MEMBUAT NOTEBOOK DAN MEMAHAMI SEL CODE MARKDOWN
+Jupyter Notebook dan JupyterLab adalah lingkungan komputasi interaktif berbasis browser yang sangat populer untuk analisis data, machine learning, dan riset Python. Setelah menjalankan `jupyter lab` atau `jupyter notebook` di terminal, klik ikon "+" atau "New" -> "Python 3 (ipykernel)" untuk membuat berkas `.ipynb` baru. Setiap dokumen terdiri dari blok-blok bernama "Cells". Terdapat dua jenis sel utama: "Code cell" untuk menulis dan mengeksekusi kode Python (menampilkan output teks, tabel Pandas, maupun grafik Matplotlib tepat di bawah sel), dan "Markdown cell" untuk menulis dokumentasi narasi, rumus matematika LaTeX, serta gambar.
+
+JUPYTER - ARTIKEL 2 - MODE COMMAND VS EDIT DAN PINTASAN KEYBOARD
+Efisiensi kerja di Jupyter bergantung pada dua mode sel: "Edit Mode" (bingkai sel hijau/aktif, tekan Enter untuk mulai mengetik di dalam sel) dan "Command Mode" (tekan Esc untuk keluar dari ketikan dan mengelola struktur sel). Pada Command Mode, tekan huruf A untuk menyisipkan sel baru di atas ("Above"), huruf B untuk menyisipkan sel di bawah ("Below"), tekan DD (huruf D dua kali) untuk menghapus sel, huruf M untuk mengubah sel menjadi Markdown, dan huruf Y untuk mengubah kembali menjadi Code. Untuk mengeksekusi sel aktif, tekan Shift+Enter (jalankan dan pindah ke sel bawah) atau Ctrl+Enter (jalankan dan tetap di sel yang sama).
+
+JUPYTER - ARTIKEL 3 - MENGELOLA KERNEL RESTART DAN INTERRUPT
+Di balik layar browser, kode Python dijalankan oleh proses latar belakang bernama "Kernel" yang menyimpan seluruh variabel, fungsi, dan pustaka di memori RAM. Apabila sebuah sel terjebak dalam perulangan tanpa henti (ditandai tanda bintang `[*]` di sebelah kiri sel), klik tombol kotak "Interrupt the kernel" (atau tekan I dua kali di Command Mode) untuk menghentikan eksekusi tanpa menghapus variabel yang sudah ada. Jika urutan eksekusi sel menjadi kacau atau memori penuh, buka menu "Kernel" -> "Restart Kernel and Run All Cells" untuk memulai ulang dari awal secara bersih dan memastikan seluruh kode berjalan berurutan dari atas ke bawah.
+
+JUPYTER - ARTIKEL 4 - PERINTAH MAGIC COMMANDS DAN SHELL COMMANDS
+Jupyter menyediakan "Magic Commands" diawali tanda persen `%` (untuk satu baris) atau `%%` (untuk seluruh isi sel) guna mempermudah pekerjaan teknis. Contohnya, `%timeit` mengukur kecepatan eksekusi rata-rata suatu ekspresi kode, `%%time` mengukur total waktu eksekusi satu sel penuh, `%matplotlib inline` memastikan grafik tampil langsung di notebook, dan `%load` memuat isi berkas skrip eksternal ke dalam sel. Selain itu, awali perintah dengan tanda seru `!` (misalnya `!pip install pandas` atau `!ls`) untuk menjalankan perintah terminal/shell langsung dari dalam sel kode.
+
+JUPYTER - ARTIKEL 5 - EKSPOR NOTEBOOK KE HTML PDF DAN PYTHON SCRIPT
+Hasil analisis di Jupyter Notebook mudah dibagikan kepada rekan non-teknis maupun dikonversi menjadi skrip produksi melalui menu "File" -> "Save and Export Notebook As..." (atau perintah CLI `jupyter nbconvert`). Pengguna dapat mengekspor ke format HTML untuk halaman web interaktif lengkap dengan grafik, PDF (memerlukan LaTeX atau WebPDF) untuk laporan formal, Slides (Reveal.js) untuk presentasi langsung dari sel notebook, serta "Executable Script" (`.py`) untuk mengekstrak seluruh sel kode Python menjadi skrip standar.
+
+
+JUPYTER - ARTIKEL 6 - MEMFILTER DATAFRAME DAN WIDGETS INTERAKTIF
+Saat bekerja dengan pustaka Pandas di Jupyter Notebook atau JupyterLab, cukup tuliskan nama variabel DataFrame di baris terakhir sel kode (misalnya `df.head(10)`) tanpa `print()` agar Jupyter merendernya sebagai tabel HTML yang rapi dan mudah dibaca. Untuk membuat eksplorasi data lebih interaktif tanpa mengubah angka di kode berulang kali, pasang pustaka `ipywidgets` lalu gunakan dekorator `@interact` di atas fungsi Python guna memunculkan slider angka, kotak centang, atau dropdown secara otomatis tepat di bawah sel kode untuk memperbarui grafik secara real-time.
+
+JUPYTER - ARTIKEL 7 - MENGELOLA ENVIRONMENT VIRTUAL DENGAN IPYKERNEL
+Ketika mengerjakan beberapa proyek Python dengan versi pustaka berbeda, penting untuk menghubungkan virtual environment proyek (`.venv` atau Conda) ke Jupyter sebagai Kernel terpisah. Aktifkan virtual environment Anda di terminal, jalankan `pip install ipykernel`, lalu daftarkan dengan perintah `python -m ipykernel install --user --name=proyek-ai --display-name "Python (Proyek AI)"`. Saat membuka JupyterLab atau Notebook berikutnya, klik pemilih kernel di pojok kanan atas dan pilih `"Python (Proyek AI)"` agar notebook memakai paket tepat dari environment proyek tersebut.
+
+JUPYTER - ARTIKEL 8 - FITUR JUPYTERLAB TABS TERMINAL DAN TABLE OF CONTENTS
+Dibandingkan tampilan Notebook klasik satu tab, antarmuka "JupyterLab" menyediakan ruang kerja modular dengan bilah tab di atas dan panel kiri terpadu. Pengguna dapat membuka File Browser, melihat daftar judul bab otomatis di panel "Table of Contents" (ikon daftar di bilah kiri) untuk melompat cepat di notebook panjang, menyeret tab sel notebook ke samping untuk membagi layar (Split View), serta membuka Terminal sistem, penampil CSV, dan editor teks Markdown di dalam satu jendela browser yang sama.
+
+JUPYTER - ARTIKEL 9 - DEBUGGING KODE DENGAN PDB DAN VARIABLE INSPECTOR
+Apabila kode Python di dalam sel memunculkan traceback error yang panjang, ketik perintah magic `%debug` pada sel baru tepat di bawahnya lalu jalankan untuk langsung masuk ke debugger interaktif (`ipdb`) pada titik terjadinya error dan memeriksa isi variabel lokal saat itu. Di JupyterLab, pengguna juga dapat mengeklik ikon serangga ("Enable Debugger") di pojok kanan atas notebook untuk memasang titik henti (breakpoint) merah di samping nomor baris sel dan memantau panel "Variables" secara visual layaknya IDE profesional.
+
+JUPYTER - ARTIKEL 10 - MENULIS RUMUS LATEX DAN DOKUMENTASI MARKDOWN
+Sel Markdown di Jupyter mendukung sintaks Markdown standar (heading `#`, tebal `**`, tabel, tautan, gambar) sekaligus perenderan persamaan matematika LaTeX menggunakan MathJax. Gunakan tanda dolar tunggal `$E = mc^2$` untuk rumus di dalam baris teks, dan tanda dolar ganda `$$ \sum_{i=1}^{n} x_i $$` pada baris tersendiri untuk persamaan blok terpusat. Menjelaskan langkah analisis data menggunakan Markdown dan LaTeX di antara sel kode menjadikan notebook sebagai laporan riset yang mudah dipahami pembaca teknis maupun non-teknis.

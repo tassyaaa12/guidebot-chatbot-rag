@@ -1,0 +1,28 @@
+PANDUAN PENGGUNA APLIKASI LOOKER STUDIO
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+LOOKER STUDIO - ARTIKEL 1 - MEMBUAT LAPORAN BARU DAN MENGHUBUNGKAN DATA
+Google Looker Studio (sebelumnya Google Data Studio) di lookerstudio.google.com adalah alat gratis untuk mengubah data mentah menjadi dasbor laporan visual yang interaktif. Klik tombol "+ Create" -> "Report" untuk membuka kanvas laporan baru, lalu pilih sumber data melalui "Connectors" - seperti Google Sheets, Google Analytics 4, Google Ads, BigQuery, MySQL, atau unggah berkas CSV langsung. Setelah sumber data ditambahkan, seluruh kolom ("Dimensions" berwarna hijau dan "Metrics" berwarna biru) muncul di panel sebelah kanan dan siap diseret ke kanvas.
+
+LOOKER STUDIO - ARTIKEL 2 - MENAMBAH GRAFIK SCOREBOARD DAN TABEL
+Klik menu "Add a chart" di bilah atas untuk menyisipkan berbagai jenis visualisasi data ke halaman laporan, mulai dari "Scorecard" (kartu angka metrik tunggal seperti Total Penjualan), "Time series" (grafik tren harian/bulanan), "Bar chart", "Pie/Donut chart", "Geo chart" (peta wilayah), hingga "Pivot table". Saat memilih grafik, gunakan tab "Setup" di panel kanan untuk mengatur Dimension (kategori) dan Metric (angka terukur), lalu gunakan tab "Style" untuk menyesuaikan warna batang, label angka, huruf, dan latar belakang kartu.
+
+LOOKER STUDIO - ARTIKEL 3 - FILTER INTERAKTIF DATE RANGE DAN DATA CONTROL
+Keunggulan dasbor Looker Studio dibanding tangkapan layar Excel adalah interaktivitasnya bagi pembaca. Klik "Add a control" di bilah atas untuk menambahkan "Date range control" (pemilih rentang tanggal dinamis), "Drop-down list" atau "Fixed-size list" (filter berdasarkan wilayah, kategori produk, atau nama cabang), serta "Input box" untuk pencarian teks. Setiap kali pembaca laporan mengubah filter atau tanggal tersebut, seluruh grafik dan angka di halaman laporan otomatis diperbarui secara real-time.
+
+LOOKER STUDIO - ARTIKEL 4 - TEMA HALAMAN BERBAGI DAN EKSPOR PDF TERJADWAL
+Laporan multi-halaman dapat ditambah lewat menu "Page" -> "New page" lengkap dengan navigasi samping atau atas, serta diberi tema warna seragam lewat tombol "Theme and layout". Klik tombol "Share" di pojok kanan atas untuk mengundang rekan tim dengan izin "Can view" atau "Can edit", atau klik panah dropdown di sebelah Share -> "Schedule delivery" untuk mengirimkan salinan PDF laporan otomatis ke email manajemen setiap hari Senin pagi atau setiap awal bulan.
+
+
+LOOKER STUDIO - ARTIKEL 5 - CALCULATED FIELDS UNTUK METRIK KUSTOM
+Sering kali sumber data mentah di Google Sheets atau BigQuery belum memiliki metrik turunan yang dibutuhkan di dasbor, seperti Margin Keuntungan atau Conversion Rate. Di Looker Studio, klik "Add a field" pada panel Data di kanan (atau langsung di tab Setup grafik) untuk membuat "Calculated Field" menggunakan rumus seperti `(Pendapatan - Biaya) / Pendapatan`, fungsi logika `CASE WHEN Negara = "Indonesia" THEN "Lokal" ELSE "Ekspor" END`, maupun fungsi tanggal dan teks untuk membersihkan data langsung di lapisan laporan tanpa mengubah tabel sumber.
+
+LOOKER STUDIO - ARTIKEL 6 - BLENDING DATA MENGGABUNGKAN BANYAK SUMBER
+Fitur "Data Blending" memungkinkan pengguna menggabungkan hingga lima sumber data berbeda ke dalam satu grafik atau tabel tunggal di Looker Studio - misalnya menggabungkan data biaya iklan dari Google Ads dengan data pendapatan penjualan aktual dari Google Sheets atau BigQuery. Klik menu "Resource" -> "Manage blends" -> "Add a blend" (atau pilih dua grafik lalu klik kanan -> "Blend data"), pilih tabel-tabel sumbernya, lalu tentukan kunci penggabungan ("Join keys") seperti kolom `Tanggal` atau `ID Kampanye` beserta jenis Join (Left outer, Inner, dsb.).
+
+LOOKER STUDIO - ARTIKEL 7 - PARAMETER DINAMIS DAN DRILL DOWN GRAFIK
+Agar pembaca dasbor dapat melakukan simulasi "what-if" (misalnya mencoba skenario target pertumbuhan 10% vs 20%), buatlah "Parameters" di panel sumber data lalu hubungkan ke Calculated Field dan kontrol input di kanvas. Selain itu, pada grafik batang atau peta wilayah, aktifkan sakelar "Drill down" di panel Setup (misalnya level Negara -> Provinsi -> Kota) sehingga pembaca dapat mengeklik kanan atau panah atas/bawah di header grafik untuk menelusuri data dari ringkasan makro ke rincian mikro.
+
+LOOKER STUDIO - ARTIKEL 8 - TEMPLATE GALERI DAN EMBED DASBOR KE WEB
+Looker Studio menyediakan "Report gallery" di halaman beranda dengan puluhan templat dasbor gratis untuk Google Analytics, Google Ads, Search Console, dan YouTube yang dapat langsung disalin lewat tombol "Use my own data". Setelah dasbor selesai dirancang, buka menu "File" -> "Embed report" untuk mengaktifkan penyematan dan menyalin kode HTML `<iframe>` agar dasbor laporan interaktif dapat ditampilkan langsung di dalam halaman Notion, Google Sites, atau portal intranet perusahaan.

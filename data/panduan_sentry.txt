@@ -1,0 +1,18 @@
+PANDUAN PENGGUNA APLIKASI SENTRY
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+SENTRY - ARTIKEL 1 - PEMANTAUAN ERROR REAL TIME DAN PEMASANGAN SDK
+Sentry (sentry.io) adalah platform pemantauan error dan performa aplikasi secara real-time untuk developer web, mobile, dan backend (mendukung Python, JavaScript/React, Next.js, Go, Flutter, Java, dan lainnya). Setelah membuat proyek di dasbor Sentry dan menyalin kunci "DSN", pasang SDK resmi (misalnya `pip install sentry-sdk` atau `npm install @sentry/nextjs`) lalu inisialisasi di titik masuk aplikasi. Begitu aplikasi mengalami crash atau pengecualian yang tidak tertangani di produksi, Sentry langsung menangkapnya beserta stack trace lengkap dan mengirim notifikasi ke Slack atau email.
+
+SENTRY - ARTIKEL 2 - MEMBACA ISSUE STACK TRACE BREADCRUMBS DAN TAGS
+Pada menu "Issues", error yang sama otomatis dikelompokkan menjadi satu Issue agar kotak masuk tidak penuh oleh ribuan duplikat. Mengeklik sebuah Issue menampilkan baris kode tepat tempat error terjadi ("Stack Trace"), informasi perangkat/browser/OS pengguna ("Tags"), serta bagian paling membantu bernama "Breadcrumbs" - jejak kronologis aktivitas tepat sebelum crash terjadi (seperti klik tombol pengguna, panggilan API HTTP, kueri database, dan log konsol) sehingga developer tidak perlu menebak langkah reproduksi bug.
+
+SENTRY - ARTIKEL 3 - SOURCE MAPS RELEASES DAN SUSPECT COMMITS
+Untuk aplikasi frontend JavaScript/TypeScript yang kode produksinya di-minify menjadi satu baris sulit dibaca, unggah "Source Maps" saat proses build (misalnya lewat plugin Vite/Webpack atau `sentry-cli`) dan hubungkan dengan "Releases" versi aplikasi Anda agar Stack Trace di Sentry kembali menampilkan kode sumber asli yang terbaca jelas. Jika repositori GitHub atau GitLab Anda dihubungkan ke Sentry, fitur "Suspect Commits" otomatis menyoroti commit dan developer mana yang kemungkinan besar memperkenalkan error tersebut.
+
+SENTRY - ARTIKEL 4 - PERFORMANCE MONITORING TRACES DAN WEB VITALS
+Selain melacak crash, Sentry menyediakan menu "Performance" (Tracing) dengan mengatur `tracesSampleRate` di inisialisasi SDK untuk memantau kelambatan aplikasi secara menyeluruh. Developer dapat melihat metrik Core Web Vitals di halaman frontend, serta membuka grafik air terjun ("Transaction Trace") untuk melihat persis berapa milidetik yang dihabiskan pada tiap permintaan API, pemanggilan microservice eksternal, maupun kueri SQL lambat (N+1 queries) di backend.
+
+SENTRY - ARTIKEL 5 - SESSION REPLAY ALERT RULES DAN INTEGRASI ISSUE TRACKER
+Fitur "Session Replay" (untuk aplikasi web) merekam ulang sesi DOM browser pengguna tepat sebelum dan saat error terjadi sehingga developer dapat memutar ulang seperti video apa yang dilihat dan diklik pengguna saat tombol rusak. Di menu "Alerts", tim dapat membuat aturan peringatan cerdas seperti "Kirim pesan ke Slack jika error baru muncul atau jumlahnya melebihi 50 kali dalam 10 menit", serta menautkan Issue Sentry langsung ke tiket Jira, Linear, atau GitHub Issues hanya dengan satu klik.

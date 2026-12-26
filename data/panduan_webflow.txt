@@ -1,0 +1,18 @@
+PANDUAN PENGGUNA APLIKASI WEBFLOW
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+WEBFLOW - ARTIKEL 1 - MEMAHAMI DESIGNER CANVAS BOX MODEL DAN NAVIGATOR
+Webflow adalah platform perancangan dan hosting situs web visual tanpa koding yang menghasilkan kode HTML, CSS, dan JavaScript bersih standar produksi. Di dalam antarmuka "Webflow Designer", panel kiri atas menyediakan "Add Elements" (pintasan A) untuk menyeret elemen struktur seperti Section, Container, Div Block, Flexbox, Grid, Heading, Paragraph, Image, dan Button ke kanvas tengah. Panel "Navigator" (Z) menampilkan pohon hierarki seluruh elemen HTML secara berurutan sehingga mudah menata elemen bersarang, sementara panel kanan "Style" mengatur CSS secara visual (Layout, Spacing margin/padding, Size, Typography, Backgrounds, dan Borders).
+
+WEBFLOW - ARTIKEL 2 - MEMBUAT CLASSES RESPONSIVE DESIGN DAN COMPONENTS
+Setiap elemen yang diberi gaya di panel kanan otomatis membuat atau memakai "Class" CSS sehingga perubahan gaya pada satu tombol otomatis berlaku ke seluruh tombol lain yang memakai Class yang sama; gunakan "Combo Class" untuk variasi kecil seperti warna tombol sekunder. Di bilah paling atas kanvas terdapat ikon empat ukuran layar ("Breakpoints"): Desktop, Tablet, Mobile Landscape, dan Mobile Portrait - perubahan gaya yang dibuat di Desktop mengalir turun (cascade) ke layar lebih kecil dan dapat disesuaikan khusus per ukuran layar. Elemen berulang seperti Navbar dan Footer sebaiknya dijadikan "Component" agar seragam di semua halaman.
+
+WEBFLOW - ARTIKEL 3 - WEBFLOW CMS COLLECTIONS DAN HALAMAN DINAMIS
+Untuk situs blog, portofolio, atau direktori produk yang memiliki puluhan hingga ribuan item berformat sama, buka panel "CMS" di sidebar kiri lalu klik "Create New Collection". Tentukan struktur kolom ("Fields") seperti Name, Slug, Rich Text, Main Image, Date, dan Reference ke koleksi lain, lalu isi item datanya. Webflow otomatis membuatkan satu halaman templat ("Collection Page") tempat Anda cukup mendesain tata letak satu kali dan menghubungkan tiap elemen teks/gambar ke field CMS; setiap item baru otomatis terbit sebagai halaman web lengkap.
+
+WEBFLOW - ARTIKEL 4 - INTERACTIONS ANIMATIONS DAN FORMULIR
+Menu "Interactions" (ikon petir di pojok kanan atas panel Style) memungkinkan pembuatan animasi web kompleks tanpa JavaScript manual - mulai dari efek hover tombol, menu buka-tutup, hingga animasi parallax yang bergerak mengikuti posisi gulir halaman ("While page is scrolling"). Untuk mengumpulkan data pengunjung, seret elemen "Form Block" ke halaman; setiap formulir yang dikirim otomatis tersimpan di menu "Project Settings" -> "Forms" dan dikirimkan ke email admin atau diteruskan ke Zapier/Make/HubSpot.
+
+WEBFLOW - ARTIKEL 5 - SEO SETTINGS DOMAIN KUSTOM DAN PUBLISH SITUS
+Sebelum menayangkan situs, buka panel "Pages" (P) -> klik ikon roda gigi di samping tiap halaman untuk mengisi "Title Tag", "Meta Description", serta gambar pratinjau media sosial "Open Graph Settings". Untuk memakai domain sendiri, buka "Site Settings" -> "Publishing" -> "Custom Domains" setelah memilih paket Site Plan berbayar, lalu arahkan record DNS `A` dan `CNAME` sesuai instruksi Webflow. Terakhir, klik tombol biru "Publish" di pojok kanan atas Designer untuk menerbitkan situs ke domain `.webflow.io` sementara maupun ke domain produksi Anda.

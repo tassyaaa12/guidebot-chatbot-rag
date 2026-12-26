@@ -1,0 +1,28 @@
+PANDUAN PENGGUNA APLIKASI CONFLUENCE
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+CONFLUENCE - ARTIKEL 1 - MEMAHAMI SPACES PAGES DAN POHON HALAMAN
+Atlassian Confluence adalah ruang kerja pengetahuan tim (Knowledge Management & Wiki) untuk mendokumentasikan SOP, spesifikasi produk, dan notulensi rapat. Organisasi dibagi menjadi beberapa "Spaces" (misalnya ruang Engineering, HR, atau Pemasaran), dan di dalam setiap Space terdapat pohon halaman bertingkat ("Pages") di sidebar kiri. Klik tombol biru "Create" di bilah atas atau tanda "+" di samping menu Pages untuk membuat halaman baru, menentukan judul, menulis isi dokumen, lalu menekan tombol "Publish" (atau "Update") agar halaman dapat dibaca tim.
+
+CONFLUENCE - ARTIKEL 2 - MENGGUNAKAN TEMPLATES DAN MACROS INTERAKTIF
+Agar dokumentasi tim seragam, buka panel "Templates" di sisi kanan saat membuat halaman baru untuk memilih puluhan templat resmi seperti "Product Requirements", "Meeting Notes", "Retrospective", atau "Decision Log". Di dalam editor, ketik garis miring (`/`) untuk menyisipkan blok dan "Macros" interaktif seperti `/table` untuk tabel, `/info` atau `/warning` untuk kotak panel info, `/toc` untuk daftar isi otomatis, `/status` untuk label warna status, serta `/jira` untuk menampilkan daftar issue Jira secara langsung dan real-time di dalam halaman Confluence.
+
+CONFLUENCE - ARTIKEL 3 - KOLABORASI INLINE COMMENTS DAN CONFLUENCE WHITEBOARDS
+Confluence mendukung penyuntingan kolaboratif real-time oleh banyak penulis sekaligus. Untuk memberi masukan spesifik tanpa mengubah teks utama, sorot kalimat mana saja di halaman yang sudah diterbitkan lalu klik ikon komentar ("Add inline comment") guna membuka diskusi berutas di panel kanan lengkap dengan `@mention`. Selain halaman teks, Confluence menyediakan fitur "Whiteboards" di sidebar Space (tombol "+" -> "Whiteboard") untuk curah pendapat visual dengan sticky notes yang dapat langsung diubah menjadi halaman Confluence atau issue Jira.
+
+CONFLUENCE - ARTIKEL 4 - IZIN HALAMAN PAGE RESTRICTIONS DAN RIWAYAT VERSI
+Secara bawaan, halaman mengikuti izin Space tempatnya berada, tetapi penulis dapat membatasi halaman rahasia dengan mengeklik ikon gembok di pojok kanan atas editor/halaman ("Page restrictions") untuk memilih "Only specific people can view or edit". Setiap kali halaman diperbarui, Confluence menyimpan riwayatnya di menu titik tiga -> "Page history" sehingga pengguna dapat membandingkan perubahan antar versi ("Compare selected versions") dan memulihkan versi sebelumnya kapan saja. Halaman juga dapat diekspor sebagai PDF atau Word melalui menu titik tiga -> "Export".
+
+
+CONFLUENCE - ARTIKEL 5 - CONFLUENCE DATABASES UNTUK DATA TERSTRUKTUR
+Selain halaman teks dokumen biasa, Confluence modern menyediakan fitur "Databases" (klik "+" di samping Content pada sidebar Space -> "Database") untuk menyimpan daftar terstruktur seperti inventaris aset, daftar proyek tim, atau direktori kontak dalam bentuk tabel relasional. Setiap kolom memiliki tipe data seperti Text, Select tag, Date, User mention, serta tautan langsung ke halaman Confluence atau tiket Jira yang otomatis menampilkan judul dan status terkininya.
+
+CONFLUENCE - ARTIKEL 6 - ANALYTICS HALAMAN DAN VERIFIED PAGES
+Untuk mengetahui apakah dokumentasi SOP atau panduan onboarding benar-benar dibaca oleh tim, pemilik halaman pada paket Premium/Enterprise dapat mengeklik tab "Analytics" di bagian atas halaman guna melihat grafik jumlah tayangan, daftar pembaca unik, dan rata-rata waktu baca. Selain itu, admin Space dapat menandai dokumen resmi yang masih akurat menggunakan status "Verified" (ikon centang biru) lengkap dengan pengingat tinjauan ulang berkala agar wiki perusahaan tidak penuh oleh informasi usang.
+
+CONFLUENCE - ARTIKEL 7 - TUGAS ACTION ITEMS DAN LABELS HALAMAN
+Saat menulis notulensi rapat di Confluence, ketik `[]` (kurung siku) atau `/action` untuk membuat kotak centang tugas ("Action item"), lalu ketik `@nama` dan `//tanggal` di baris yang sama untuk menugaskan tindak lanjut ke rekan tim beserta tenggat waktunya; seluruh tugas yang ditugaskan kepada Anda otomatis terkumpul di profil pribadi ("Tasks"). Di bagian paling bawah setiap halaman, tambahkan "Labels" (seperti `sop`, `q4`, `onboarding`) agar halaman terkait mudah dikumpulkan otomatis menggunakan macro `/contentbylabel`.
+
+CONFLUENCE - ARTIKEL 8 - PENCARIAN LANJUTAN DAN ARSIP HALAMAN USANG
+Kotak pencarian di bilah atas Confluence mampu mencari teks di dalam judul, isi halaman, komentar, hingga lampiran PDF dan dokumen Office; tekan Enter untuk membuka layar pencarian penuh dengan filter Space, Contributor, Type, dan rentang tanggal "Last modified". Ketika ada dokumen proyek lama yang sudah tidak relevan tetapi riwayatnya tetap perlu disimpan, klik menu titik tiga di pojok kanan atas halaman -> "Archive" agar halaman tidak lagi muncul di pencarian utama maupun pohon sidebar Space.

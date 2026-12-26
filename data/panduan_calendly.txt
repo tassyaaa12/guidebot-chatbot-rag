@@ -1,0 +1,18 @@
+PANDUAN PENGGUNA APLIKASI CALENDLY
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+CALENDLY - ARTIKEL 1 - MEMBUAT EVENT TYPES DAN MENGHUBUNGKAN KALENDER
+Calendly adalah aplikasi penjadwalan janji temu otomatis yang menghilangkan kerepotan saling membalas email untuk mencari jam rapat kosong. Setelah mendaftar di calendly.com, hubungkan kalender pribadi atau kerja Anda (Google Calendar, Outlook, atau iCloud) lewat menu "Integrations" -> "Calendar connections" agar Calendly otomatis membaca jadwal sibuk Anda. Di halaman utama "Event Types", klik "+ Create" untuk membuat jenis pertemuan seperti "One-on-One" (rapat 15/30/60 menit) atau "Group" (webinar banyak peserta), atur durasi, lokasi (Zoom, Google Meet, Microsoft Teams, atau telepon), lalu salin tautan jadwal Anda.
+
+CALENDLY - ARTIKEL 2 - MENGATUR AVAILABILITY BUFFER TIME DAN BATAS HARIAN
+Agar tidak kewalahan oleh rapat mendadak di jam istirahat atau rapat beruntun tanpa jeda, buka menu "Availability" di sidebar kiri untuk menetapkan jam tersedia standar Anda (misalnya Senin-Jumat pukul 09.00-17.00 sesuai zona waktu). Di dalam pengaturan tiap Event Type bagian "Scheduling settings", tambahkan "Buffer time" (misalnya jeda 15 menit sebelum atau sesudah rapat), atur "Minimum notice" (misalnya tamu hanya boleh memesan minimal 4 jam sebelum acara), serta batasi jumlah maksimal pertemuan per hari ("Daily limit").
+
+CALENDLY - ARTIKEL 3 - PERTANYAAN PEMESANAN WORKFLOWS DAN PENGINGAT
+Pada pengaturan Event Type bagian "Booking page options" -> "Questions", tambahkan pertanyaan khusus yang harus diisi tamu sebelum mengonfirmasi jadwal (seperti Nama Perusahaan, Topik Diskusi, atau Nomor Telepon). Untuk mengurangi angka ketidakhadiran (no-show), buka menu "Workflows" di sidebar kiri untuk mengaktifkan pengingat email dan SMS otomatis - misalnya mengirim email konfirmasi pengingat 24 jam dan 1 jam sebelum rapat, serta mengirim email ucapan terima kasih setelah rapat selesai.
+
+CALENDLY - ARTIKEL 4 - ROUND ROBIN COLLECTIVE DAN ROUTING FORMS
+Untuk tim penjualan atau dukungan pelanggan pada paket Teams ke atas, Calendly menyediakan penjadwalan tim: "Collective" mencari slot di mana seluruh anggota tim yang diundang sama-sama kosong, sedangkan "Round Robin" membagikan pemesanan tamu secara adil dan bergilir ke anggota tim yang sedang tersedia. Selain itu, fitur "Routing Forms" memungkinkan pengajuan beberapa pertanyaan kualifikasi awal kepada pengunjung web lalu otomatis mengarahkan mereka ke kalender tim yang paling tepat (atau menampilkan pesan bila belum memenuhi syarat).
+
+CALENDLY - ARTIKEL 5 - MENYEMATKAN KALENDER DI WEB DAN PEMBAYARAN STRIPE
+Tautan Calendly dapat disematkan langsung ke situs web WordPress, Webflow, Notion, atau Google Sites dengan mengeklik ikon roda gigi pada Event Type -> "Share" -> "Add to website" lalu memilih gaya tampilan "Inline Embed", "Popup Widget", atau "Popup Text". Bagi konsultan, tutor, atau dokter yang membuka sesi berbayar, hubungkan akun Stripe atau PayPal di menu Integrations lalu aktifkan "Collect payments" di pengaturan Event Type agar tamu wajib membayar biaya sesi sebelum jadwal resmi terkunci.

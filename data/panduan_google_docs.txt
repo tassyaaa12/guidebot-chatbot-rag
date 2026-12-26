@@ -38,3 +38,16 @@ Google Docs menyediakan fitur Voice typing untuk mendiktekan teks menggunakan mi
 
 GOOGLE DOCS - ARTIKEL 12 - PEMERIKSAAN EJAAN DAN TATA BAHASA
 Kesalahan ketik dan tata bahasa dapat diperiksa lewat menu "Tools" lalu "Spelling and grammar" dan pilih "Spelling and grammar check" (atau pintasan Ctrl+Alt+X). Panel pemeriksaan akan menyorot kata yang keliru satu per satu beserta saran perbaikannya untuk dipilih "Accept" atau "Ignore". Pengguna juga dapat mengaktifkan "Show spelling suggestions" dan "Show grammar suggestions" pada menu yang sama agar kesalahan langsung digarisbawahi saat mengetik.
+
+
+GOOGLE DOCS - ARTIKEL 13 - CHIPS CERDAS SMART CHIPS DAN BUILDING BLOCKS
+Google Docs modern menyediakan "Smart Chips" dan "Building Blocks" untuk memperkaya dokumen kolaboratif dengan mengetik simbol `@` di mana saja dalam halaman. Ketik `@` diikuti nama orang untuk menyisipkan chip kontak beserta pratinjau email, `@today` atau `@date` untuk menyisipkan chip tanggal interaktif yang terhubung ke pengingat kalender, atau `@` diikuti nama berkas Drive untuk menautkan dokumen lain secara rapi. Ketik `@dropdown` untuk menyisipkan label status pilihan (seperti Belum Mulai, Proses, Selesai), serta `@meeting notes` untuk menyisipkan templat notulensi rapat yang terhubung langsung ke acara Google Calendar.
+
+GOOGLE DOCS - ARTIKEL 14 - DOCUMENT TABS DAN PAGELESS MODE
+Untuk dokumen panjang seperti buku panduan atau spesifikasi proyek, Google Docs menyediakan fitur "Document tabs" di panel kiri (ikon daftar isi/tab) yang memungkinkan satu berkas memiliki banyak sub-halaman atau tab mandiri layaknya bab buku tanpa membuat banyak file terpisah. Selain itu, bila dokumen berisi tabel lebar atau gambar besar dan tidak dimaksudkan untuk dicetak, buka menu "File" -> "Page setup" lalu pilih tab "Pageless" agar kanvas dokumen memanjang tanpa batas putus halaman.
+
+GOOGLE DOCS - ARTIKEL 15 - BANDINGKAN DOKUMEN COMPARE DOCUMENTS DAN FIND REPLACE
+Ketika menerima dokumen revisi dari pihak lain tanpa mode Suggesting, pengguna dapat membandingkan dua versi file secara otomatis lewat menu "Tools" -> "Compare documents", pilih dokumen pembanding dari Google Drive, lalu klik "Compare"; Google Docs akan membuat dokumen baru yang menyoroti seluruh perbedaan sebagai saran perubahan. Untuk mengganti kata atau istilah yang berulang di seluruh dokumen secara massal, tekan Ctrl+H ("Find and replace"), ketik kata lama dan kata pengganti, lalu klik "Replace all".
+
+GOOGLE DOCS - ARTIKEL 16 - MENYISIPKAN WATERMARK DAN HEADER FOOTER BERBEDA
+Untuk dokumen resmi atau draf rahasia, pengguna dapat menambahkan tanda air teks maupun logo di belakang setiap halaman melalui menu "Insert" -> "Watermark" dengan mengatur tingkat transparansi dan posisi di belakang teks. Jika ingin halaman sampul depan tidak memiliki nomor halaman atau header yang sama dengan halaman isi, klik dua kali area header atau footer, lalu centang kotak "Different first page" pada bilah opsi di bawah area header.

@@ -1,0 +1,27 @@
+PANDUAN PENGGUNA APLIKASI VSCODE
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+VSCODE - ARTIKEL 1 - ANTARMUKA EXPLORER COMMAND PALETTE DAN EDITOR
+Visual Studio Code (VS Code) memiliki antarmuka bersih yang terdiri dari Activity Bar di sisi paling kiri, Side Bar untuk menampilkan Explorer/Search/Git, area Editor di tengah, serta Panel bawah untuk Terminal dan Output. Untuk membuka folder proyek, klik "File" -> "Open Folder" (atau Ctrl+K Ctrl+O), lalu seluruh berkas proyek tampil di panel Explorer (Ctrl+Shift+E). Fitur terpenting di VS Code adalah "Command Palette" yang dibuka dengan menekan Ctrl+Shift+P (Windows/Linux) atau Cmd+Shift+P (Mac) untuk menjalankan perintah apa saja dengan mengetik kata kuncinya. Selain itu, tekan Ctrl+P (Quick Open) untuk mencari dan membuka berkas mana saja di dalam proyek secara instan tanpa mengklik folder satu per satu.
+
+VSCODE - ARTIKEL 2 - MEMASANG EKSTENSI DAN MENGATUR TEMA
+Kemampuan VS Code dapat diperluas secara masif melalui panel "Extensions" di Activity Bar sebelah kiri (pintasan Ctrl+Shift+X). Ketik nama bahasa pemrograman atau alat yang dibutuhkan - seperti Python, ESLint, Prettier, Live Server, atau GitLens - lalu tekan tombol "Install" untuk menambahkan dukungan penyorotan sintaks, pelengkap otomatis (IntelliSense), dan pemformat kode. Untuk mengganti tampilan warna editor agar nyaman di mata, buka Command Palette (Ctrl+Shift+P), ketik "Preferences: Color Theme" (atau tekan Ctrl+K Ctrl+T), lalu gunakan tombol panah atas/bawah untuk mempratinjau tema seperti Dark+, Light+, Monokai, atau Dracula sebelum menekan Enter.
+
+VSCODE - ARTIKEL 3 - TERMINAL TERINTEGRASI DAN MULTI CURSOR EDITING
+VS Code dilengkapi terminal bawaan yang langsung terbuka di direktori proyek aktif sehingga pengembang tidak perlu berpindah jendela ke Command Prompt atau PowerShell terpisah. Tekan Ctrl+` (backtick) atau buka menu "Terminal" -> "New Terminal" untuk memunculkan panel terminal, dan klik ikon "+" di pojok kanan panel untuk membuka beberapa sesi terminal (PowerShell, Git Bash, atau Command Prompt) secara paralel. Saat menyunting kode, gunakan fitur "Multi-cursor" dengan menahan tombol Alt (Option di Mac) lalu klik di beberapa posisi sekaligus, atau sorot satu kata lalu tekan Ctrl+D berulang kali untuk memilih kemunculan kata yang sama berikutnya dan mengedit semuanya serentak.
+
+VSCODE - ARTIKEL 4 - PENCARIAN GLOBAL DAN FIND REPLACE DI PROYEK
+Untuk mencari teks atau nama fungsi di dalam satu berkas yang sedang terbuka, tekan Ctrl+F (atau Ctrl+H untuk Find and Replace). Apabila ingin mencari dan mengganti kata di seluruh berkas dalam satu proyek sekaligus, buka panel "Search" di sisi kiri (pintasan Ctrl+Shift+F). Pada panel Search, pengguna dapat mengaktifkan ikon `Aa` (Match Case), `ab` (Whole Word), serta `.*` (Regular Expression), dan mengisi kolom "files to include" atau "files to exclude" (misalnya mengecualikan `node_modules`) agar pencarian jauh lebih cepat dan akurat sebelum menekan tombol "Replace All".
+
+VSCODE - ARTIKEL 5 - KONTROL VERSI GIT BAWAAN DI SOURCE CONTROL
+Panel "Source Control" (ikon cabang di Activity Bar atau Ctrl+Shift+G) mempermudah pengelolaan Git secara visual tanpa harus mengetik seluruh perintah di terminal. Berkas yang diubah ditandai huruf `M` (Modified) dan berkas baru ditandai `U` (Untracked); klik nama berkas untuk melihat perbandingan baris lama vs baru (Diff view) secara berdampingan. Arahkan kursor ke berkas lalu klik ikon "+" ("Stage Changes"), ketik pesan commit di kotak teks atas, klik tombol "Commit", lalu klik "Sync Changes" atau ikon titik tiga -> "Push" untuk mengirim perubahan ke GitHub.
+
+VSCODE - ARTIKEL 6 - DEBUGGING BREAKPOINTS DAN LAUNCH JSON
+VS Code memiliki debugger terintegrasi di panel "Run and Debug" (Ctrl+Shift+D) untuk melacak bug langkah demi langkah pada Python, JavaScript/Node.js, C++, dan bahasa lain. Klik di margin kiri sebelah nomor baris kode untuk memasang titik henti merah ("Breakpoint"), lalu tekan F5 untuk menjalankan program dalam mode debug. Ketika eksekusi berhenti di breakpoint, panel kiri menampilkan nilai seluruh variabel aktif ("Variables") dan tumpukan pemanggilan ("Call Stack"), sementara bilah kontrol atas menyediakan tombol Continue (F5), Step Over (F10), Step Into (F11), dan Restart.
+
+VSCODE - ARTIKEL 7 - SETTINGS JSON PROFILES DAN SETTINGS SYNC
+Pengaturan VS Code dapat disesuaikan lewat menu "File" -> "Preferences" -> "Settings" (pintasan Ctrl+,) baik dalam tampilan formulir UI maupun berkas `settings.json` (klik ikon kertas panah di pojok kanan atas Settings). Pengaturan penting seperti `editor.tabSize`, `editor.formatOnSave`, dan `files.autoSave` dapat diatur global ("User") atau khusus satu proyek ("Workspace"). Untuk membawa seluruh ekstensi, tema, dan pengaturan ke laptop lain, klik ikon gir di kiri bawah -> "Turn on Settings Sync..." lalu masuk dengan akun GitHub atau Microsoft Anda.
+
+VSCODE - ARTIKEL 8 - SPLIT EDITOR ZEN MODE DAN PINTASAN PENTING
+Ketika perlu membandingkan dua berkas atau menyunting kode sambil membaca dokumentasi, klik ikon "Split Editor Right" di pojok kanan atas tab (atau tekan Ctrl+\) untuk membagi area editor menjadi dua atau lebih panel berdampingan. Untuk fokus penuh tanpa gangguan panel samping dan bilah status, tekan Ctrl+K lalu Z untuk masuk ke "Zen Mode" (tekan Esc dua kali untuk keluar). Pintasan penting lainnya meliputi Alt+Up/Down untuk memindahkan baris kode ke atas atau bawah, Shift+Alt+Up/Down untuk menduplikasi baris, serta Ctrl+/ untuk memberi atau menghapus komentar baris kode.

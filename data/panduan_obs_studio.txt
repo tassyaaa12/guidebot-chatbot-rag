@@ -1,0 +1,28 @@
+PANDUAN PENGGUNA APLIKASI OBS STUDIO
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+OBS STUDIO - ARTIKEL 1 - MEMAHAMI SCENES DAN SOURCES DI OBS
+OBS Studio (Open Broadcaster Software) adalah aplikasi gratis dan open-source standar industri untuk perekaman layar dan siaran langsung (live streaming). Di bagian kiri bawah terdapat dua panel inti: "Scenes" (kumpulan adegan tata letak, misalnya adegan Pembuka, Layar Presentasi, dan Penutup) dan "Sources" (elemen di dalam adegan aktif). Klik tanda "+" di panel Sources untuk menambahkan "Display Capture" (merekam seluruh layar monitor), "Window Capture" (merekam satu jendela aplikasi saja), "Video Capture Device" (kamera webcam), "Image" (logo/overlay), atau "Text".
+
+OBS STUDIO - ARTIKEL 2 - MENGATUR AUDIO MIXER DAN FILTER MIKROFON
+Panel "Audio Mixer" di bagian bawah tengah menampilkan bilah volume untuk setiap sumber suara seperti "Desktop Audio" (suara komputer/video) dan "Mic/Aux" (mikrofon Anda). Pastikan indikator mikrofon berada di zona hijau-kuning (sekitar -15 dB hingga -6 dB) dan tidak sering menyentuh merah agar suara tidak pecah (clipping). Untuk menjernihkan suara, klik ikon titik tiga di sebelah nama mikrofon -> "Filters", lalu tekan "+" untuk menambahkan filter "Noise Suppression" (meredam suara kipas/bising), "Noise Gate", dan "Compressor".
+
+OBS STUDIO - ARTIKEL 3 - MEREKAM LAYAR LOKAL DAN STUDIO MODE
+Untuk merekam video tutorial atau presentasi ke komputer, klik "Settings" di pojok kanan bawah -> tab "Output" -> bagian "Recording" guna memilih folder penyimpanan ("Recording Path"), kualitas rekaman, serta format rekaman ("Recording Format": disarankan Matroska `.mkv` karena aman jika komputer mati mendadak, lalu bisa dikonversi ke `.mp4` lewat menu "File" -> "Remux Recordings"). Setelah siap, klik "Start Recording" di panel Controls kanan bawah. Gunakan "Studio Mode" untuk menyiapkan dan memeriksa adegan berikutnya di panel Preview kiri sebelum menekan "Transition" agar tampil ke penonton.
+
+OBS STUDIO - ARTIKEL 4 - SIARAN LANGSUNG LIVE STREAMING KE YOUTUBE TWITCH
+OBS Studio dapat menyiarkan langsung ke YouTube Live, Twitch, Facebook, atau server RTMP kustom. Buka menu "Settings" -> tab "Stream", pilih "Service" (misalnya YouTube - RTMPS atau Twitch), lalu klik "Connect Account" atau tempelkan "Stream Key" rahasia yang didapat dari dasbor platform streaming Anda. Pada tab "Output" -> bagian "Streaming" dan tab "Video", sesuaikan Video Bitrate (misalnya 4500-6000 Kbps untuk 1080p) serta resolusi output, lalu tekan tombol "Start Streaming" di panel Controls kanan bawah untuk mulai siaran.
+
+
+OBS STUDIO - ARTIKEL 5 - VIRTUAL CAMERA UNTUK ZOOM DAN GOOGLE MEET
+OBS Studio dapat berfungsi sebagai kamera virtual sehingga tata letak profesional lengkap dengan overlay nama, logo, dan slide presentasi dari OBS bisa tampil di Zoom, Google Meet, atau Microsoft Teams. Klik tombol "Start Virtual Camera" di panel "Controls" pojok kanan bawah OBS Studio. Kemudian buka aplikasi rapat video seperti Zoom atau Google Meet, masuk ke pengaturan kamera (Video Settings), lalu pilih perangkat kamera bernama "OBS Virtual Camera". Kini seluruh Scene yang Anda ganti di OBS otomatis terlihat oleh peserta rapat sebagai feed kamera Anda.
+
+OBS STUDIO - ARTIKEL 6 - CHROMA KEY GREEN SCREEN DAN CROP SOURCE
+Jika menggunakan kain layar hijau (green screen) di belakang kursi saat merekam webcam, klik kanan sumber "Video Capture Device" di panel Sources -> "Filters", tekan "+" di bagian Effect Filters, lalu pilih "Chroma Key". Pilih "Key Color Type" sebagai Green dan sesuaikan penggeser Similarity serta Smoothness hingga latar hijau hilang transparan dan menampakkan layar presentasi di belakang Anda. Untuk memotong tepi kamera atau jendela aplikasi yang tidak perlu secara cepat tanpa filter, tahan tombol Alt lalu seret kotak merah di tepi sumber pada kanvas pratinjau.
+
+OBS STUDIO - ARTIKEL 7 - REPLAY BUFFER DAN HOTKEYS PERPINDAHAN SCENE
+Untuk mengganti adegan (misalnya dari adegan Webcam Penuh ke adegan Layar Presentasi + Webcam Pojok) dengan mulus tanpa mengeklik jendela OBS, buka "Settings" -> "Hotkeys", lalu tetapkan kombinasi tombol (seperti F1, F2, atau Ctrl+Shift+1) untuk "Switch to scene", "Mute/Unmute Mic", serta "Start/Stop Recording". Selain itu, fitur "Replay Buffer" di Settings -> Output -> Replay Buffer memungkinkan Anda menekan tombol hotkey kapan saja untuk langsung menyimpan 30 detik atau 2 menit terakhir yang baru saja terjadi di layar ke dalam berkas video.
+
+OBS STUDIO - ARTIKEL 8 - PROFILES SCENE COLLECTIONS DAN LOG DIAGNOSTIK
+OBS memisahkan pengaturan teknis (resolusi, bitrate, stream key) dalam menu "Profile" di bilah atas dan tata letak adegan/sumber dalam menu "Scene Collection". Dengan memisahkan keduanya, Anda bisa membuat profil "Rekam Lokal 1080p60" dan profil "Live Streaming 720p" secara terpisah tanpa mengonfigurasi ulang tiap kali berganti keperluan. Jika mengalami frame drop atau lag saat merekam, buka menu "Help" -> "Log Files" -> "Upload Current Log File" dan klik "Analyze" untuk mendapatkan diagnosis otomatis bagian mana yang membebani CPU/GPU.

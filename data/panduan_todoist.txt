@@ -1,0 +1,28 @@
+PANDUAN PENGGUNA APLIKASI TODOIST
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+TODOIST - ARTIKEL 1 - QUICK ADD INPUT BAHASA ALAMI DAN SUBTUGAS
+Todoist adalah pengelola tugas lintas platform yang terkenal dengan fitur "Quick Add" cerdas berbasis bahasa alami. Tekan tombol Q (atau tombol "+ Add task") dari mana saja, lalu ketik tugas beserta jadwalnya secara alami seperti `Kirim laporan bulanan setiap Jumat jam 09:00 #Kerja p1`; Todoist otomatis mengenali tenggat berulang, memasukkan ke proyek `#Kerja`, dan menetapkan prioritas `p1` (merah). Klik baris tugas untuk menambahkan deskripsi, komentar, lampiran, serta memecahnya menjadi sub-tugas lewat "+ Add sub-task".
+
+TODOIST - ARTIKEL 2 - MENGELOLA PROJECTS SECTIONS DAN PRIORITAS P1 P4
+Di sidebar kiri, bagian "My Projects" memungkinkan pemisahan tugas ke dalam proyek berbeda (seperti Pribadi, Kuliah, atau Klien) yang bisa dipecah lagi menjadi "Sections" (bab/tahapan) serta ditampilkan dalam tiga tata letak: "List", "Board" (Kanban), atau "Calendar". Todoist menggunakan empat tingkat prioritas berwarna yang mudah dikenali: P1 (bendera merah, paling mendesak), P2 (oranye), P3 (biru), dan P4 (putih/standar). Gunakan tampilan "Today" untuk fokus pada tugas hari ini dan "Upcoming" untuk merencanakan jadwal minggu atau bulan depan.
+
+TODOIST - ARTIKEL 3 - LABELS FILTERS DAN PENGINGAT REMINDERS
+Selain proyek, pengguna dapat menandai tugas dengan `@label` (misalnya `@email`, `@15menit`, atau `@menunggu`) untuk mengelompokkan tugas berdasarkan konteks atau estimasi waktu tanpa memindahkannya dari proyek asal. Di menu "Filters & Labels", pengguna dapat membuat "Custom Filters" dengan kueri seperti `today & p1` atau `overdue | 7 days` guna menampilkan daftar kerja yang sangat spesifik. Pada paket berbayar, tersedia pula "Reminders" berbasis waktu maupun lokasi (misalnya muncul saat tiba di kantor) serta integrasi kalender dua arah dengan Google Calendar.
+
+TODOIST - ARTIKEL 4 - KOLABORASI PROYEK TIM KARMA DAN PINTASAN
+Setiap proyek di Todoist dapat dibagikan kepada rekan tim atau keluarga lewat tombol "Share" di pojok kanan atas untuk menugaskan tugas kepada anggota tertentu dan berdiskusi di kolom komentar tugas. Untuk menjaga motivasi harian, fitur "Todoist Karma" mencatat poin produktivitas berdasarkan penyelesaian tugas dan pencapaian target harian/mingguan. Pintasan keyboard penting di Todoist meliputi Q untuk Quick Add, `/` untuk pencarian cepat, tombol M untuk memindahkan tugas ke proyek lain, serta tanda tanya (?) untuk daftar pintasan lengkap.
+
+
+TODOIST - ARTIKEL 5 - TAMPILAN KALENDER UPCOMING DAN TIME BLOCKING
+Selain tampilan List dan Kanban Board, Todoist menyediakan tampilan "Calendar" (tersedia pada menu View di proyek, Today, maupun Upcoming pada paket berbayar) untuk memvisualisasikan seluruh tugas berbatas waktu di atas kalender mingguan atau bulanan. Pengguna dapat menyeret tugas dari sidebar kanan langsung ke slot jam tertentu di kalender ("Time blocking") guna mengalokasikan waktu pengerjaan fokus, sekaligus melihat jadwal acara dari Google Calendar berdampingan di layar yang sama.
+
+TODOIST - ARTIKEL 6 - TEMPLATES PROYEK DAN EKSPOR BACKUP DATA
+Untuk proyek berulang seperti daftar periksa perjalanan dinas, peluncuran produk, atau agenda mingguan, klik ikon titik tiga di pojok kanan atas proyek -> "Save as template" (atau pilih dari galeri "Browse templates" Todoist) agar struktur section dan tugas dapat dipakai kembali kapan saja. Pada menu "Settings" -> "Backups" (paket berbayar), Todoist otomatis mencadangkan seluruh tugas proyek secara harian dalam format ZIP/CSV yang dapat diunduh kapan saja, sementara menu titik tiga proyek juga menyediakan "Export as a template (CSV)".
+
+TODOIST - ARTIKEL 7 - INTEGRASI EMAIL GMAIL OUTLOOK DAN KALENDER
+Todoist menyediakan add-on resmi untuk Gmail dan Microsoft Outlook agar pengguna bisa mengubah email masuk menjadi tugas Todoist dengan satu klik langsung dari kotak masuk, lengkap dengan tautan balik ke email aslinya. Selain itu, setiap proyek atau kotak masuk Todoist memiliki alamat email khusus ("Email tasks to this project") di menu titik tiga proyek sehingga email yang diteruskan ke alamat tersebut otomatis menjadi tugas baru lengkap dengan lampirannya.
+
+TODOIST - ARTIKEL 8 - MODE FOKUS PRODUKTIVITAS DAN DURASI TUGAS
+Saat menambahkan atau mengedit tugas di Todoist, pengguna dapat menuliskan estimasi durasi pengerjaan secara alami (misalnya `Rapat tim besok jam 10:00 selama 45m` atau lewat menu Date -> "Duration") untuk membantu perencanaan waktu harian yang realistis. Pada menu "Settings" -> "Productivity", pengguna dapat menetapkan target jumlah tugas harian ("Daily goal") dan mingguan ("Weekly goal"), serta mengaktifkan "Vacation mode" saat cuti agar rentetan hari produktif (streaks) tidak terputus.

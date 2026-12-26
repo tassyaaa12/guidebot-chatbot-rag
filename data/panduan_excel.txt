@@ -37,3 +37,28 @@ Pembatasan input dibuat dengan menyorot sel lalu tombol "Data Validation" pada t
 
 EXCEL - ARTIKEL 12 - PROTEKSI SHEET IMPORT CSV DAN AREA CETAK
 Lembar kerja dilindungi lewat tab "Review" lalu tombol "Protect Sheet" dengan kata sandi opsional, sedangkan workbook dilindungi melalui tombol "Protect Workbook". Berkas CSV diimpor lewat menu "Data" lalu "From Text/CSV" yang membuka jendela "Import Text" untuk menentukan pemisah kolom dan tipe data. Berkas CSV dapat disimpan dari Excel melalui "Save As" lalu pilih tipe "CSV UTF-8". Area cetak dibatasi dengan menyorot range lalu menu "Page Layout" lalu "Print Area". Judul baris pada setiap halaman disetel lewat tombol "Print Titles".
+
+
+EXCEL - ARTIKEL 13 - FUNGSI PENCARIAN VLOOKUP DAN XLOOKUP
+Fungsi VLOOKUP mencari nilai di kolom paling kiri suatu tabel lalu mengembalikan data dari kolom lain di baris yang sama dengan sintaks `=VLOOKUP(nilai_cari, tabel_array, nomor_kolom, FALSE)`. Argumen FALSE memastikan kecocokan persis (exact match). Pada versi Excel modern (Microsoft 365 dan Excel 2021+), tersedia fungsi XLOOKUP yang lebih fleksibel dengan sintaks `=XLOOKUP(nilai_cari, kolom_cari, kolom_hasil, "Tidak ditemukan")` karena mampu mencari ke kiri maupun ke kanan, tidak rusak jika kolom disisipkan, dan memiliki pesan bawaan bila data tidak ditemukan.
+
+EXCEL - ARTIKEL 14 - VALIDASI DATA DROPDOWN DAN PENCEGAHAN ERROR
+Data Validation membatasi nilai yang boleh diketik pengguna ke dalam sel agar tabel tidak kotor oleh salah ketik. Sorot sel target, buka tab "Data" lalu klik "Data Validation". Pada tab "Settings", ubah "Allow" menjadi "List" lalu ketik pilihan dipisahkan koma atau pilih rentang daftar di sel lain untuk membuat menu dropdown interaktif. Pengguna juga dapat memilih "Whole number", "Decimal", atau "Date" dengan batas minimum dan maksimum, lalu mengisi tab "Error Alert" untuk menampilkan pesan peringatan khusus jika pengguna memasukkan nilai di luar aturan.
+
+EXCEL - ARTIKEL 15 - FREEZE PANES DAN SPLIT VIEW UNTUK TABEL PANJANG
+Saat menggulir tabel data berisi ribuan baris atau puluhan kolom, baris judul atas sering ikut hilang dari layar. Untuk mengunci baris judul agar tetap terlihat saat menggulir ke bawah, buka tab "View" lalu klik "Freeze Panes" dan pilih "Freeze Top Row" (mengunci baris 1) atau "Freeze First Column" (mengunci kolom A). Jika ingin mengunci beberapa baris dan kolom sekaligus, klik satu sel tepat di bawah baris judul dan di sebelah kanan kolom kunci, lalu pilih "Freeze Panes". Gunakan tombol "Split" di tab View untuk membagi jendela lembar kerja menjadi panel terpisah yang bisa digulir mandiri.
+
+EXCEL - ARTIKEL 16 - MENGHAPUS DUPLIKAT DAN TEXT TO COLUMNS
+Excel menyediakan alat pembersihan data bawaan di tab "Data". Fitur "Remove Duplicates" secara otomatis menghapus baris kembar: klik sel di dalam tabel, buka tab "Data" -> "Remove Duplicates", centang kolom yang menjadi acuan kemiripan, lalu klik OK. Sementara itu, fitur "Text to Columns" memecah satu kolom berisi teks gabungan (misalnya nama lengkap atau data dipisahkan koma/titik koma) menjadi beberapa kolom terpisah dengan memilih mode "Delimited" dan menentukan karakter pemisahnya seperti spasi atau koma.
+
+EXCEL - ARTIKEL 17 - PENGGUNAAN PIVOT CHARTS DAN SLICER INTERAKTIF
+Setelah membuat PivotTable dari tab "Insert", pengguna dapat memvisualisasikannya secara dinamis dengan mengeklik "PivotChart" pada tab kontekstual "PivotTable Analyze". Untuk membuat dasbor laporan yang mudah disaring oleh siapa saja dengan satu klik tombol, klik "Insert Slicer" pada tab yang sama lalu pilih kolom kategori (seperti Wilayah, Tahun, atau Kategori Produk). Setiap tombol pada kotak Slicer yang diklik akan langsung memperbarui angka di PivotTable sekaligus tampilan grafik di PivotChart secara serentak.
+
+EXCEL - ARTIKEL 18 - MENGGABUNGKAN TEKS DENGAN CONCAT DAN TEXTJOIN
+Untuk menggabungkan isi dari beberapa sel teks (misalnya menggabungkan Nama Depan di A2 dan Nama Belakang di B2), gunakan operator ampersand seperti `=A2 & " " & B2` atau fungsi `=CONCAT(A2, " ", B2)`. Pada Excel terbaru, fungsi `=TEXTJOIN(", ", TRUE, A2:D2)` jauh lebih praktis karena memungkinkan penentuan karakter pemisah (delimiter) satu kali saja dan otomatis mengabaikan sel kosong jika argumen kedua bernilai TRUE.
+
+EXCEL - ARTIKEL 19 - FUNGSI LOGIKA BERLAPIS DAN SUMIFS COUNTIFS
+Selain IF tunggal, Excel mendukung fungsi `IFS(kondisi1, hasil1, kondisi2, hasil2, ...)` untuk menguji banyak kondisi sekaligus tanpa menumpuk tanda kurung IF di dalam IF. Untuk menjumlahkan atau menghitung data dengan lebih dari satu syarat kriteria sekaligus, gunakan `SUMIFS(rentang_jumlah, rentang_kriteria1, kriteria1, rentang_kriteria2, kriteria2)` dan `COUNTIFS(...)`, misalnya menghitung total penjualan khusus cabang Jakarta pada bulan Januari saja.
+
+EXCEL - ARTIKEL 20 - PINTASAN KEYBOARD PENTING MICROSOFT EXCEL
+Menguasai pintasan keyboard mempercepat pengolahan data di Excel secara drastis. Tekan Ctrl+Panah untuk melompat ke ujung blok data, Ctrl+Shift+Panah untuk menyorot seluruh baris atau kolom data, dan Ctrl+T untuk mengubah rentang data menjadi Excel Table resmi. Tekan Alt+= (sama dengan) untuk menyisipkan rumus SUM otomatis (AutoSum), Ctrl+; (titik koma) untuk memasukkan tanggal hari ini, F2 untuk mengedit isi sel aktif, dan F4 saat mengetik rumus untuk mengubah referensi relatif (A1) menjadi absolut ($A$1).

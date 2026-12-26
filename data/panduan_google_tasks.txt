@@ -1,0 +1,25 @@
+PANDUAN PENGGUNA APLIKASI GOOGLE TASKS
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GOOGLE TASKS - ARTIKEL 1 - MEMBUAT TUGAS DAN SUBTUGAS HARIAN
+Google Tasks adalah pengelola daftar pekerjaan ringan yang dapat dibuka melalui panel samping kanan di Gmail, Google Calendar, Google Docs, Google Sheets, serta aplikasi seluler Google Tasks. Untuk menambah pekerjaan baru, klik tombol "Add a task", ketik judul tugas, lalu tekan Enter. Klik ikon pensil atau baris tugas untuk menambahkan keterangan detail ("Details") dan memecah tugas besar menjadi beberapa langkah kecil menggunakan tombol "Add subtasks". Subtugas tampil menjorok di bawah tugas induk dan dapat ditandai selesai satu per satu.
+
+GOOGLE TASKS - ARTIKEL 2 - MENGATUR TENGGAT WAKTU DAN PENGULANGAN
+Setiap tugas dapat diberi batas waktu dan jam pengingat dengan mengeklik tombol "Date/time" pada detail tugas. Tugas yang memiliki tanggal jatuh tempo akan otomatis muncul di tampilan Google Calendar pada tanggal yang sama sehingga jadwal acara dan daftar tugas terlihat dalam satu tempat. Untuk tugas rutin seperti membayar tagihan bulanan atau laporan mingguan, klik ikon panah melingkar ("Repeat") di jendela pemilihan tanggal guna mengatur frekuensi pengulangan harian, mingguan, bulanan, atau tahunan.
+
+GOOGLE TASKS - ARTIKEL 3 - MENGELOLA DAFTAR LISTS DAN MEMBINTANGI
+Pengguna dapat memisahkan tugas pribadi, pekerjaan, dan proyek ke dalam beberapa daftar berbeda. Klik dropdown nama daftar di bagian atas panel Tasks (misalnya "My Tasks") lalu pilih "Create new list" untuk membuat daftar baru. Tugas dapat dipindahkan antar daftar melalui menu titik tiga di sebelah kanan tugas. Untuk menyoroti pekerjaan paling mendesak dari seluruh daftar, klik ikon bintang ("Add to Starred") di sebelah kanan judul tugas; seluruh tugas berbintang terkumpul di daftar khusus "Starred" di bagian atas dropdown daftar.
+
+GOOGLE TASKS - ARTIKEL 4 - MENGUBAH EMAIL GMAIL MENJADI TUGAS
+Integrasi langsung antara Gmail dan Google Tasks memudahkan pengguna menindaklanjuti email penting tanpa lupa. Saat membuka sebuah email di Gmail, klik ikon "Add to tasks" (ikon centang dengan tanda tambah) pada bilah alat di bagian atas email, atau seret langsung baris email dari kotak masuk ke panel samping Google Tasks di sebelah kanan. Tugas baru akan otomatis dibuat dengan judul sesuai subjek email beserta tautan langsung kembali ke utas email aslinya agar mudah dibuka saat mengerjakan tugas tersebut.
+
+GOOGLE TASKS - ARTIKEL 5 - MENGURUTKAN DAN MENYELESAIKAN TUGAS
+Tugas di dalam daftar dapat diurutkan sesuai preferensi lewat menu titik tiga di kanan atas panel daftar, dengan pilihan "My order" (urutan seret manual), "Date" (berdasarkan tanggal jatuh tempo terdekat), atau "Starred recently". Ketika suatu pekerjaan selesai dikerjakan, klik lingkaran di sebelah kiri judul tugas untuk mencentangnya; tugas tersebut langsung berpindah ke bagian "Completed" yang dapat dibuka atau disembunyikan di bagian bawah daftar. Tugas yang sudah selesai juga dapat dibatalkan centangnya bila ingin dikembalikan ke daftar aktif atau dihapus permanen.
+
+
+GOOGLE TASKS - ARTIKEL 6 - MEMINDAHKAN DAN MENGUBAH ACARA JADI TUGAS
+Di tampilan web Google Calendar, pengguna dapat melihat daftar Google Tasks bersama jadwal acara dengan mengeklik ikon centang biru di pojok kanan atas di sebelah switcher Calendar/Tasks, atau membukanya di panel samping kanan. Tugas yang memiliki tanggal jatuh tempo tampil langsung di kisi kalender dan dapat digeser ke hari lain untuk mengubah tenggat waktunya secara instan. Pengguna juga dapat mengedit detail tugas langsung dari kalender tanpa membuka aplikasi terpisah.
+
+GOOGLE TASKS - ARTIKEL 7 - MENGGUNAKAN GOOGLE TASKS DI WIDGET PONSEL
+Pada aplikasi Google Tasks di Android dan iOS, pengguna dapat menambahkan widget layar utama (Home Screen Widget) agar daftar tugas hari ini atau daftar proyek tertentu selalu terlihat tanpa harus membuka aplikasi. Dari widget tersebut, pengguna dapat langsung mencentang tugas yang sudah selesai atau menekan tombol "+" untuk mencatat tugas baru dengan cepat saat bepergian, dan seluruh perubahan otomatis tersinkronisasi ke Google Workspace di komputer.

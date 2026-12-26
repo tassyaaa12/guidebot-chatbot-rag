@@ -37,3 +37,34 @@ Desain yang sudah jadi dapat disalin melalui tombol "More" pada thumbnail desain
 
 CANVA - ARTIKEL 12 - LATAR BELAKANG TRANSPARAN
 Latar yang transparan hanya tersedia pada format PNG saat mengunduh desain. Aktifkan opsi "Transparent background" pada panel unduhan, dan area gambar yang benar-benar kosong akan dihapus dari berkas hasil. Untuk berkas JPG atau PDF, latar transparan tidak dapat digunakan dan latar warna akan tetap dipertahankan. Hasil Cetak menggunakan format PDF karena PDF tidak mendukung latar transparan.
+
+
+CANVA - ARTIKEL 13 - MENGELOMPOKKAN ELEMEN DAN MENGATUR POSISI LAYER
+Saat menyusun desain kompleks dengan banyak teks, ikon, dan foto, pengguna dapat menggabungkan beberapa elemen agar bergerak bersamaan dengan menyorot elemen tersebut (tahan Shift lalu klik tiap objek) lalu menekan tombol "Group" di toolbar atas atau pintasan Ctrl+G. Untuk melepasnya kembali, klik "Ungroup" (Ctrl+Shift+G). Untuk mengatur urutan tumpukan objek depan dan belakang, klik tombol "Position" di toolbar atas lalu buka tab "Layers" guna melihat daftar seluruh lapisan pada halaman dan menyeretnya ke atas atau ke bawah, atau memakai tab "Arrange" untuk meratakan posisi (Align to page).
+
+CANVA - ARTIKEL 14 - MENGUNCI ELEMEN DAN MENGATUR TRANSPARANSI
+Agar latar belakang, bingkai, atau garis bantu tidak bergeser secara tidak sengaja saat menyunting objek lain di atasnya, klik elemen tersebut lalu tekan ikon gembok ("Lock") di toolbar atas atau pojok kanan atas. Canva menyediakan opsi mengunci posisi saja atau mengunci seluruh pengeditan elemen. Di sebelah ikon gembok terdapat ikon papan catur ("Transparency") dengan penggeser 0 hingga 100 untuk membuat gambar, bentuk, atau teks tampak transparan sehingga latar belakang di baliknya terlihat samar dan menyatu harmonis.
+
+CANVA - ARTIKEL 15 - EFEK FOTO BACKGROUND REMOVER DAN MAGIC ERASER
+Canva menyediakan editor foto bawaan yang kuat ketika pengguna mengeklik sebuah gambar lalu menekan tombol "Edit" (atau "Edit photo") di toolbar atas. Pada tab Effects, pengguna paket Canva Pro dapat memakai "Background Remover" untuk menghapus latar belakang foto produk atau potret dengan satu klik, "Magic Eraser" untuk menyapu dan menghilangkan objek pengganggu pada foto, serta "Magic Edit" untuk mengganti objek tertentu memakai perintah teks. Tersedia pula berbagai filter warna dan penyesuaian manual seperti Brightness, Contrast, Saturation, dan Blur.
+
+CANVA - ARTIKEL 16 - MENGGUNAKAN FRAMES DAN GRIDS UNTUK FOTO
+Untuk memotong foto menjadi bentuk lingkaran, huruf, layar ponsel, atau kolase simetris dengan rapi, buka tab "Elements" di panel kiri lalu gulir ke bagian "Frames" dan "Grids". Pilih salah satu bingkai ("Frames") dan letakkan di kanvas, lalu seret foto dari tab Uploads atau Photos ke dalam bingkai tersebut; foto otomatis menyesuaikan bentuk bingkai dan dapat digeser posisinya dengan mengeklik dua kali. Sementara itu, "Grids" memenuhi seluruh halaman kanvas dengan kotak-kotak foto berjarak seragam untuk membuat kolase atau tata letak majalah.
+
+CANVA - ARTIKEL 17 - BRAND KIT UNTUK KONSISTENSI WARNA DAN FONT
+Fitur "Brand Kit" (tersedia di paket Canva Pro dan Teams) menyimpan palet warna merek, kumpulan logo resmi, serta jenis huruf standar perusahaan agar seluruh anggota tim mendesain dengan identitas visual yang konsisten. Buka menu "Brand" di sidebar kiri beranda Canva untuk mengunggah logo PNG/SVG, memasukkan kode warna Hex merek, dan menetapkan font default untuk Heading, Subheading, dan Body text. Saat sedang mendesain di editor, seluruh warna dan font Brand Kit langsung muncul di bagian paling atas panel pemilih warna dan font.
+
+CANVA - ARTIKEL 18 - MENAMBAH VIDEO AUDIO DAN ANIMASI HALAMAN
+Canva tidak hanya untuk desain statis, tetapi juga mendukung pembuatan video pendek dan presentasi animasi. Di editor, buka tab "Elements" atau "Uploads" untuk menyeret klip video maupun trek audio/musik ke kanvas, lalu atur durasi pemotongan klip menggunakan ikon gunting ("Trim") di toolbar atas dan sinkronkan ketukan audio pada garis waktu (Timeline) di bagian bawah. Untuk menghidupkan teks dan gambar, klik tombol "Animate" di toolbar atas guna memilih efek masuk seperti Rise, Pan, Fade, atau Typewriter baik per elemen maupun sekaligus untuk seluruh halaman.
+
+CANVA - ARTIKEL 19 - PRESENTASI INTERAKTIF DAN PRESENTER VIEW
+Desain bertipe "Presentation" di Canva dapat langsung dipresentasikan dari browser tanpa perlu diekspor ke PowerPoint. Klik tombol "Present" di pojok kanan atas lalu pilih mode "Presenter view" untuk membuka dua jendela: satu jendela untuk audiens dan satu jendela khusus pembicara yang menampilkan catatan ("Notes"), pengatur waktu, serta pratinjau slide berikutnya. Selama presentasi berlangsung, presenter dapat menekan pintasan angka 1-9 untuk memunculkan timer hitung mundur, huruf C untuk efek konfeti, huruf B untuk mengaburkan layar, dan huruf Q untuk mode senyap.
+
+CANVA - ARTIKEL 20 - KOMENTAR DAN KOLABORASI TIM REAL TIME
+Desain Canva dapat dikerjakan bersama tim secara bersamaan layaknya Google Docs. Klik tombol "Share" di pojok kanan atas, masukkan alamat email rekan kerja, lalu pilih tingkat akses "Can edit", "Can comment", atau "Can view", atau buat tautan berbagi bagi siapa saja yang memiliki tautan. Untuk memberi masukan spesifik, klik ikon gelembung pesan ("Add comment") di samping halaman atau elemen tertentu, tulis catatan atau tag rekan dengan @mention, dan klik ikon centang "Resolve" setelah revisi diterapkan.
+
+CANVA - ARTIKEL 21 - MEMBUAT GRAFIK DAN TABEL DI CANVA
+Untuk menampilkan data statistik yang menarik di dalam infografis atau presentasi, buka tab "Elements" di panel kiri lalu cari "Charts" atau "Tables". Pilih jenis grafik seperti Bar chart, Line chart, Pie chart, atau Donut chart untuk meletakkannya di kanvas; panel kiri akan menampilkan tabel data tempat Anda mengetik angka secara manual atau menempelkan data langsung dari Excel dan Google Sheets. Warna batang grafik, label persentase, dan jenis hurufnya dapat disesuaikan agar selaras dengan tema desain.
+
+CANVA - ARTIKEL 22 - MENYIMPAN SEBAGAI TEMPLATE DAN RIWAYAT VERSI
+Desain yang sering dipakai ulang (seperti poster acara mingguan atau sampul laporan bulanan) dapat dibagikan sebagai "Template link" lewat tombol "Share" -> "More" -> "Template link" sehingga siapa pun yang membukanya otomatis membuat salinan baru tanpa merusak desain asli. Jika terjadi kesalahan pengeditan yang terlanjur tersimpan, buka menu "File" di bilah atas lalu pilih "Version history" (fitur Canva Pro) untuk meninjau versi-versi desain sebelumnya dan menekan "Restore this version" guna mengembalikannya.

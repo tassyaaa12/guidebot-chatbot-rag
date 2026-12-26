@@ -1,0 +1,34 @@
+PANDUAN PENGGUNA APLIKASI OUTLOOK
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+OUTLOOK - ARTIKEL 1 - MENULIS MENGIRIM DAN MENJADWALKAN EMAIL
+Email baru di Microsoft Outlook dibuat dengan menekan tombol "New mail" di pojok kiri atas tampilan Mail. Isi alamat penerima pada kolom "To", "Cc", atau "Bcc", tulis judul pada kolom "Subject", lalu ketik isi pesan serta sisipkan lampiran lewat ikon penjepit kertas ("Attach"). Selain mengirim langsung dengan tombol "Send", klik panah kecil di sebelah tombol Send lalu pilih "Schedule send" untuk menjadwalkan pengiriman otomatis pada tanggal dan jam tertentu agar email terkirim tepat waktu.
+
+OUTLOOK - ARTIKEL 2 - FOCUSED INBOX DAN PENGELOLAAN KOTAK MASUK
+Fitur "Focused Inbox" memisahkan kotak masuk secara cerdas menjadi dua tab, yaitu "Focused" untuk email penting dari rekan kerja atau kontak utama dan "Other" untuk buletin, notifikasi promosi, atau email massal. Jika ada email yang salah masuk ke tab Other, klik kanan pesan tersebut lalu pilih "Move to" dan "Move to Focused" (atau "Always move to Focused"). Pengguna juga dapat menyematkan email penting di bagian paling atas kotak masuk dengan ikon pin serta menandai pesan untuk ditindaklanjuti menggunakan ikon bendera ("Flag").
+
+OUTLOOK - ARTIKEL 3 - ATURAN OTOMATIS RULES DAN QUICK STEPS
+Fitur "Rules" membantu merapikan kotak masuk secara otomatis berdasarkan pengirim, kata kunci subjek, atau kata tertentu di isi pesan. Buka menu "Settings" (ikon roda gigi) lalu pilih "Mail" dan "Rules", klik "+ Add new rule", tentukan kondisi (misalnya pesan dari atasan atau berisi kata "Invoice"), lalu pilih aksi seperti memindahkan otomatis ke folder tertentu, memberi kategori warna, atau meneruskannya. Sementara itu, "Quick Steps" memungkinkan pengguna menggabungkan beberapa aksi sekaligus (seperti memindahkan ke folder dan menandai sudah dibaca) menjadi satu tombol klik cepat.
+
+OUTLOOK - ARTIKEL 4 - KALENDER DAN MENJADWALKAN RAPAT
+Outlook menggabungkan email dan kalender dalam satu antarmuka melalui ikon "Calendar" di bilah navigasi kiri. Klik tombol "New event" di pojok kiri atas untuk membuat jadwal baru, isi judul, tanggal, jam mulai serta selesai, dan masukkan alamat email tamu pada kolom "Invite attendees". Fitur "Scheduling Assistant" di bagian atas formulir acara menampilkan ketersediaan jadwal kosong rekan kerja dalam satu organisasi sehingga penyelenggara mudah memilih jam rapat yang tidak bentrok. Aktifkan sakelar "Teams meeting" bila rapat dilakukan secara daring.
+
+OUTLOOK - ARTIKEL 5 - TANDA TANGAN EMAIL DAN AUTOMATIC REPLIES
+Tanda tangan (Signature) profesional ditambahkan otomatis di akhir setiap email melalui menu "Settings" lalu "Account" atau "Mail" dan pilih "Signatures". Klik "+ New signature", beri nama, tulis teks serta sisipkan logo atau tautan, lalu pilih tanda tangan default untuk pesan baru maupun balasan. Ketika sedang cuti atau di luar kantor, aktifkan fitur "Automatic replies" pada menu "Settings" lalu "Account" dan "Automatic replies" untuk mengirim balasan otomatis selama rentang tanggal tertentu kepada pengirim internal maupun eksternal.
+
+OUTLOOK - ARTIKEL 6 - INTEGRASI DENGAN MICROSOFT TO DO DAN PENCARIAN
+Email yang membutuhkan tindak lanjut dapat langsung diubah menjadi tugas di Microsoft To Do dengan mengeklik ikon bendera ("Flag") pada pesan, atau menyeret email ke panel "My Day" di pojok kanan atas Outlook. Untuk mencari email lama dengan cepat, gunakan kotak "Search" di bagian atas dan manfaatkan operator pencarian seperti "from:nama", "subject:kata", atau "hasattachments:yes", serta tombol filter di sebelah kanan kotak pencarian untuk menyaring berdasarkan folder dan rentang tanggal.
+
+
+OUTLOOK - ARTIKEL 7 - MENGELOLA KATEGORI WARNA DAN FOLDER PENCARIAN
+Untuk menandai email dari proyek atau klien berbeda tanpa memindahkannya dari Inbox, klik kanan pesan -> "Categorize" dan pilih label warna ("Red category", "Blue category", dan seterusnya) atau buat kategori bernama khusus melalui "Manage categories". Selain folder biasa, Outlook desktop menyediakan "Search Folders" di panel kiri bawah untuk membuat folder virtual yang otomatis mengumpulkan semua email belum dibaca, email berlampiran besar, atau email dari kategori tertentu dari seluruh folder sekaligus.
+
+OUTLOOK - ARTIKEL 8 - BERBAGI KALENDER DAN IZIN DELEGASI
+Di tampilan Calendar Outlook, pengguna dapat membagikan jadwalnya kepada rekan kerja dengan mengeklik tombol "Share" di bilah atas atau klik kanan nama kalender -> "Sharing and permissions". Masukkan alamat email rekan dan pilih tingkat akses mulai dari "Can view when I'm busy" (hanya tampil kosong/sibuk), "Can view titles and locations", "Can view all details", hingga "Can edit" atau "Delegate" (diizinkan membalas undangan rapat atas nama Anda). Untuk melihat kalender rekan di samping kalender sendiri, klik "Add calendar" -> "From directory".
+
+OUTLOOK - ARTIKEL 9 - TUNDAPESAN SNOOZE DAN SWEEP KOTAK MASUK
+Ketika menerima email yang baru bisa ditangani nanti sore atau minggu depan, klik kanan pesan -> "Snooze" lalu pilih waktu kemunculan kembali agar pesan sementara keluar dari Inbox dan kembali ke paling atas pada jam yang ditentukan. Jika kotak masuk penuh oleh ratusan email lama dari satu pengirim buletin, pilih satu email dari pengirim tersebut lalu klik tombol "Sweep" di bilah atas untuk memilih aksi massal seperti "Delete all from Inbox" atau "Always move future messages from this sender to Deleted Items".
+
+OUTLOOK - ARTIKEL 10 - PINTASAN KEYBOARD PENTING MICROSOFT OUTLOOK
+Menggunakan pintasan keyboard di Outlook mempercepat pengelolaan email dan kalender harian. Tekan Ctrl+N (atau huruf N di Outlook web) untuk membuat pesan baru atau acara baru tergantung tampilan aktif, Ctrl+R untuk membalas email, Ctrl+Shift+R untuk Reply all, Ctrl+F untuk meneruskan (Forward), dan Ctrl+Enter untuk langsung mengirim email yang sedang ditulis. Tekan Ctrl+1 hingga Ctrl+4 di desktop untuk berpindah antar modul Mail, Calendar, People, dan Tasks, serta tekan Ctrl+E untuk melompat ke kotak pencarian.

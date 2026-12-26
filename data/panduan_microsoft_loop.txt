@@ -1,0 +1,18 @@
+PANDUAN PENGGUNA APLIKASI MICROSOFT LOOP
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+MICROSOFT LOOP - ARTIKEL 1 - MEMAHAMI WORKSPACES PAGES DAN LOOP COMPONENTS
+Microsoft Loop (loop.microsoft.com) adalah aplikasi kanvas kolaboratif fleksibel dari Microsoft 365 yang dirancang mirip Notion agar tim dapat berpikir, merencanakan, dan menyusun proyek bersama secara real-time. Struktur utamanya terdiri dari "Workspaces" (ruang kerja proyek bersama di sidebar kiri), "Pages" (halaman dokumen fleksibel di dalam workspace), dan "Loop Components" (blok konten hidup seperti tabel, daftar tugas, atau daftar periksa yang dapat disalin dan tetap tersinkronisasi di mana pun ditempelkan).
+
+MICROSOFT LOOP - ARTIKEL 2 - MENULIS DENGAN PERINTAH GARIS MIRING SLASH COMMANDS
+Di dalam sebuah halaman Microsoft Loop, ketik garis miring (`/`) di baris mana saja untuk membuka menu penyisipan blok cepat. Pengguna dapat menyisipkan Heading, Table, Checklist, Bulleted/Numbered list, Callout, Divider, serta templat khusus seperti "Task list" (dilengkapi kolom Assignee dan Due date yang tersinkron ke Microsoft Planner & To Do), "Voting table" untuk pengambilan keputusan tim, dan "Progress tracker" untuk memantau status tahapan proyek. Ketik `@` untuk menyebut rekan kerja atau menautkan halaman/berkas Microsoft 365 lainnya.
+
+MICROSOFT LOOP - ARTIKEL 3 - MENYEMATKAN LOOP COMPONENTS DI TEAMS DAN OUTLOOK
+Keunggulan paling unik dari Microsoft Loop adalah portabilitas "Loop Components". Sorot tabel atau daftar tugas di halaman Loop (atau buat langsung lewat ikon Loop di kotak pesan Microsoft Teams Chat maupun email Microsoft Outlook), klik tombol "Create Loop component" lalu "Copy component", kemudian tempelkan tautannya ke chat Teams atau email Outlook. Siapa saja yang melihat komponen tersebut di Teams, Outlook, atau Loop Web dapat langsung menyunting sel tabel atau mencentang tugas secara real-time, dan seluruh perubahannya langsung terbarui di semua tempat sekaligus.
+
+MICROSOFT LOOP - ARTIKEL 4 - TEMPLATES PAGE LINKING DAN COPILOT DI LOOP
+Untuk memulai catatan rapat, ringkasan proyek, atau retrospektif tim dengan cepat, gunakan galeri "Templates" saat membuat halaman baru di Loop. Bagian menu "Ideas" di sidebar kiri mengumpulkan daftar komponen dan halaman terbaru agar mudah ditelusuri. Bagi pengguna berlisensi Microsoft 365 Copilot, mengetik `/copilot` atau mengeklik ikon Copilot di halaman Loop membantu membuat draf kerangka proyek, merangkum poin diskusi panjang, dan mengubah catatan menjadi tabel rencana aksi.
+
+MICROSOFT LOOP - ARTIKEL 5 - BERBAGI WORKSPACE KOMENTAR DAN RIWAYAT VERSI
+Klik tombol "Share" di pojok kanan atas untuk mengundang rekan satu organisasi ke seluruh "Workspace" atau membagikan hanya satu "Page" maupun satu "Loop Component" saja dengan izin "Can edit" atau "Read-only". Kolaborator dapat meninggalkan komentar berutas atau reaksi emoji pada blok teks mana saja, serta meninjau riwayat perubahan halaman melalui ikon titik tiga di pojok kanan atas -> "Version history" untuk melihat siapa menyunting apa dan memulihkan versi sebelumnya bila diperlukan.

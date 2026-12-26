@@ -1,0 +1,18 @@
+PANDUAN PENGGUNA APLIKASI MICROSOFT PLANNER
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+MICROSOFT PLANNER - ARTIKEL 1 - MEMBUAT PLAN BUCKETS DAN TUGAS KARTU
+Microsoft Planner (di planner.cloud.microsoft atau di dalam Microsoft Teams) adalah alat manajemen tugas visual berbasis papan Kanban untuk tim Microsoft 365. Klik "+ New plan" di sidebar kiri untuk membuat rencana proyek baru (bisa ditautkan ke Microsoft 365 Group yang sudah ada). Di dalam tampilan "Board", buatlah kolom kategori atau tahapan bernama "Buckets" (misalnya Backlog, Dikerjakan, Review), lalu klik "+ Add task" untuk membuat kartu tugas baru, menentukan tenggat waktu ("Due date"), dan menugaskan satu atau beberapa anggota tim ("Assign").
+
+MICROSOFT PLANNER - ARTIKEL 2 - DETAIL KARTU CHECKLIST LABELS DAN LAMPIRAN
+Mengeklik sebuah kartu tugas di Planner membuka jendela detail lengkap untuk mengatur progres ("Not started", "In progress", "Completed"), tingkat prioritas ("Urgent", "Important", "Medium", "Low"), tanggal mulai dan jatuh tempo, serta deskripsi catatan. Di bagian "Checklist", tambahkan daftar sub-tugas kecil dan centang kotak "Show on card" jika ingin checklist langsung terlihat di bagian depan papan. Gunakan "Labels" berwarna di panel kanan (hingga 25 warna kategori) untuk menandai departemen atau jenis pekerjaan, serta "Add attachment" untuk menautkan berkas SharePoint atau tautan web.
+
+MICROSOFT PLANNER - ARTIKEL 3 - TAMPILAN CHARTS SCHEDULE DAN MY TASKS
+Selain papan "Board", bilah atas Planner menyediakan tampilan "Charts" dan "Schedule". Tampilan "Charts" otomatis menyajikan empat grafik status kesehatan proyek secara real-time: pie chart status tugas (termasuk tugas yang terlambat berwarna merah), bar chart jumlah tugas per Bucket, bar chart prioritas, serta distribusi beban kerja per anggota tim. Tampilan "Schedule" memetakan tugas bertanggal ke dalam kalender mingguan atau bulanan, sementara menu "My Tasks" di sidebar kiri mengumpulkan seluruh tugas Anda dari semua Plan di satu tempat (juga tersinkron ke Microsoft To Do).
+
+MICROSOFT PLANNER - ARTIKEL 4 - INTEGRASI MICROSOFT TEAMS DAN NOTIFIKASI
+Planner bekerja paling optimal ketika disematkan langsung sebagai tab di dalam channel Microsoft Teams: klik tombol "+" di bilah tab atas channel Teams lalu pilih "Planner", sehingga tim dapat memantau papan tugas tepat di samping ruang diskusi mereka. Setiap kali Anda ditugaskan pada kartu baru atau ada komentar pada tugas, Planner mengirimkan notifikasi ke Microsoft Teams dan email Outlook, termasuk email ringkasan tugas yang mendekati atau melewati tenggat waktu.
+
+MICROSOFT PLANNER - ARTIKEL 5 - PLANNER PREMIUM TIMELINE GANTT DAN GOALS
+Pada paket Planner Plan 1 atau Project Plan (sebelumnya Project for the web), pengguna mendapatkan fitur lanjutan di dalam antarmuka Planner yang sama, termasuk tampilan "Timeline" (Gantt chart interaktif) untuk mengatur durasi dan ketergantungan antar tugas ("Dependencies"), tampilan "People" untuk penyeimbangan beban kerja, kolom kustom, serta fitur "Goals" untuk menghubungkan proyek harian dengan target strategis tim.

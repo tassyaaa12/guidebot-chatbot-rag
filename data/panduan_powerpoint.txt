@@ -31,3 +31,16 @@ Presentasi dapat disunting bersama-sama secara real-time apabila berkas disimpan
 
 POWERPOINT - ARTIKEL 10 - PINTASAN KEYBOARD PENTING POWERPOINT
 Beberapa pintasan keyboard mempercepat pembuatan dan penyajian presentasi di PowerPoint. Tekan Ctrl+M untuk menambah slide baru, Ctrl+D untuk menduplikasi slide atau objek terpilih, dan Ctrl+G untuk mengelompokkan (Group) beberapa objek menjadi satu. Saat mode Slide Show berjalan, tekan F5 untuk mulai dari awal, Shift+F5 dari slide aktif, tombol B untuk menggelapkan layar sementara (Black screen), tombol W untuk layar putih, serta Esc untuk mengakhiri presentasi.
+
+
+POWERPOINT - ARTIKEL 11 - MENYISIPKAN VIDEO AUDIO DAN SCREEN RECORDING
+PowerPoint mendukung penyisipan media dinamis melalui tab "Insert" bagian paling kanan. Klik "Video" untuk memasukkan berkas video dari komputer ("This Device"), stok video, atau video daring, lalu gunakan tab "Playback" untuk mengatur apakah video diputar otomatis ("Automatically") atau saat diklik ("In Click Sequence") serta memotong durasinya lewat "Trim Video". Klik "Audio" untuk menyisipkan musik latar dengan opsi "Play in Background", serta klik "Screen Recording" untuk merekam aktivitas layar komputer beserta suara langsung ke dalam slide.
+
+POWERPOINT - ARTIKEL 12 - MORPH TRANSITION UNTUK ANIMASI HALUS
+Efek transisi "Morph" di tab "Transitions" menciptakan animasi perpindahan objek yang sangat halus antar dua slide berurutan tanpa perlu mengatur jalur gerak (Motion Paths) secara rumit. Cara kerjanya adalah menduplikasi sebuah slide (Ctrl+D), lalu pada slide kedua geser, ubah ukuran, atau putar posisi gambar dan bentuk yang ada. Kemudian pilih slide kedua, buka tab "Transitions", dan klik "Morph"; PowerPoint otomatis menganimasikan perpindahan dan perubahan ukuran objek dari slide pertama ke slide kedua secara sinematik.
+
+POWERPOINT - ARTIKEL 13 - DESIGNER IDEAS DAN PEMERIKSA AKSESIBILITAS
+Pada Microsoft 365, tombol "Designer" (Design Ideas) di pojok kanan tab "Home" atau "Design" secara otomatis menganalisis teks dan gambar di slide Anda lalu menyarankan berbagai tata letak profesional yang rapi dengan satu klik. Sebelum membagikan presentasi kepada audiens luas, buka tab "Review" -> "Check Accessibility" untuk memeriksa kontras warna teks, urutan pembacaan layar (Reading Order), dan memastikan seluruh gambar memiliki teks alternatif ("Alt Text") agar ramah bagi pengguna pembaca layar.
+
+POWERPOINT - ARTIKEL 14 - SUBTITLE LANGSUNG DAN REHEARSE WITH COACH
+Untuk presentasi daring maupun luring multibahasa, buka tab "Slide Show" lalu centang "Always Use Subtitles" serta atur bahasa bicara ("Spoken Language") dan bahasa terjemahan ("Subtitle Language") sehingga teks terjemahan ucapan presenter muncul langsung di layar saat presentasi. Bagi yang ingin berlatih sebelum tampil, klik "Rehearse with Coach" di tab Slide Show; asisten latihan akan mendengarkan suara Anda dan memberi laporan umpan balik mengenai kecepatan bicara, kata pengisi ("eh", "um"), serta nada suara.

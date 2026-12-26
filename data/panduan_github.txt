@@ -1,0 +1,40 @@
+PANDUAN PENGGUNA APLIKASI GITHUB
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GITHUB - ARTIKEL 1 - MEMBUAT REPOSITORY BRANCH DAN COMMIT
+Repository (repo) adalah ruang penyimpanan utama proyek di GitHub yang mencatat kode, dokumentasi README, dan seluruh riwayat perubahan Git. Klik tombol "+" di pojok kanan atas lalu pilih "New repository", isi nama repo, pilih visibilitas "Public" atau "Private", dan centang "Add a README file". Untuk mengembangkan fitur baru tanpa mengganggu kode utama (`main`), buatlah "Branch" baru lewat dropdown branch di halaman repo atau perintah Git, lalu simpan perubahan dalam bentuk "Commit" yang disertai pesan perubahan yang jelas.
+
+GITHUB - ARTIKEL 2 - PULL REQUESTS DAN CODE REVIEW
+"Pull Request" (PR) adalah mekanisme inti kolaborasi di GitHub untuk mengusulkan penggabungan perubahan dari branch fitur ke branch utama. Setelah mendorong commit ke branch, buka tab "Pull requests" lalu klik "New pull request", pilih branch asal dan tujuan, tulis deskripsi perubahan, lalu klik "Create pull request". Rekan tim dapat meninjau kode baris demi baris pada tab "Files changed", meninggalkan komentar saran perbaikan, menyetujui ("Approve"), hingga menggabungkan kode memakai tombol "Merge pull request" setelah semua pemeriksaan lulus.
+
+GITHUB - ARTIKEL 3 - MENGELOLA ISSUES LABELS DAN MILESTONES
+Tab "Issues" berfungsi untuk melacak laporan bug, permintaan fitur, dan daftar tugas proyek. Klik "New issue" untuk membuat laporan baru dengan judul dan deskripsi detail (mendukung format Markdown dan daftar centang tugas). Agar ribuan issue mudah dipilah, gunakan "Labels" berwarna di panel kanan (seperti `bug`, `enhancement`, atau `documentation`), tentukan "Assignees" yang bertanggung jawab, serta kelompokkan ke dalam "Milestones" untuk memantau progres menuju target rilis atau tenggat waktu tertentu.
+
+GITHUB - ARTIKEL 4 - GITHUB PROJECTS UNTUK MANAJEMEN TUGAS
+"GitHub Projects" adalah papan manajemen proyek bawaan yang terhubung langsung dengan Issues dan Pull Requests di satu atau beberapa repositori. Buka tab "Projects" di profil, organisasi, atau repositori, klik "New project", lalu pilih tampilan "Table" (spreadsheet), "Board" (papan Kanban), atau "Roadmap" (garis waktu). Setiap Issue yang ditambahkan ke Project otomatis memperbarui statusnya ketika PR terkait ditutup atau di-merge sehingga pengembang tidak perlu memperbarui status di dua tempat terpisah.
+
+GITHUB - ARTIKEL 5 - OTOMATISASI CI CD DENGAN GITHUB ACTIONS
+"GitHub Actions" adalah mesin otomatisasi bawaan untuk menjalankan pengujian, build, dan deployment secara otomatis (CI/CD). Alur kerja ditulis dalam berkas YAML di dalam folder `.github/workflows/` pada repositori. Setiap workflow memiliki pemicu ("on:") seperti `push` atau `pull_request`, serta serangkaian "jobs" dan "steps" yang berjalan di server virtual (Ubuntu, Windows, atau macOS). Hasil eksekusi, log error, dan status centang hijau atau silang merah dapat dipantau langsung di tab "Actions" dan di setiap Pull Request.
+
+GITHUB - ARTIKEL 6 - GITHUB PAGES DAN KEAMANAN REPOSITORI
+"GitHub Pages" memungkinkan pengguna menghosting situs web statis (HTML/CSS/JS atau dokumentasi) gratis langsung dari berkas di repositori melalui menu "Settings" lalu "Pages" dengan memilih branch sumber. Untuk keamanan proyek, menu "Settings" juga menyediakan "Branch protection rules" agar branch `main` tidak bisa diubah langsung tanpa Pull Request dan persetujuan review, serta fitur "Secret scanning" dan "Dependabot alerts" yang otomatis memberi peringatan jika ada kunci API bocor atau pustaka rentan.
+
+
+GITHUB - ARTIKEL 7 - FORK DAN KONTRIBUSI KE PROYEK OPEN SOURCE
+Ketika ingin berkontribusi ke repositori publik milik orang lain atau organisasi tempat Anda tidak memiliki akses tulis langsung, gunakan tombol "Fork" di pojok kanan atas halaman repositori untuk membuat salinan repositori tersebut di akun GitHub Anda sendiri. Lakukan clone dari fork Anda, buat branch baru, simpan commit perubahan, lalu dorong kembali ke fork Anda. Setelah itu, klik tombol "Contribute" -> "Open pull request" untuk mengusulkan penggabungan perubahan dari repositori fork Anda kembali ke repositori asli ("upstream").
+
+GITHUB - ARTIKEL 8 - RELEASES TAGS DAN DISTRIBUSI PERANGKAT LUNAK
+Tab "Releases" (di panel sebelah kanan halaman utama repositori) digunakan untuk mengemas dan menerbitkan versi resmi perangkat lunak beserta catatan perubahan (Release Notes) dan berkas instalasi biner (seperti `.zip`, `.exe`, atau `.apk`). Klik "Create a new release", tentukan atau buat nomor "Tag version" (misalnya `v1.0.0` mengikuti Semantic Versioning), pilih target branch, tulis ringkasan fitur dan perbaikan bug (atau klik "Generate release notes" agar GitHub merangkum daftar PR otomatis), lampirkan berkas rilis, lalu klik "Publish release".
+
+GITHUB - ARTIKEL 9 - GITHUB DISCUSSIONS UNTUK FORUM KOMUNITAS
+Selain Issues yang berfokus pada tugas dan bug, pemilik proyek dapat mengaktifkan tab "Discussions" di menu "Settings" -> "Features" untuk menyediakan forum tanya jawab, pengumuman, jajak pendapat, dan diskusi ide jangka panjang. Di dalam Discussions, kategori seperti "Q&A" memungkinkan pemilik repo atau anggota komunitas menandai satu komentar sebagai jawaban resmi ("Mark as answer"), sehingga pertanyaan yang sama tidak terus berulang di tab Issues.
+
+GITHUB - ARTIKEL 10 - CODEOWNERS TEMPLATES DAN KOLABORASI TIM
+Untuk proyek besar dengan banyak folder dan tim berbeda, berkas `CODEOWNERS` di dalam folder `.github/` otomatis menugaskan peninjau (reviewer) yang relevan setiap kali Pull Request menyentuh direktori tertentu. Selain itu, berkas `.github/pull_request_template.md` dan folder `.github/ISSUE_TEMPLATE/` menyediakan kerangka formulir standar sehingga setiap kontributor mengisi langkah reproduksi bug atau daftar periksa pengujian secara seragam sebelum mengirimkan Issue atau PR.
+
+GITHUB - ARTIKEL 11 - MERGE CONFLICTS DAN CARA MENYELESAIKANNYA
+"Merge conflict" terjadi ketika dua branch mengubah baris yang sama pada berkas yang sama sehingga Git tidak bisa menggabungkannya secara otomatis di dalam Pull Request. Pada halaman PR yang berkonflik, tombol "Merge" akan nonaktif dan muncul tombol "Resolve conflicts" untuk kasus sederhana langsung di web editor GitHub (menghapus penanda `<<<<<<<`, `=======`, dan `>>>>>>>` lalu memilih kode final yang benar, kemudian klik "Mark as resolved" dan "Commit merge"), atau diselesaikan secara lokal lewat Git sebelum di-push ulang.
+
+GITHUB - ARTIKEL 12 - GITHUB CODESPACES DAN EDITOR WEB GITHUB DEV
+GitHub menyediakan cara menyunting kode tanpa perlu menginstal apa pun di komputer lokal. Dengan menekan tombol titik (.) di keyboard saat membuka halaman repositori mana saja (atau mengganti `github.com` menjadi `github.dev`), browser langsung membuka editor VS Code ringan berbasis web untuk mengedit berkas dan melakukan commit cepat. Untuk pengembangan penuh yang membutuhkan terminal, kompilasi, dan menjalankan server, fitur "GitHub Codespaces" (tombol hijau "<> Code" -> tab "Codespaces") meluncurkan lingkungan kontainer cloud lengkap dalam hitungan detik.

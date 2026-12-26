@@ -25,3 +25,16 @@ Fitur Jadwal Janji Temu memungkinkan orang lain memesan slot waktu kosong di kal
 
 GOOGLE CALENDAR - ARTIKEL 8 - PINTASAN KEYBOARD GOOGLE CALENDAR
 Navigasi kalender di komputer menjadi lebih cepat dengan pintasan keyboard setelah fitur pintasan diaktifkan di menu Setelan. Tekan tombol C atau Ctrl+N untuk membuat acara baru, Ctrl+E untuk mengedit acara, dan tombol Delete atau Backspace untuk menghapus acara yang dipilih. Untuk berpindah tampilan, gunakan angka 1 (atau Ctrl+1) untuk tampilan hari, 2 untuk minggu, 3 untuk bulan, dan T untuk langsung kembali ke hari ini. Tombol / (garis miring) atau Ctrl+F membuka kolom pencarian kalender.
+
+
+GOOGLE CALENDAR - ARTIKEL 9 - JAM KERJA WORKING HOURS DAN WORKING LOCATION
+Pengguna akun Google Workspace dapat menetapkan jam kerja rutin serta lokasi kerja (kantor atau rumah) di Google Calendar agar rekan tim mengetahui kapan Anda tersedia untuk rapat. Buka menu "Settings" (ikon roda gigi) -> "General" -> "Working hours & location", centang "Enable working hours", lalu atur hari dan rentang jam kerja beserta lokasi harian ("Office", "Home", atau "Unspecified"). Jika ada rekan yang mencoba mengundang rapat di luar jam kerja Anda, Google Calendar akan menampilkan peringatan bahwa waktu tersebut berada di luar jam kerja Anda.
+
+GOOGLE CALENDAR - ARTIKEL 10 - BERLANGGANAN KALENDER PUBLIK DAN HARI LIBUR
+Selain membuat kalender sendiri, pengguna dapat menambahkan kalender hari libur nasional, jadwal tim olahraga, atau kalender eksternal berformat iCal (.ics). Di panel kiri bagian "Other calendars", klik ikon tambah (+) lalu pilih "Browse calendars of interest" untuk mengaktifkan kalender hari libur regional (seperti Hari Libur di Indonesia) atau fase bulan. Untuk berlangganan kalender eksternal dari situs web lain, pilih "From URL" lalu tempelkan tautan `.ics` yang tersedia, atau pilih "Import" untuk mengunggah berkas `.ics` atau `.csv` secara manual.
+
+GOOGLE CALENDAR - ARTIKEL 11 - AGENDA HARIAN DAN PENGATURAN TAMPILAN KALENDER
+Agar tidak melewatkan jadwal pagi, buka menu "Settings" -> pilih kalender Anda di bawah "Settings for my calendars" -> "Other notifications" -> aktifkan "Daily agenda" menjadi "Email" sehingga Google Calendar mengirimkan ringkasan seluruh jadwal hari itu ke Gmail setiap pukul 5 pagi. Pengguna juga dapat menyesuaikan tampilan kalender dari bilah atas untuk beralih antara "Day", "Week", "Month", "Year", "Schedule" (daftar agenda), atau "4 days", serta menyembunyikan akhir pekan ("Show weekends") atau acara yang ditolak ("Show declined events") di menu Setelan.
+
+GOOGLE CALENDAR - ARTIKEL 12 - TRANSFER KEPEMILIKAN DAN PULIHKAN ACARA TERHAPUS
+Jika seorang pemilik acara atau kalender berpindah divisi, kepemilikan acara dapat dipindahkan dengan membuka detail acara -> ikon titik tiga ("More actions") -> "Change owner", lalu memasukkan email pemilik baru. Apabila sebuah acara tidak sengaja terhapus dari kalender, acara tersebut masih tersimpan di tempat sampah selama 30 hari: klik ikon roda gigi "Settings" di pojok kanan atas lalu pilih "Trash", pilih kalender yang sesuai, centang acara yang terhapus, dan klik ikon panah melingkar ("Restore") untuk mengembalikannya.

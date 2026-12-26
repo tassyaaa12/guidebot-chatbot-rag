@@ -1,0 +1,31 @@
+PANDUAN PENGGUNA APLIKASI GOOGLE CHAT
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GOOGLE CHAT - ARTIKEL 1 - PESAN LANGSUNG DAN CHAT GRUP
+Google Chat dapat diakses melalui chat.google.com, aplikasi desktop/seluler, atau langsung dari panel samping di Gmail. Untuk memulai percakapan pribadi satu lawan satu maupun grup kecil, klik tombol "New chat" di pojok kiri atas, lalu ketik nama atau alamat email satu atau lebih rekan kerja. Ketik pesan di kotak bagian bawah lalu tekan Enter untuk mengirim (atau Shift+Enter untuk membuat baris baru). Pada jendela chat, pengguna dapat memformat teks menjadi tebal, miring, atau daftar berpoin lewat ikon "Formatting", menambahkan emoji dan GIF, serta mengedit atau menghapus pesan yang sudah terkirim melalui menu titik tiga saat mengarahkan kursor ke pesan.
+
+GOOGLE CHAT - ARTIKEL 2 - MEMBUAT DAN MENGELOLA SPACES
+"Spaces" adalah ruang diskusi khusus di Google Chat untuk kolaborasi tim berdasarkan proyek, departemen, atau topik tertentu. Untuk membuat ruang baru, klik "New chat" lalu pilih "Create a space", isi nama ruang, deskripsi singkat, serta pilih tingkat akses apakah terbatas untuk anggota yang diundang atau terbuka bagi seluruh organisasi. Di dalam sebuah Space, percakapan terorganisasi rapi bersama dua tab pendamping di bagian atas, yaitu tab "Shared" (atau "Files") untuk melihat seluruh berkas yang pernah dibagikan dan tab "Tasks" untuk membuat serta menugaskan pekerjaan langsung kepada anggota ruang.
+
+GOOGLE CHAT - ARTIKEL 3 - RANGKAIAN PESAN THREADS DAN MENTION
+Pada ruang diskusi yang ramai, fitur Threads memisahkan balasan berdasarkan topik agar percakapan utama tidak tercampur aduk. Arahkan kursor ke pesan yang ingin dibalas lalu klik ikon "Reply in thread" untuk menulis tanggapan di utas khusus pesan tersebut. Pengguna juga dapat mengikuti ("Follow") atau berhenti mengikuti thread tertentu agar hanya menerima notifikasi pada topik yang relevan. Untuk menarik perhatian rekan kerja agar mendapat pemberitahuan khusus, ketik simbol @ diikuti nama pengguna (misalnya @Budi) atau gunakan @all untuk memberi tahu seluruh anggota yang ada di dalam Space tersebut.
+
+GOOGLE CHAT - ARTIKEL 4 - BERBAGI BERKAS GOOGLE DRIVE DAN PANGGILAN MEET
+Google Chat terintegrasi erat dengan Google Drive dan Google Meet untuk mempercepat kolaborasi tanpa berpindah aplikasi. Untuk melampirkan berkas dari komputer atau Google Drive, klik ikon tambah (+) atau ikon Google Drive di sebelah kolom ketik pesan; saat membagikan tautan Drive, Google Chat otomatis memeriksa apakah semua anggota ruang sudah memiliki izin akses dan menawarkan pengaturan izin secara langsung. Untuk beralih dari chat teks ke rapat video instan, klik ikon kamera video ("Add video meeting") di bilah ketik pesan guna mengirimkan tautan Google Meet langsung ke percakapan.
+
+GOOGLE CHAT - ARTIKEL 5 - STATUS KETERSEDIAAN DAN NOTIFIKASI
+Pengguna dapat mengatur status ketersediaan di bagian atas antarmuka Google Chat menjadi "Active", "Do not disturb" (Jangan ganggu), atau "Away". Saat memilih "Do not disturb", seluruh notifikasi pesan masuk dijeda selama durasi tertentu (misalnya 30 menit, 1 jam, atau hingga jadwal tertentu) agar pengguna bisa fokus bekerja. Tersedia pula fitur status kustom untuk menuliskan keterangan seperti sedang rapat atau cuti. Preferensi notifikasi dapat diatur secara global melalui ikon roda gigi "Settings", atau khusus per percakapan lewat menu titik tiga di samping nama Space atau kontak.
+
+GOOGLE CHAT - ARTIKEL 6 - PENCARIAN PESAN DAN PENGGUNAAN APPS BOT
+Kotak pencarian di bagian atas Google Chat memungkinkan pengguna menemukan pesan lama, berkas, atau nama anggota dengan cepat. Klik ikon filter di sebelah kanan kotak pencarian untuk menyaring hasil berdasarkan pengirim ("From"), percakapan atau Space tertentu, rentang tanggal, maupun apakah pesan memuat lampiran atau tautan. Selain berkomunikasi dengan manusia, pengguna juga dapat menambahkan aplikasi atau bot resmi (seperti Google Drive bot, Asana, atau Trello) ke dalam chat atau Space dengan mengetik @ diikuti nama aplikasi atau memilih "Add apps" pada menu Space guna menerima notifikasi otomatis dan menjalankan perintah cepat.
+
+
+GOOGLE CHAT - ARTIKEL 7 - MENGATUR PERAN ADMIN DAN IZIN DI SPACES
+Pada ruang diskusi "Spaces", pembuat ruang otomatis menjadi "Space manager" yang dapat menunjuk anggota lain sebagai manajer tambahan lewat menu daftar anggota ("Manage members"). Melalui menu "Space settings", manajer dapat mengatur izin siapa yang boleh mengubah detail ruang, menambah atau menghapus anggota, menyematkan pesan, serta memilih apakah pesan baru dapat dikirim oleh semua anggota atau hanya manajer ruang (mode pengumuman). Di Space bertipe "Announcement" atau besar, hal ini menjaga alur informasi tetap tertib.
+
+GOOGLE CHAT - ARTIKEL 8 - MENYEMATKAN PESAN DAN MENGELOLA TUGAS SPACE
+Pesan penting berisi tautan referensi atau kesepakatan rapat di dalam Space dapat disematkan agar mudah ditemukan seluruh anggota: arahkan kursor ke pesan, klik ikon titik tiga ("More actions"), lalu pilih "Pin" (atau "Pin to top"). Seluruh pesan tersemat tampil di ikon paku payung di pojok kanan atas Space. Sementara itu, pada tab "Tasks" di bagian atas Space, anggota dapat menekan "+ Add space task" untuk membuat daftar tugas proyek bersama, menetapkan tenggat waktu, dan menugaskannya ke anggota ruang tertentu yang otomatis tersinkronisasi ke Google Tasks pribadi mereka.
+
+GOOGLE CHAT - ARTIKEL 9 - PINTASAN KEYBOARD DAN FORMAT PESAN CEPAT
+Google Chat di browser web dan aplikasi desktop mendukung pemformatan teks cepat gaya Markdown saat mengetik pesan: gunakan tanda bintang `*tebal*`, garis bawah `_miring_`, tilde `~coret~`, serta tanda petik terbalik `` `kode` `` untuk potongan kode atau tiga tanda petik terbalik ```` ``` ```` untuk blok kode multi-baris. Untuk navigasi cepat, tekan tombol `/` untuk langsung memfokuskan kursor ke kotak pencarian pesan, tekan Ctrl+K (atau Cmd+K) untuk melompat antar DM dan Space, serta tekan tombol panah atas di kotak ketik kosong untuk langsung menyunting pesan terakhir yang Anda kirim.

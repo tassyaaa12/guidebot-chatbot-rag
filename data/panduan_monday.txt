@@ -1,0 +1,34 @@
+PANDUAN PENGGUNA APLIKASI MONDAY
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+MONDAY - ARTIKEL 1 - MEMAHAMI BOARD GROUP ITEM DAN COLUMN
+Monday.com adalah Work OS visual yang menyusun proyek dalam bentuk tabel interaktif bernama "Board". Setiap Board dibagi menjadi beberapa "Groups" (kelompok baris berwarna) untuk memisahkan fase proyek, bulan, atau kategori. Di dalam setiap group terdapat baris pekerjaan yang disebut "Items" (dan dapat diperluas menjadi "Subitems"), serta berbagai tipe kolom ("Columns") seperti Status, People, Date, Timeline, Numbers, dan Dropdown yang membuat papan kerja mudah dibaca sekilas.
+
+MONDAY - ARTIKEL 2 - MENYESUAIKAN KOLOM STATUS DAN TEMPLATE BOARD
+Untuk memulai dengan cepat, klik tombol "+" di panel kiri lalu pilih "New Board" dari awal atau jelajahi "Template Center" yang menyediakan ratusan template untuk pemasaran, HR, penjualan CRM, dan proyek IT. Pada papan kerja, klik ikon "+" di ujung kanan header tabel untuk menambahkan kolom baru sesuai kebutuhan data, serta klik label di kolom "Status" lalu pilih "Edit Labels" guna mengubah teks maupun warna kategori status seperti "Working on it", "Stuck", dan "Done".
+
+MONDAY - ARTIKEL 3 - BERAGAM TAMPILAN KANBAN TIMELINE GANTT DAN WORKLOAD
+Setiap board di Monday.com dapat dilihat dalam berbagai sudut pandang melalui tombol "+ Add View" di bagian atas board. Tampilan "Kanban" mengelompokkan item sebagai kartu berdasarkan kolom Status. Tampilan "Timeline" dan "Gantt" memvisualisasikan jadwal proyek serta ketergantungan antar tugas dalam garis waktu. Tampilan "Calendar" menampilkan jadwal berdasarkan tanggal, sedangkan tampilan "Workload" membantu manajer melihat distribusi jam kerja atau jumlah tugas setiap anggota tim agar tidak kelebihan beban.
+
+MONDAY - ARTIKEL 4 - KOMUNIKASI DI DALAM UPDATES SECTION
+Agar diskusi proyek tidak tercecer di email, klik ikon gelembung percakapan pada sebuah Item untuk membuka panel "Updates". Di sini anggota tim dapat menulis pembaruan progres, melampirkan berkas, menyebut rekan kerja dengan @mention, dan membalas pesan secara berutas. Semua pembaruan yang berkaitan dengan Anda muncul di ikon lonceng "Notifications" serta tab "My Work" yang merangkum seluruh tugas yang ditugaskan kepada Anda dari berbagai board.
+
+MONDAY - ARTIKEL 5 - OTOMATISASI RECIPES DAN INTEGRASI EKSTERNAL
+Monday.com memiliki pembuat otomatisasi tanpa kode melalui tombol "Automate" di pojok kanan atas board. Pengguna tinggal memilih resep ("Recipes") berpola "When this happens, then do this", misalnya "When Status changes to Done, notify Someone" atau "When Date arrives, move item to Group". Di sebelahnya terdapat tombol "Integrate" untuk menghubungkan board secara langsung dengan Slack, Gmail, Outlook, Zoom, Google Calendar, maupun Jira.
+
+MONDAY - ARTIKEL 6 - DASHBOARDS UNTUK RINGKASAN LINTAS BOARD
+Menu "Dashboards" memungkinkan manajer menggabungkan data dari beberapa board sekaligus ke dalam satu layar laporan visual. Klik "+" di sidebar kiri dan pilih "New Dashboard", hubungkan board sumber yang diinginkan, lalu klik "+ Add Widget" untuk menambahkan grafik batang/lingkaran ("Chart"), angka ringkasan ("Numbers"), status baterai progres ("Battery"), maupun "Workload". Dasbor diperbarui secara real-time setiap kali ada perubahan di board sumber.
+
+
+MONDAY - ARTIKEL 7 - KOLOM FORMULA MIRROR DAN CONNECT BOARDS
+Untuk menghubungkan data antar papan di Monday.com tanpa duplikasi manual, tambahkan kolom "Connect boards" guna menautkan satu Item di papan Proyek ke Item terkait di papan Klien atau Anggaran. Setelah terhubung, tambahkan kolom "Mirror" untuk menampilkan nilai dari papan lain secara otomatis (seperti status, tanggal, atau nomor kontak). Sementara itu, kolom "Formula" (tersedia di paket Pro ke atas) mendukung perhitungan matematis, logika `IF`, serta manipulasi tanggal dan teks antar kolom di baris yang sama layaknya spreadsheet.
+
+MONDAY - ARTIKEL 8 - WORKFORMS UNTUK PENGUMPULAN DATA OTOMATIS
+Setiap board di Monday.com dapat diubah menjadi formulir daring yang rapi melalui tombol "+ Add View" -> "Form" ("WorkForms"). Setiap kolom pada board otomatis menjadi pertanyaan formulir yang bisa diatur teks pertanyaannya, dijadikan wajib diisi ("Required"), diberi logika kondisional untuk menampilkan pertanyaan lanjutan sesuai jawaban, serta disesuaikan logo dan warna temanya. Setelah tautan formulir dibagikan ke pelanggan atau tim lain, setiap kiriman formulir langsung membuat Item baru di board tujuan.
+
+MONDAY - ARTIKEL 9 - SUBITEMS DEPENDENCIES DAN TIME TRACKING
+Pekerjaan besar di satu Item dapat dipecah menjadi beberapa "Subitems" dengan mengeklik ikon panah di sebelah kiri nama Item atau melalui menu klik kanan -> "Add subitem"; setiap subitem memiliki kolom Status, People, dan Date tersendiri. Untuk proyek berurutan, tambahkan kolom "Dependency" agar keterlambatan satu Item otomatis menggeser tanggal Item berikutnya di Gantt/Timeline. Tersedia pula kolom "Time Tracking" dengan tombol Play/Pause untuk mencatat durasi pengerjaan setiap tugas secara akurat.
+
+MONDAY - ARTIKEL 10 - PINTASAN KEYBOARD DAN SEARCH EVERYTHING
+Monday.com menyediakan fitur "Search Everything" (ikon kaca pembesar di bilah kiri atau pintasan Ctrl+K / Cmd+K pada Quick Search) untuk mencari nama Item, teks di dalam Updates, berkas terlampir, atau nama Board di seluruh Workspace sekaligus, lengkap dengan filter berdasarkan orang, status, dan tanggal. Tekan tombol B untuk membuka daftar board dengan cepat, serta gunakan Ctrl+C dan Ctrl+V pada sel kolom di tabel board untuk menyalin nilai status atau tanggal ke baris lain secara efisien.

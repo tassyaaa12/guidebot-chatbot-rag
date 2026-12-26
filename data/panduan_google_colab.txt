@@ -1,0 +1,34 @@
+PANDUAN PENGGUNA APLIKASI GOOGLE COLAB
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GOOGLE COLAB - ARTIKEL 1 - MEMBUAT NOTEBOOK DAN MENGAKSES GPU TPU GRATIS
+Google Colaboratory (Colab) di colab.research.google.com memungkinkan siapa saja menulis dan menjalankan kode Python langsung dari browser tanpa instalasi lokal, lengkap dengan akses gratis ke akselerator komputasi GPU dan TPU di cloud Google. Klik "File" -> "New notebook" untuk membuat dokumen `.ipynb` yang otomatis tersimpan di folder "Colab Notebooks" pada Google Drive. Untuk mengaktifkan GPU (misalnya NVIDIA T4) guna melatih model deep learning, buka menu "Runtime" -> "Change runtime type", pilih "T4 GPU" atau "TPU" pada bagian Hardware accelerator, lalu klik "Save".
+
+GOOGLE COLAB - ARTIKEL 2 - MENGHUBUNGKAN GOOGLE DRIVE DAN MENGUNGGAH FILE
+Karena sesi mesin virtual Colab bersifat sementara dan berkas lokal di dalamnya terhapus setelah sesi berakhir, dataset penting sebaiknya disimpan di Google Drive. Buka panel "Files" (ikon folder di sidebar kiri) lalu klik tombol "Mount Drive", atau jalankan kode Python `from google.colab import drive; drive.mount('/content/drive')` dan berikan izin akses; seluruh folder Drive Anda langsung dapat diakses melalui jalur `/content/drive/MyDrive/`. Untuk mengunggah berkas cepat sementara dari komputer, seret berkas ke panel Files atau gunakan `from google.colab import files; uploaded = files.upload()`.
+
+GOOGLE COLAB - ARTIKEL 3 - MEMASANG PUSTAKA PYTHON DAN MENJALANKAN SEL
+Lingkungan Colab sudah membawa ratusan pustaka data science populer seperti NumPy, Pandas, Matplotlib, Scikit-learn, PyTorch, dan TensorFlow secara bawaan. Jika membutuhkan pustaka tambahan yang belum terpasang, jalankan perintah pip diawali tanda seru di dalam sel kode, misalnya `!pip install transformers langchain`. Untuk menjalankan sel, tekan Shift+Enter, atau buka menu "Runtime" -> "Run all" untuk mengeksekusi seluruh notebook dari atas ke bawah. Pantau penggunaan RAM dan Disk di pojok kanan atas layar setiap saat agar tidak melebihi batas kuota sesi.
+
+GOOGLE COLAB - ARTIKEL 4 - FORM FIELDS SECRETS DAN DATA TABLE INTERAKTIF
+Colab memiliki fitur khusus untuk membuat notebook lebih rapi dan aman saat dibagikan. Tambahkan komentar `#@param {type:"string"}` di sebelah variabel Python untuk memunculkan formulir input interaktif di sisi kanan sel tanpa harus menyunting kode. Untuk menyimpan kunci API rahasia (seperti `OPENAI_API_KEY` atau token Hugging Face) secara aman tanpa menuliskannya di dalam kode, buka ikon kunci ("Secrets") di sidebar kiri, simpan nama dan nilainya, lalu baca di Python lewat `from google.colab import userdata; userdata.get('NAMA_SECRET')`.
+
+GOOGLE COLAB - ARTIKEL 5 - BERBAGI KOLABORASI DAN INTEGRASI GITHUB
+Layaknya Google Docs, notebook Colab dapat dibagikan kepada rekan tim atau dosen lewat tombol "Share" di pojok kanan atas dengan izin "Viewer", "Commenter", atau "Editor" sehingga kolaborator bisa memberi komentar langsung pada sel kode tertentu. Selain itu, Colab terhubung langsung dengan GitHub: buka "File" -> "Open notebook" -> tab "GitHub" untuk memuat notebook langsung dari repositori publik maupun privat, serta gunakan "File" -> "Save a copy in GitHub" untuk mengirim perubahan notebook Anda sebagai commit ke repositori GitHub.
+
+
+GOOGLE COLAB - ARTIKEL 6 - INTERACTIVE DATA TABLE DAN AI CODE ASSISTANT
+Saat menampilkan DataFrame Pandas di Google Colab, Colab otomatis menyediakan tombol ikon tongkat ajaib ("Convert to interactive table") di sudut kanan atas tabel output untuk mengaktifkan pengurutan kolom, penyaringan nilai, serta paginasi tanpa menulis kode tambahan. Selain itu, Colab menyertakan asisten AI terintegrasi ("Generate" / Gemini di Colab) yang memungkinkan pengguna mengetik instruksi dalam bahasa alami untuk menghasilkan potongan kode Python, menjelaskan pesan error yang muncul di bawah sel lewat tombol "Explain error", serta memberi saran pelengkap kode otomatis saat mengetik.
+
+GOOGLE COLAB - ARTIKEL 7 - MENYIMPAN REVISI DAN RIWAYAT VERSI COLAB
+Seperti Google Docs, setiap perubahan pada notebook Colab tersimpan otomatis ke Google Drive, dan pengguna dapat meninjau riwayat perubahan melalui menu "File" -> "Revision history" untuk melihat siapa yang mengubah sel tertentu dan memulihkan versi sebelumnya bila diperlukan. Jika ingin membuat titik simpan manual sebelum bereksperimen mengubah arsitektur model, klik "File" -> "Save and pin revision" agar versi stabil tersebut ditandai khusus dan tidak tenggelam oleh penyimpanan otomatis berikutnya.
+
+GOOGLE COLAB - ARTIKEL 8 - MEMANTAU SUMBER DAYA RAM DISK DAN BATAS SESI
+Di pojok kanan atas notebook Colab terdapat indikator grafik batang "RAM" dan "Disk"; mengekliknya akan membuka panel "Resources" yang menampilkan rincian System RAM, GPU RAM (VRAM), dan ruang Disk yang sedang terpakai. Pada versi gratis, sesi runtime memiliki batas waktu idle (terputus jika dibiarkan tidak aktif) dan batas durasi maksimal per sesi, sedangkan pengguna paket Colab Pro atau Pay As You Go mendapatkan Compute Units untuk akses GPU lebih kuat (seperti L4 atau A100), High-RAM, serta eksekusi latar belakang ("Background execution") agar pelatihan model tetap berjalan meski tab browser ditutup.
+
+GOOGLE COLAB - ARTIKEL 9 - MENGUNDUH HASIL MODEL DAN EKSPOR KE PY IPYNB
+Setelah selesai melatih model machine learning atau menghasilkan file output di Colab, unduh hasilnya ke komputer lokal dengan klik kanan berkas di panel "Files" sebelah kiri -> "Download", atau melalui kode Python `from google.colab import files; files.download('model.pkl')`. Untuk mengekspor seluruh notebook ke komputer, buka menu "File" -> "Download" lalu pilih "Download .ipynb" (format notebook standar) atau "Download .py" (skrip Python bersih tanpa output sel).
+
+GOOGLE COLAB - ARTIKEL 10 - MENJALANKAN PERINTAH SHELL DAN TENSORBOARD
+Colab mendukung eksekusi perintah Linux Ubuntu langsung di sel kode dengan awalan tanda seru `!` (seperti `!nvidia-smi` untuk mengecek tipe GPU yang didapat atau `!unzip dataset.zip`) maupun sel bash penuh menggunakan `%%bash`. Untuk memantau grafik kurva loss dan akurasi selama pelatihan model PyTorch atau TensorFlow secara visual di dalam notebook, muat ekstensi TensorBoard dengan menjalankan `%load_ext tensorboard` diikuti `%tensorboard --logdir logs/`.

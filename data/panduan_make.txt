@@ -1,0 +1,22 @@
+PANDUAN PENGGUNA APLIKASI MAKE
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+MAKE - ARTIKEL 1 - MEMBUAT SCENARIO MODULES DAN VISUAL WORKFLOW
+Make (sebelumnya Integromat) adalah platform otomatisasi visual tanpa kode yang terkenal dengan kanvas alur kerja berbentuk gelembung-gelembung terhubung ("Modules"). Klik "+ Create a new scenario" untuk membuka kanvas editor, klik ikon "+" besar di tengah untuk memilih aplikasi pemicu pertama (misalnya Google Sheets "Watch New Rows" atau Webhook kustom), lalu klik "+" di sisi kanan modul untuk menyambungkan modul aksi berikutnya seperti Telegram, Notion, OpenAI, atau HTTP Request. Klik "Run once" di pojok kiri bawah untuk menguji aliran data secara visual dan melihat gelembung angka output di tiap modul.
+
+MAKE - ARTIKEL 2 - ROUTER PERCABANGAN FILTERS DAN ERROR HANDLERS
+Keunggulan utama Make dibanding alat otomatisasi linear biasa adalah fleksibilitas diagramnya. Klik di antara dua modul untuk memasang "Filter" dengan kondisi logis yang menyaring bundel data sebelum melangkah ke modul berikutnya. Tambahkan modul "Router" (dari menu Flow Control) untuk memecah satu aliran data menjadi banyak cabang paralel sekaligus (misalnya cabang 1 menyimpan ke Airtable, cabang 2 mengirim PDF ke email, dan cabang 3 mengirim ringkasan ke Slack). Untuk keandalan produksi, klik kanan modul dan pilih "Add error handler" (seperti Ignore, Resume, atau Break) agar skenario tidak berhenti total saat API eksternal mengalami gangguan sesaat.
+
+MAKE - ARTIKEL 3 - DATA STORES ITERATOR AGGREGATOR DAN JADWAL SCENARIO
+Make menyediakan modul "Flow Control" tingkat lanjut seperti "Iterator" (memecah array berisi banyak item lampiran atau baris pesanan menjadi bundel terpisah untuk diproses satu per satu) dan "Aggregator" (menggabungkan kembali hasil proses menjadi satu daftar atau teks ringkasan). Di bagian bawah kanvas editor, atur sakelar "Scheduling" menjadi ON dan tentukan interval pengecekan (misalnya setiap 15 menit, setiap hari jam 08:00, atau instan untuk pemicu Webhook) agar skenario berjalan otomatis di cloud.
+
+
+MAKE - ARTIKEL 4 - WEBHOOKS INSTAN DAN CUSTOM API HTTP REQUESTS
+Meskipun Make mendukung lebih dari seribu integrasi aplikasi bawaan, Anda dapat menghubungkan aplikasi apa saja yang memiliki REST API menggunakan modul "Webhooks" ("Custom webhook" untuk menerima data real-time seketika saat peristiwa terjadi, dan "Webhook response" untuk mengembalikan balasan JSON) serta modul "HTTP" ("Make a request") untuk memanggil endpoint `GET`, `POST`, `PUT`, atau `DELETE` lengkap dengan header otorisasi Bearer Token dan payload JSON kustom.
+
+MAKE - ARTIKEL 5 - TEXT PARSER JSON PARSER DAN DATA MAPPING
+Saat menyambungkan dua modul di Make, mengeklik kolom input akan memunculkan panel pemetaan ("Mapping") yang menampilkan seluruh variabel output dari modul-modul sebelumnya lengkap dengan fungsi transformasi teks, tanggal (`formatDate`), matematika, dan array (`map`, `get`). Jika API mengembalikan teks JSON mentah atau HTML email yang perlu diekstrak, gunakan modul "JSON" ("Parse JSON") atau "Text parser" ("Match pattern" dengan Regex) agar setiap nilainya menjadi variabel terpisah yang mudah dipetakan.
+
+MAKE - ARTIKEL 6 - SCENARIO INPUTS TEAM ROLES DAN INCOMPLETE EXECUTIONS
+Untuk memantau konsumsi operasi ("Operations") dan menjaga keandalan skenario, buka tab "History" pada skenario untuk melihat rincian input dan output tiap modul pada setiap eksekusi. Aktifkan opsi "Allow storing of incomplete executions" di Scenario settings (ikon roda gigi di bilah bawah) agar bila modul di tengah alur gagal karena server tujuan sedang down, Make menyimpan bundel data di titik gagal tersebut sehingga dapat diproses ulang tanpa kehilangan data.

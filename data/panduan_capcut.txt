@@ -1,0 +1,28 @@
+PANDUAN PENGGUNA APLIKASI CAPCUT
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+CAPCUT - ARTIKEL 1 - MEMBUAT PROYEK MEMOTONG KLIP DAN TIMELINE
+CapCut adalah editor video populer yang tersedia di perangkat seluler, aplikasi desktop (Windows/Mac), dan browser web. Klik "Create project" untuk membuka ruang kerja yang terdiri dari panel Media di kiri atas, pemutar pratinjau (Player) di kanan atas, dan garis waktu (Timeline) di bagian bawah. Seret klip video atau foto dari panel Media ke trek utama Timeline. Untuk memotong bagian video yang tidak diinginkan, arahkan garis vertikal Playhead ke titik potong lalu klik ikon "Split" (atau tekan Ctrl+B di desktop), kemudian pilih potongan yang tidak dipakai dan tekan Delete.
+
+CAPCUT - ARTIKEL 2 - MENAMBAH TEKS SUBTITLE OTOMATIS DAN STICKERS
+Untuk menambahkan judul atau keterangan di atas video, buka tab "Text" di panel kiri atas lalu klik "Default text" atau pilih gaya dari "Text templates". Fitur unggulan CapCut adalah "Auto captions" (di tab Text -> "Auto captions"): pilih bahasa ucapan di video lalu klik "Generate" agar CapCut otomatis mentranskripsikan suara menjadi teks subtitle yang tersinkronisasi tepat di Timeline dan mudah diedit ejaannya maupun gaya hurufnya. Tersedia pula tab "Stickers" untuk animasi ikon dan panah penunjuk.
+
+CAPCUT - ARTIKEL 3 - TRANSISI EFEK FILTER DAN KECEPATAN VIDEO
+Agar perpindahan antar dua klip terasa mulus atau dinamis, buka tab "Transitions" di panel kiri lalu seret efek transisi (seperti Dissolve, Pull in, atau Camera) ke garis sambungan di antara dua klip pada Timeline. Untuk mempercantik warna dan suasana video, gunakan tab "Filters" atau tab "Adjustment" di panel kanan untuk mengatur Brightness, Contrast, Saturation, dan Sharpen. Jika ingin mempercepat (timelapse) atau memperlambat (slow motion) klip, klik klip di Timeline lalu buka tab "Speed" di panel kanan untuk memilih kecepatan "Normal" atau "Curve".
+
+CAPCUT - ARTIKEL 4 - AUDIO MUSIK KEYFRAMES DAN EKSPOR VIDEO HD
+Buka tab "Audio" untuk menambahkan musik latar bebas royalti atau efek suara ke trek audio di bawah video, lalu atur volume serta efek "Fade in" dan "Fade out" pada panel kanan agar suara masuk dan keluar secara halus. Untuk menganimasikan ukuran atau posisi teks/gambar seiring waktu, gunakan tombol ikon wajik "Keyframe" di panel kanan saat menggeser Playhead. Setelah selesai menyunting, klik tombol "Export" di pojok kanan atas, tentukan judul berkas, resolusi (1080p atau 4K), frame rate (30fps/60fps), dan format MP4 sebelum menekan "Export".
+
+
+CAPCUT - ARTIKEL 5 - MENGHAPUS LATAR BELAKANG VIDEO DAN CHROMA KEY
+CapCut mempermudah penghapusan latar belakang video tanpa memerlukan perangkat lunak efek visual yang rumit. Pilih klip video di Timeline, buka panel kanan -> tab "Video" -> "Cutout" (atau "Remove BG" di seluler). Gunakan "Auto cutout" untuk memisahkan subjek manusia secara otomatis berbasis AI, atau centang "Chroma key" bila merekam di depan layar hijau (green screen), gunakan alat pipet ("Color picker") untuk memilih warna hijau latar, lalu geser "Strength" dan "Shadow" hingga tepi subjek bersih menyatu dengan latar belakang baru di trek bawahnya.
+
+CAPCUT - ARTIKEL 6 - TEXT TO SPEECH VOICEOVER DAN EFEK SUARA AI
+Ketika tidak ingin merekam suara sendiri untuk video narasi atau konten pendek, ketik teks pada trek Text di Timeline lalu klik tab "Text-to-speech" di panel kanan atas. Pilih karakter suara pria atau wanita dalam bahasa Indonesia maupun Inggris, tekan "Start reading" untuk menghasilkan berkas audio narasi otomatis di trek Timeline. Di tab "Audio" -> "Voice changer" atau tab Audio -> "Reduce noise" pada klip video, pengguna juga dapat mengubah karakter suara atau membersihkan suara angin dan dengung ruangan dari rekaman kamera.
+
+CAPCUT - ARTIKEL 7 - RASIO ASPEK REELS TIKTOK DAN COMPOUND CLIP
+Satu proyek video di CapCut dapat disesuaikan cepat untuk berbagai platform media sosial dengan mengeklik tombol "Ratio" di bawah pemutar pratinjau: pilih `16:9` untuk YouTube layar lebar, `9:16` untuk TikTok/Reels/Shorts vertikal, atau `1:1` untuk feed persegi. Jika susunan banyak klip, teks, dan stiker di Timeline sudah terlalu penuh dan ingin digabungkan agar mudah digeser atau diberi efek seragam sekaligus, sorot klip-klip tersebut -> klik kanan -> "Create compound clip" (dapat dipecah lagi kapan saja lewat "Undo compound clip").
+
+CAPCUT - ARTIKEL 8 - PELACAKAN GERAK MOTION TRACKING DAN FREEZE FRAME
+Untuk membuat stiker, teks, atau sensor blur mengikuti objek atau wajah yang bergerak di dalam video, pilih klip atau teks overlay lalu buka tab "Tracking" -> "Motion tracking" di panel kanan, arahkan kotak target ke objek di pemutar pratinjau, lalu klik "Start". Selain itu, jika ingin menghentikan gambar sesaat untuk memberi penekanan atau penjelasan pada satu momen, arahkan Playhead ke frame yang diinginkan lalu klik ikon "Freeze" di bilah alat atas Timeline untuk menyisipkan cuplikan foto diam berdurasi beberapa detik.

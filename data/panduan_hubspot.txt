@@ -1,0 +1,34 @@
+PANDUAN PENGGUNA APLIKASI HUBSPOT
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+HUBSPOT - ARTIKEL 1 - MENGELOLA CONTACTS COMPANIES DAN CRM
+HubSpot CRM adalah platform terpadu untuk mengelola hubungan pelanggan, pemasaran, penjualan, dan layanan pelanggan. Di menu "CRM" -> "Contacts", tim dapat menyimpan dan mencari profil setiap calon pelanggan (Leads) beserta riwayat email, panggilan telepon, catatan rapat, dan halaman web yang pernah dikunjungi dalam satu lini masa aktivitas. Setiap kontak dapat dihubungkan ke catatan "Companies" (perusahaan tempat kontak bekerja) agar tim penjualan melihat seluruh pemangku kepentingan di satu akun perusahaan sekaligus. Klik "Create contact" atau "Import" untuk mengunggah daftar pelanggan dari berkas CSV/Excel.
+
+HUBSPOT - ARTIKEL 2 - MELACAK PELUANG PENJUALAN DI DEALS PIPELINE
+Menu "CRM" -> "Deals" menampilkan papan kanban visual untuk memantau setiap peluang transaksi penjualan dari tahap awal hingga penutupan. Secara bawaan terdapat tahapan seperti "Appointment Scheduled", "Qualified to Buy", "Presentation Scheduled", "Decision Maker Bought-In", hingga "Closed Won" dan "Closed Lost" yang dapat disesuaikan di Settings. Cukup seret kartu Deal antar kolom saat negosiasi maju, isi nilai transaksi ("Amount") dan perkiraan tanggal tutup ("Close date"), sehingga manajer langsung melihat proyeksi pendapatan (Forecast) secara real-time.
+
+HUBSPOT - ARTIKEL 3 - EMAIL MARKETING FORMS DAN LANDING PAGES
+Pada HubSpot Marketing Hub, tim pemasaran dapat merancang kampanye buletin profesional melalui menu "Marketing" -> "Email" menggunakan editor drag-and-drop tanpa koding, memilih daftar penerima ("Lists"), melakukan uji A/B pada subjek email, dan memantau tingkat buka (Open Rate) serta klik tautan. Untuk menjaring prospek baru dari situs web, buat formulir melalui "Marketing" -> "Forms" dan halaman promosi lewat "Content" -> "Landing Pages"; setiap pengunjung yang mengisi formulir otomatis tercatat sebagai Contact baru di CRM.
+
+HUBSPOT - ARTIKEL 4 - WORKFLOWS OTOMATISASI DAN SEQUENCES
+Fitur "Workflows" (menu "Automation" -> "Workflows", tersedia di paket Professional ke atas) mengotomatiskan proses bisnis berulang berdasarkan pemicu (Enrollment triggers) seperti saat formulir diisi atau Deal berubah ke tahap tertentu - misalnya otomatis menugaskan prospek ke tim sales wilayah terkait, mengirim email tindak lanjut, atau memperbarui properti CRM. Sementara itu, fitur "Sequences" di Sales Hub memungkinkan tenaga penjual mengirim rangkaian email tindak lanjut pribadi yang terhubung ke Gmail/Outlook dan otomatis berhenti begitu prospek membalas email atau memesan jadwal rapat.
+
+HUBSPOT - ARTIKEL 5 - MEETING SCHEDULER TICKETS DAN DASHBOARDS
+HubSpot menyediakan alat penjadwalan rapat gratis ("Sales" -> "Meetings") yang terhubung ke Google Calendar atau Outlook; kirimkan tautan kalender Anda agar klien dapat memilih jam rapat kosong secara mandiri tanpa bolak-balik email. Untuk tim dukungan pelanggan, menu "CRM" -> "Tickets" melacak keluhan dan permintaan bantuan dari email atau live chat. Seluruh metrik pemasaran, performa tim penjualan, dan kecepatan penyelesaian tiket dapat digabungkan dalam laporan visual melalui menu "Reporting" -> "Dashboards".
+
+
+HUBSPOT - ARTIKEL 6 - LISTS STATIS DAN DINAMIS UNTUK SEGMENTASI
+Menu "CRM" -> "Lists" memungkinkan tim pemasaran dan penjualan mengelompokkan kontak atau perusahaan berdasarkan kriteria tertentu. Terdapat dua jenis daftar: "Active lists" yang anggotanya otomatis bertambah atau keluar secara real-time saat memenuhi syarat filter (misalnya kontak yang mengunduh e-book dalam 30 hari terakhir), dan "Static lists" yang isinya tetap seperti foto sesaat saat daftar dibuat (cocok untuk daftar peserta acara tertentu). Daftar ini langsung dipakai sebagai target penerima email marketing atau pemicu Workflows.
+
+HUBSPOT - ARTIKEL 7 - LIVE CHAT CHATFLOWS DAN SHARED INBOX
+Melalui menu "Conversations" -> "Inbox" dan "Chatflows", bisnis dapat memasang widget obrolan langsung (Live Chat) atau bot penjawab otomatis di situs web tanpa kode tambahan. Seluruh pesan masuk dari Live Chat, formulir web, email tim (`support@perusahaan.com`), dan Facebook Messenger terkumpul di satu "Conversations Inbox" bersama sehingga beberapa agen dapat membalas pelanggan, menugaskan percakapan ke rekan lain, atau langsung membuat Ticket bantuan dari jendela chat yang sama.
+
+HUBSPOT - ARTIKEL 8 - CUSTOM PROPERTIES DAN VALIDASI DATA CRM
+Meskipun HubSpot menyediakan ratusan properti bawaan untuk Contacts, Companies, dan Deals (seperti Nama, Email, Nomor Telepon, Industri), setiap bisnis memiliki kebutuhan data unik. Admin dapat membuka ikon roda gigi "Settings" -> "Properties" -> "Create property" untuk menambah kolom kustom baru dengan tipe Single-line text, Dropdown select, Date picker, maupun Calculation, serta menjadikannya kolom wajib isi saat tim sales membuat Deal baru agar kualitas data CRM tetap bersih.
+
+HUBSPOT - ARTIKEL 9 - SNIPPETS TEMPLATES DAN PELACAKAN EMAIL SALES
+Saat memasang ekstensi "HubSpot Sales" di Gmail atau Microsoft Outlook, tenaga penjual mendapat akses langsung ke tiga alat produktivitas di jendela tulis email. "Templates" menyimpan kerangka email penawaran siap pakai dengan token personalisasi nama prospek, "Snippets" menyimpan potongan teks pendek (seperti jawaban harga atau tautan brosur) yang dipanggil cepat dengan tanda pagar `#`, dan fitur "Track email" memberi notifikasi desktop instan begitu calon klien membuka email atau mengeklik tautan lampiran.
+
+HUBSPOT - ARTIKEL 10 - IMPOR EKSPOR DATA DAN PENGELOLAAN DUPLIKAT
+Untuk memindahkan data pelanggan dari spreadsheet lama, buka menu Contacts -> "Import" -> "Start an import", unggah berkas CSV/XLSX, lalu petakan setiap kolom berkas ke properti HubSpot yang sesuai; HubSpot otomatis mencocokkan berdasarkan alamat email agar tidak terjadi duplikasi kontak. Jika terlanjur ada kontak atau perusahaan ganda, menu "Actions" -> "Manage duplicates" (pada paket berbayar) memindai kemiripan nama/email dan menyediakan tombol "Merge" untuk menggabungkan riwayat kedua catatan menjadi satu.

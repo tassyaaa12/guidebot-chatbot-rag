@@ -1,0 +1,22 @@
+PANDUAN PENGGUNA APLIKASI MAILCHIMP
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+MAILCHIMP - ARTIKEL 1 - MENGELOLA AUDIENCE TAGS DAN SEGMENTS
+Mailchimp adalah platform pemasaran email dan otomatisasi populer untuk mengirim buletin dan kampanye promosi. Seluruh daftar pelanggan dan kontak disimpan di menu "Audience" -> "All contacts". Pengguna dapat mengimpor daftar kontak dari berkas CSV/Excel atau menghubungkan formulir pendaftaran situs web agar pelanggan baru langsung masuk ke Audience. Untuk mengelompokkan pelanggan tanpa memisahkan ke banyak daftar berbeda, gunakan "Tags" (label manual/impor seperti `VIP` atau `Webinar`) dan "Segments" (kelompok dinamis berdasarkan lokasi, riwayat buka email, atau riwayat belanja).
+
+MAILCHIMP - ARTIKEL 2 - MEMBUAT KAMPANYE EMAIL DENGAN DRAG AND DROP
+Klik tombol "Create" -> "Email" -> "Regular" untuk merancang buletin email baru. Isi bagian "To" (pilih Audience atau Segment), "From" (nama dan email pengirim terverifikasi), serta "Subject" yang menarik perhatian di kotak masuk. Pada bagian "Content", klik "Design Email" untuk memilih ratusan templat tata letak lalu menyuntingnya memakai editor drag-and-drop (menambahkan blok Logo, Image, Text, Button CTA, dan Social links). Selalu klik "Send a test email" ke email sendiri untuk memeriksa tampilan di ponsel dan komputer sebelum menekan "Send" atau "Schedule".
+
+MAILCHIMP - ARTIKEL 3 - CUSTOMER JOURNEY AUTOMATIONS DAN ANALYTICS
+Melalui menu "Automations" -> "Customer Journeys", pengguna dapat membangun alur email otomatis berdasarkan pemicu - misalnya otomatis mengirim "Welcome email" saat pelanggan baru mendaftar, mengirim kupon ulang tahun, atau mengingatkan pelanggan yang meninggalkan keranjang belanja. Setelah kampanye terkirim, buka menu "Analytics" -> "Reports" untuk memantau metrik kinerja penting seperti Open Rate (persentase email dibuka), Click Rate (tautan diklik), Unsubscribe, serta klik "View click map" untuk melihat tombol mana yang paling banyak diklik pembaca.
+
+
+MAILCHIMP - ARTIKEL 4 - AB TESTING KAMPANYE DAN OPTIMASI WAKTU KIRIM
+Untuk mengetahui judul email atau tombol ajakan (CTA) mana yang menghasilkan paling banyak pembaca, pilih tipe kampanye "A/B Test" (tersedia di paket Essentials ke atas) saat membuat kampanye baru di Mailchimp. Uji dua hingga tiga variasi Subject line, nama pengirim, atau isi email pada sebagian kecil audiens (misalnya 20%) selama beberapa jam; Mailchimp otomatis memilih variasi pemenang berdasarkan Open Rate atau Click Rate tertinggi lalu mengirimkan versi pemenang tersebut ke sisa 80% daftar kontak Anda.
+
+MAILCHIMP - ARTIKEL 5 - SIGNUP FORMS LANDING PAGES DAN INTEGRASI TOKO
+Untuk memperbanyak daftar pelanggan secara organik tanpa membeli daftar email, buka menu "Audience" -> "Signup forms" guna membuat formulir pendaftaran tertanam (Embedded forms) atau formulir popup situs web, serta gunakan "Campaigns" -> "Landing pages" untuk membuat halaman promosi berdiri sendiri. Jika memiliki toko Shopify atau WooCommerce, hubungkan melalui menu "Integrations" agar riwayat pembelian pelanggan otomatis masuk ke Mailchimp untuk membuat kampanye rekomendasi produk dan pengingat keranjang terbengkalai (Abandoned Cart).
+
+MAILCHIMP - ARTIKEL 6 - MERGE TAGS PERSONALISASI DAN KEBERSIHAN DAFTAR
+Agar email terasa lebih akrab, gunakan "Merge Tags" seperti `*|FNAME|*` di subjek atau salam pembuka (misalnya `Halo *|FNAME|*,`) sehingga nama depan masing-masing penerima otomatis terisi saat dikirim, beserta nilai default bila nama depan kosong. Jaga reputasi pengirim agar email tidak masuk folder Spam dengan rutin mengarsipkan kontak yang tidak aktif selama berbulan-bulan ("Re-engagement campaign" lalu "Archive") dan selalu menjaga tautan `*|UNSUB|*` tetap jelas di footer setiap email.

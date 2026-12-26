@@ -1,0 +1,34 @@
+PANDUAN PENGGUNA APLIKASI POSTGRESQL
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+POSTGRESQL - ARTIKEL 1 - MEMBUAT DATABASE TABEL DAN TIPE DATA UTAMA
+PostgreSQL adalah sistem manajemen basis data relasional (RDBMS) open-source yang tangguh, mendukung standar SQL penuh dan integritas transaksi ACID. Melalui terminal `psql` atau antarmuka grafis pgAdmin, buat database baru dengan perintah `CREATE DATABASE toko_db;` lalu hubungkan ke database tersebut (`\c toko_db` di psql). Buat tabel menggunakan `CREATE TABLE produk (id SERIAL PRIMARY KEY, nama VARCHAR(150) NOT NULL, harga NUMERIC(12,2), aktif BOOLEAN DEFAULT TRUE, dibuat_pada TIMESTAMPTZ DEFAULT NOW());` dengan tipe data populer seperti `SERIAL`/`BIGSERIAL` untuk ID otomatis, `TEXT`/`VARCHAR`, `INTEGER`/`NUMERIC`, `JSONB` untuk data JSON terindeks, dan `TIMESTAMPTZ` untuk waktu dengan zona waktu.
+
+POSTGRESQL - ARTIKEL 2 - OPERASI CRUD SELECT INSERT UPDATE DAN DELETE
+Manipulasi data di PostgreSQL mengikuti perintah SQL standar yang aman. Gunakan `INSERT INTO produk (nama, harga) VALUES ('Keyboard', 350000) RETURNING id;` untuk menambah baris baru sekaligus langsung mendapatkan ID yang baru dibuat. Gunakan `SELECT nama, harga FROM produk WHERE aktif = TRUE ORDER BY harga DESC LIMIT 10;` untuk mengambil, menyaring, dan mengurutkan data. Untuk memperbarui data gunakan `UPDATE produk SET harga = 325000 WHERE id = 1;`, dan untuk menghapus gunakan `DELETE FROM produk WHERE id = 1;` - selalu pastikan klausa `WHERE` terpasang agar tidak mengubah atau menghapus seluruh baris tabel.
+
+POSTGRESQL - ARTIKEL 3 - RELASI FOREIGN KEY DAN JOIN ANTAR TABEL
+Basis data relasional menghindari duplikasi data dengan memecah entitas ke tabel terpisah yang dihubungkan melalui `FOREIGN KEY` (misalnya kolom `pelanggan_id INT REFERENCES pelanggan(id)` pada tabel `pesanan`). Untuk menggabungkan data dari dua tabel saat membaca laporan, gunakan `INNER JOIN` (hanya baris yang cocok di kedua tabel) atau `LEFT JOIN` (semua baris di tabel kiri tetap tampil meski belum ada pasangannya di tabel kanan), misalnya `SELECT p.id, c.nama FROM pesanan p LEFT JOIN pelanggan c ON p.pelanggan_id = c.id;`.
+
+POSTGRESQL - ARTIKEL 4 - INDEKS INDEXING DAN ANALISIS KINERJA EXPLAIN
+Ketika jumlah baris tabel mencapai ratusan ribu hingga jutaan, kueri pencarian `WHERE` akan melambat jika database harus memindai seluruh tabel (Sequential Scan). Percepat pencarian secara drastis dengan membuat indeks pada kolom yang sering dicari atau di-join: `CREATE INDEX idx_pesanan_pelanggan ON pesanan(pelanggan_id);`. Untuk memeriksa apakah kueri sudah memakai indeks dan menemukan titik lambat, jalankan `EXPLAIN ANALYZE SELECT ...;` di depan kueri Anda guna melihat rencana eksekusi dan waktu riil tiap langkah.
+
+POSTGRESQL - ARTIKEL 5 - BACKUP RESTORE PG DUMP DAN TRANSAKSI ACID
+Untuk membungkus beberapa operasi sekaligus agar berhasil semua atau batal semua (misalnya transfer saldo antar dua rekening), gunakan blok transaksi `BEGIN; ... COMMIT;` (atau `ROLLBACK;` bila ada kesalahan). Untuk mencadangkan database secara rutin sebelum migrasi atau pembaruan server, jalankan utilitas bawaan `pg_dump -U postgres -F c -f backup_toko.dump toko_db`, dan pulihkan kembali kapan saja ke database baru menggunakan `pg_restore -U postgres -d toko_db backup_toko.dump`.
+
+
+POSTGRESQL - ARTIKEL 6 - FUNGSI AGREGASI GROUP BY DAN HAVING
+Untuk membuat laporan ringkasan di PostgreSQL seperti total omzet per kategori atau jumlah pesanan per pelanggan, gunakan fungsi agregasi `COUNT()`, `SUM()`, `AVG()`, `MIN()`, dan `MAX()` bersama klausa `GROUP BY`. Contohnya: `SELECT kategori_id, COUNT(*), SUM(harga) FROM produk GROUP BY kategori_id;`. Berbeda dengan `WHERE` yang menyaring baris mentah sebelum dikelompokkan, gunakan klausa `HAVING` setelah `GROUP BY` untuk menyaring hasil kelompok agregat (misalnya `HAVING SUM(harga) > 1000000`).
+
+POSTGRESQL - ARTIKEL 7 - SUBQUERY CTE WITH DAN WINDOW FUNCTIONS
+Kueri analitik yang panjang akan jauh lebih mudah dibaca dan dipelihara jika dipecah menggunakan CTE (Common Table Expressions) dengan kata kunci `WITH`: `WITH total_per_user AS (SELECT user_id, SUM(total) AS omzet FROM pesanan GROUP BY user_id) SELECT * FROM total_per_user WHERE omzet > 500000;`. Selain itu, "Window Functions" seperti `ROW_NUMBER() OVER (PARTITION BY kategori ORDER BY harga DESC)` atau `RANK()` memungkinkan pemeringkatan dan perhitungan akumulasi berjalan (running total) tanpa menggabungkan baris menjadi satu seperti `GROUP BY`.
+
+POSTGRESQL - ARTIKEL 8 - BEKERJA DENGAN KOLOM JSONB DAN FULL TEXT SEARCH
+PostgreSQL mendukung penyimpanan data semi-terstruktur melalui tipe kolom `JSONB` (disimpan dalam format biner terurai yang sangat cepat). Pengembang dapat mengambil nilai di dalam objek JSON memakai operator `->>` (misalnya `SELECT data->>'kota' FROM pengguna WHERE data @> '{"aktif": true}';`) serta membuat indeks `GIN` pada kolom `JSONB` untuk pencarian super cepat. Untuk pencarian teks dokumen bahasa alami, PostgreSQL juga memiliki fitur Full-Text Search bawaan memakai `to_tsvector` dan `to_tsquery` tanpa harus langsung memasang Elasticsearch.
+
+POSTGRESQL - ARTIKEL 9 - VIEWS MATERIALIZED VIEWS DAN TRIGGERS
+Untuk menyederhanakan kueri laporan yang sering dipanggil aplikasi, simpan kueri `SELECT` tersebut sebagai "View" (`CREATE VIEW laporan_aktif AS SELECT ...;`) agar dapat dipanggil layaknya tabel biasa. Jika kueri tersebut sangat berat dan datanya tidak harus real-time per detik, gunakan `CREATE MATERIALIZED VIEW` yang menyimpan hasil fisik di disk dan diperbarui berkala dengan `REFRESH MATERIALIZED VIEW`. Untuk menjalankan fungsi PL/pgSQL otomatis setiap kali baris disisipkan atau diubah (misalnya memperbarui kolom `updated_at`), pasanglah "Trigger".
+
+POSTGRESQL - ARTIKEL 10 - PENGATURAN PENGGUNA ROLE DAN KEAMANAN KONEKSI
+Demi keamanan server produksi, jangan menghubungkan aplikasi memakai superuser `postgres`. Buatlah role khusus aplikasi dengan hak akses terbatas menggunakan `CREATE ROLE app_user WITH LOGIN PASSWORD 'sandi_kuat';` lalu berikan izin hanya pada database dan tabel yang diperlukan lewat `GRANT SELECT, INSERT, UPDATE, DELETE ON ALL TABLES IN SCHEMA public TO app_user;`. Atur pula berkas `pg_hba.conf` untuk membatasi alamat IP mana saja yang diizinkan terhubung dan wajibkan koneksi terenkripsi SSL (`sslmode=require`).

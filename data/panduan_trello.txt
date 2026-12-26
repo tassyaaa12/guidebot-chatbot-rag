@@ -32,3 +32,13 @@ Hak akses pada setiap board dapat diatur melalui tombol visibilitas di bilah ata
 
 TRELLO - ARTIKEL 10 - MENGARSIPKAN CARD DAN PINTASAN KEYBOARD
 Untuk menjaga board tetap bersih tanpa langsung menghapus riwayat tugas, arahkan kursor ke card lalu tekan tombol C (atau buka menu card lalu pilih "Archive"). Card atau list yang diarsipkan dapat dipulihkan kembali lewat menu board "More" lalu "Archived items" dan menekan "Send to board", atau dihapus permanen dengan memilih "Delete". Pintasan keyboard berguna lainnya meliputi B untuk membuka daftar board, F untuk menyaring card, N untuk membuat card baru, serta Shift+? untuk membuka seluruh daftar pintasan.
+
+
+TRELLO - ARTIKEL 11 - MENYARING KARTU CARD FILTERING DAN CUSTOM FIELDS
+Saat sebuah board Trello memiliki puluhan hingga ratusan card, gunakan tombol "Filters" di bilah atas kanan board (atau tekan tombol F di keyboard) untuk menyaring tampilan secara instan berdasarkan kata kunci, anggota ("Members"), status tenggat waktu ("Overdue", "Due in the next day"), maupun label warna. Selain itu, dengan mengaktifkan Power-Up "Custom Fields", pengguna dapat menambahkan kolom data terstruktur di setiap card seperti teks, angka, tanggal, checkbox, atau dropdown status yang tampil langsung di bagian depan kartu.
+
+TRELLO - ARTIKEL 12 - MENYALIN MEMINDAHKAN KARTU DAN EMAIL TO BOARD
+Sebuah card dapat dipindahkan ke list lain atau bahkan ke board lain tanpa kehilangan riwayat komentar dengan membuka detail card -> tombol "Move" di menu kanan lalu memilih Board, List, dan posisi urutan tujuan, atau memakai "Copy" untuk menggandakannya beserta checklist dan lampiran. Trello juga menyediakan fitur "Email-to-board" di menu kanan board ("More" -> "Email-to-board settings"): pengguna mendapat alamat email unik sehingga setiap email yang dikirim atau diteruskan ke alamat tersebut otomatis menjadi card baru di list pilihan.
+
+TRELLO - ARTIKEL 13 - MENYEMATKAN LAMPIRAN COVER DAN CARD MIRRORING
+Untuk membuat papan Trello lebih informatif secara visual, klik tombol "Cover" pada detail card guna menambahkan sampul warna penuh atau gambar header di bagian depan kartu. Lampiran dari Google Drive, Dropbox, OneDrive, atau komputer dapat ditambahkan lewat tombol "Attachment"; menempelkan tautan Trello card lain di bagian Attachment akan menampilkannya sebagai pratinjau kartu tertaut agar proyek lintas board saling terhubung. Pada papan dengan banyak tugas mendesak, klik "Watch" (ikon mata) di card, list, atau board agar menerima notifikasi setiap ada perubahan.

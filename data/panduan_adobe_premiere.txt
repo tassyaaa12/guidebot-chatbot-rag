@@ -1,0 +1,28 @@
+PANDUAN PENGGUNA APLIKASI ADOBE PREMIERE
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+ADOBE PREMIERE - ARTIKEL 1 - MEMBUAT PROYEK SEQUENCE DAN IMPORT MEDIA
+Adobe Premiere Pro menyusun pekerjaan penyuntingan video profesional ke dalam empat panel utama: "Project" (kiri bawah, tempat mengimpor video, audio, dan gambar), "Source Monitor" (kiri atas, untuk meninjau klip mentah), "Timeline" (kanan bawah, tempat merangkai klip pada trek V1/V2 dan A1/A2), dan "Program Monitor" (kanan atas, pratinjau hasil akhir). Klik "New Project", tentukan nama dan lokasi penyimpanan, lalu seret berkas video ke panel Project ("Import"). Seret klip pertama ke ikon "New Item" atau langsung ke Timeline untuk otomatis membuat "Sequence" yang sesuai dengan resolusi dan frame rate klip.
+
+ADOBE PREMIERE - ARTIKEL 2 - MEMOTONG KLIP RAZOR TOOL DAN RIPPLE DELETE
+Untuk merapikan klip video di Timeline, gunakan "Selection Tool" (tekan V) guna menyeret ujung klip atau memindahkan posisinya, dan gunakan "Razor Tool" (tekan C) lalu klik tepat pada garis klip di posisi Playhead untuk memotong klip menjadi dua bagian (atau tekan Ctrl+K pada klip terpilih). Bila ingin membuang potongan tengah sekaligus langsung merapatkan celah kosong di sebelah kanannya secara otomatis, klik kanan pada celah kosong atau potongan klip lalu pilih "Ripple Delete" (Shift+Delete).
+
+ADOBE PREMIERE - ARTIKEL 3 - TRANSISI EFEK COLOR GRADING LUMETRI
+Buka panel "Effects" untuk menambahkan transisi halus antar klip: perluas "Video Transitions" -> "Dissolve" -> seret "Cross Dissolve" ke sambungan dua klip video, atau "Audio Transitions" -> "Crossfade" -> "Constant Power" untuk sambungan audio agar tidak terdengar putus tiba-tiba. Untuk koreksi dan pewarnaan video profesional, buka ruang kerja "Color" atau panel "Lumetri Color" di sisi kanan guna mengatur Exposure, Contrast, Highlights, Shadows, White Balance, serta menerapkan LUT sinematik pada tab Creative.
+
+ADOBE PREMIERE - ARTIKEL 4 - MENAMBAH TEKS GRAPHICS ESSENTIAL AUDIO DAN EKSPOR
+Teks judul dan lower third ditambahkan melalui "Type Tool" (tekan T) langsung di Program Monitor, lalu atur jenis huruf, perataan, dan latar belakangnya di panel "Essential Graphics" (atau Properties). Untuk menyeimbangkan volume dialog dan musik latar secara cepat, buka panel "Essential Sound", tandai klip sebagai "Dialogue" atau "Music", lalu aktifkan fitur "Auto-Ducking" agar volume musik otomatis mengecil saat pembicara berbicara. Setelah selesai, tekan Ctrl+M untuk membuka jendela "Export", pilih format "H.264" dan preset "Match Source - Adaptive High Bitrate", lalu klik "Export" untuk menghasilkan berkas MP4.
+
+
+ADOBE PREMIERE - ARTIKEL 5 - KEYFRAMES EFFECT CONTROLS DAN MOTION ANIMATION
+Untuk membuat animasi zoom perlahan, menggeser gambar, atau menaik-turunkan volume audio pada detik tertentu di Premiere Pro, pilih klip di Timeline lalu buka panel "Effect Controls" di sisi kiri atas. Klik ikon stopwatch ("Toggle Animation") di sebelah properti seperti "Position", "Scale", "Rotation", atau "Opacity" untuk memasang titik Keyframe pertama pada posisi Playhead, lalu geser Playhead ke detik berikutnya dan ubah angkanya guna menciptakan Keyframe kedua. Klik kanan keyframe -> "Temporal Interpolation" -> "Ease In / Ease Out" agar gerakan terasa halus.
+
+ADOBE PREMIERE - ARTIKEL 6 - AUTO REFRAME CAPTIONS DAN SPEECH TO TEXT
+Mengubah video horizontal YouTube (16:9) menjadi video vertikal TikTok/Reels (9:16) jauh lebih cepat menggunakan efek "Auto Reframe Sequence": klik kanan Sequence di panel Project -> "Auto Reframe Sequence", pilih rasio `Vertical 9:16`, dan Premiere otomatis melacak posisi subjek agar tetap berada di tengah bingkai. Untuk membuat subtitle otomatis, buka panel "Text" -> tab "Captions" -> "Transcribe sequence", pilih bahasa ucapan, lalu klik "Create captions" untuk langsung meletakkan trek subtitle di bagian atas Timeline yang bisa diatur font-nya di Essential Graphics.
+
+ADOBE PREMIERE - ARTIKEL 7 - WARP STABILIZER ULTRA KEY DAN PROXY WORKFLOW
+Rekaman kamera tangan yang goyang dapat dihaluskan dengan menyeret efek "Warp Stabilizer" dari panel Effects -> Video Effects -> Distort ke klip video. Untuk menghapus latar layar hijau (green screen), terapkan efek "Ultra Key" (Video Effects -> Keying) lalu gunakan pipet Key Color pada warna hijau. Apabila komputer terasa lambat saat menyunting rekaman berat beresolusi 4K, klik kanan klip di panel Project -> "Proxy" -> "Create Proxies" agar Premiere membuat salinan ringan sementara untuk penyuntingan mulus, sambil tetap memakai file 4K asli saat Export final.
+
+ADOBE PREMIERE - ARTIKEL 8 - KEYBOARD SHORTCUTS DAN NESTED SEQUENCES
+Untuk menyederhanakan Timeline yang sudah penuh oleh puluhan potongan klip dan lapisan teks, sorot klip-klip tersebut -> klik kanan -> "Nest..." untuk membungkusnya menjadi satu klip Sequence baru yang rapi. Pintasan keyboard standar yang paling mempercepat penyuntingan di Premiere Pro meliputi Spasi untuk Play/Pause, J-K-L untuk mundur/berhenti/maju cepat, huruf C untuk Razor Tool, huruf V untuk Selection Tool, Q dan W untuk Ripple Trim awal/akhir klip hingga posisi Playhead, serta tanda `=` dan `-` untuk Zoom In/Out Timeline.

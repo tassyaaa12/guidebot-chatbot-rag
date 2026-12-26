@@ -1,0 +1,40 @@
+PANDUAN PENGGUNA APLIKASI DROPBOX
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+DROPBOX - ARTIKEL 1 - MENGUNGGAH MENYIMPAN DAN SINKRONISASI BERKAS
+Dropbox adalah layanan penyimpanan awan yang menyinkronkan berkas antara web dropbox.com, folder khusus Dropbox di komputer (Windows/Mac), dan aplikasi seluler. Di web Dropbox, klik tombol "Upload" atau "Create" untuk mengunggah berkas dan folder dari komputer, atau cukup seret berkas ke jendela browser. Pada aplikasi desktop, setiap berkas yang disalin ke folder Dropbox otomatis diunggah dan diperbarui ke seluruh perangkat. Fitur "Smart Sync" (tersedia di paket tertentu) memungkinkan berkas disimpan sebagai "Online-only" agar tidak memakan ruang hard disk lokal.
+
+DROPBOX - ARTIKEL 2 - BERBAGI TAUTAN DAN FOLDER BERSAMA
+Dropbox menyediakan dua cara berbagi, yaitu berbagi tautan ("Share a link") untuk melihat atau mengunduh salinan berkas, dan berbagi folder ("Share a folder") untuk berkolaborasi menyunting isi folder bersama. Arahkan kursor ke berkas atau folder, klik "Share", lalu masukkan email penerima dengan izin "Can edit" atau "Can view", atau klik "Copy link". Pada pengaturan tautan ("Link settings"), pengguna paket berbayar dapat menambahkan kata sandi (password), tanggal kedaluwarsa tautan, serta menonaktifkan opsi unduhan (Disable downloads) demi keamanan.
+
+DROPBOX - ARTIKEL 3 - RIWAYAT VERSI DAN PEMULIHAN BERKAS TERHAPUS
+Apabila berkas tidak sengaja terhapus atau tertimpa perubahan yang keliru, Dropbox menyimpan riwayat versi dan berkas terhapus selama 30 hari untuk akun gratis (hingga 180 hari atau lebih untuk paket berbayar). Untuk memulihkan berkas yang dihapus, buka menu "Deleted files" di sidebar kiri web Dropbox, centang berkas yang diinginkan, lalu klik "Restore". Untuk mengembalikan versi dokumen lama sebelum diubah, klik menu titik tiga di samping nama berkas, pilih "Version history", pratinjau versi yang tepat, lalu klik "Restore".
+
+DROPBOX - ARTIKEL 4 - DROPBOX PAPER UNTUK CATATAN DAN KOLABORASI
+Dropbox Paper adalah editor dokumen kolaboratif bawaan yang dapat diakses dari menu aplikasi Dropbox atau paper.dropbox.com. Pengguna dapat membuat catatan rapat, spesifikasi proyek, maupun daftar tugas dengan format bersih, menyisipkan gambar, tabel, blok kode, serta video YouTube atau Figma secara langsung. Tim dapat berkomentar di bagian teks mana saja, menugaskan item checklist ke anggota tertentu dengan batas waktu menggunakan @mention, dan mempresentasikan dokumen langsung dalam mode presentasi.
+
+DROPBOX - ARTIKEL 5 - MEMINTA BERKAS DENGAN FILE REQUESTS
+Fitur "File requests" memungkinkan Anda mengumpulkan berkas dari siapa saja langsung ke dalam folder Dropbox pilihan Anda, meskipun pengirim tidak memiliki akun Dropbox dan tidak dapat melihat isi folder tersebut. Buka menu "File requests" di sidebar kiri web Dropbox, klik "New request", isi judul permintaan serta pilih folder tujuan (opsional tambahkan tenggat waktu), lalu bagikan tautan yang dihasilkan. Setiap berkas yang diunggah pengirim otomatis diberi awalan nama pengunggah agar rapi.
+
+DROPBOX - ARTIKEL 6 - CADANGAN OTOMATIS BACKUP DAN TANDA TANGAN DIGITAL
+Aplikasi desktop Dropbox dilengkapi fitur "Dropbox Backup" untuk mencadangkan folder penting komputer seperti Desktop, Documents, dan Downloads secara otomatis ke cloud serta memulihkannya saat pindah ke komputer baru. Selain itu, melalui integrasi bawaan "Dropbox Sign" (sebelumnya HelloSign), pengguna dapat membuka dokumen PDF di web Dropbox lalu memilih "Sign" untuk menambahkan tanda tangan elektronik pribadi atau mengirim dokumen agar ditandatangani secara resmi oleh pihak lain.
+
+
+DROPBOX - ARTIKEL 7 - DROPBOX TRANSFER UNTUK MENGIRIM FILE BESAR
+Berbeda dengan berbagi tautan folder kolaboratif, fitur "Dropbox Transfer" dirancang khusus untuk mengirimkan salinan final berkas berukuran sangat besar (hingga 100 MB untuk akun gratis dan hingga 100 GB atau lebih untuk paket berbayar) kepada klien atau rekan tanpa memberi akses ke akun Dropbox Anda. Buka menu "Transfer" di web Dropbox, klik "Create transfer", unggah atau pilih berkas dari Dropbox, atur masa berlaku tautan dan kata sandi opsional, lalu kirim tautannya; penerima tidak perlu memiliki akun Dropbox untuk mengunduhnya, dan pengirim dapat melihat statistik berapa kali berkas telah dilihat dan diunduh.
+
+DROPBOX - ARTIKEL 8 - SELECTIVE SYNC DAN PENYIMPANAN HEMAT RUANG
+Ketika kapasitas hard disk laptop terbatas tetapi akun Dropbox menyimpan ratusan gigabita data, aplikasi desktop Dropbox menyediakan dua fitur penghemat ruang. "Selective Sync" di menu Preferences -> Sync memungkinkan Anda memilih folder mana saja yang tidak perlu diunduh atau ditampilkan sama sekali di komputer tersebut. Sementara itu, fitur "Make online-only" (pada menu klik kanan folder di File Explorer/Finder) tetap menampilkan nama berkas di komputer tetapi memindahkan isi fisiknya ke cloud sehingga hanya terunduh saat Anda mengeklik ganda berkas tersebut.
+
+DROPBOX - ARTIKEL 9 - EDITOR PDF BAWAAN DAN ANOTASI KOMENTAR
+Saat membuka berkas PDF di web dropbox.com, pengguna dapat melakukan penyuntingan ringan langsung dari browser tanpa memasang aplikasi PDF tambahan. Klik tombol "Edit" di atas pratinjau PDF untuk memutar halaman, menghapus halaman yang tidak perlu, menyisipkan halaman dari PDF lain, atau menata ulang urutan halaman. Untuk meninjau dokumen bersama tim, klik bagian mana saja pada gambar, PDF, atau menit tertentu pada video untuk meninggalkan komentar berjangkar tepat pada koordinat atau timestamp tersebut.
+
+DROPBOX - ARTIKEL 10 - PEMINDAIAN DOKUMEN DAN UNGGAH KAMERA OTOMATIS
+Aplikasi seluler Dropbox di Android dan iOS dilengkapi pemindai dokumen ("Scan document") melalui tombol "+" -> "Scan document" untuk memfoto kwitansi, kontrak, atau papan tulis dan menyimpannya langsung sebagai berkas PDF multi-halaman yang jernih lengkap dengan fitur OCR agar teksnya bisa dicari. Selain itu, fitur "Camera uploads" di pengaturan aplikasi seluler dapat diaktifkan untuk mencadangkan seluruh foto dan video dari galeri ponsel secara otomatis ke folder Camera Uploads di Dropbox.
+
+DROPBOX - ARTIKEL 11 - KEAMANAN AKUN TWO STEP VERIFICATION DAN REMOTE WIPE
+Untuk melindungi berkas penting di cloud, aktifkan verifikasi dua langkah ("Two-step verification") melalui ikon profil -> "Settings" -> tab "Security" menggunakan aplikasi autentikator atau SMS. Pada tab Security yang sama, pengguna dapat melihat daftar seluruh komputer dan ponsel yang terhubung ke akun serta riwayat sesi browser aktif. Apabila laptop hilang atau dicuri, paket Dropbox berbayar menyediakan fitur "Remote wipe" untuk memutus tautan perangkat tersebut sekaligus menghapus salinan folder Dropbox lokal saat perangkat kembali terhubung ke internet.
+
+DROPBOX - ARTIKEL 12 - DROPBOX REWIND UNTUK PEMULIHAN BENCANA MASSAL
+Jika seluruh folder atau akun Dropbox mengalami kerusakan massal akibat serangan ransomware atau penghapusan tidak sengaja dalam jumlah besar, pengguna paket berbayar dapat memakai fitur "Dropbox Rewind". Buka halaman utama web Dropbox lalu klik "Rewind this folder" atau buka menu Rewind dari halaman akun, pilih tanggal dan jam sebelum kejadian, lalu konfirmasi; Dropbox akan mengembalikan kondisi seluruh berkas dan folder di akun ke titik waktu tersebut sekaligus tanpa harus memulihkan ribuan berkas satu per satu.

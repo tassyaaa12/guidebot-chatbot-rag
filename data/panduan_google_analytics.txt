@@ -1,0 +1,28 @@
+PANDUAN PENGGUNA APLIKASI GOOGLE ANALYTICS
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GOOGLE ANALYTICS - ARTIKEL 1 - MEMAHAMI AKUN PROPERTI GA4 DAN DATA STREAM
+Google Analytics 4 (GA4) adalah platform analitik generasi terbaru untuk mengukur lalu lintas dan perilaku pengguna di situs web serta aplikasi seluler. Struktur akun terdiri dari "Account" (organisasi), "Property" (satu aplikasi atau situs web), dan "Data Streams" (aliran data Web, Android, atau iOS). Setelah membuat properti GA4 baru di analytics.google.com, salin "Measurement ID" berformat `G-XXXXXXXXXX` lalu pasang ke situs web melalui Google Tag Manager atau plugin CMS seperti WordPress agar data kunjungan mulai terekam.
+
+GOOGLE ANALYTICS - ARTIKEL 2 - MEMBACA LAPORAN REALTIME DAN LIFE CYCLE
+Pada menu navigasi kiri "Reports", tersedia dasbor "Realtime" untuk memantau aktivitas pengunjung dalam 30 menit terakhir secara langsung, lengkap dengan lokasi geografis, halaman yang dibuka, dan sumber lalu lintas. Di bawahnya terdapat grup laporan "Life cycle" yang mencakup "Acquisition" (dari mana pengunjung datang: Organic Search, Direct, Social, Paid), "Engagement" (halaman paling sering dilihat dan durasi keterlibatan rata-rata), "Monetization" (pendapatan e-commerce), dan "Retention" (seberapa sering pengguna kembali).
+
+GOOGLE ANALYTICS - ARTIKEL 3 - EVENTS CONVERSIONS DAN KEY EVENTS
+Berbeda dengan versi lama yang berbasis sesi dan tampilan halaman, GA4 mencatat setiap interaksi pengguna sebagai "Events", seperti `page_view`, `scroll`, `click`, `file_download`, dan `video_start` yang aktif otomatis lewat "Enhanced measurement". Peristiwa bisnis terpenting (misalnya pengiriman formulir kontak `generate_lead` atau transaksi `purchase`) dapat ditandai sebagai "Key events" (sebelumnya Conversions) di menu "Admin" -> "Events" dengan mengaktifkan sakelar "Mark as key event" agar terhitung dalam laporan konversi dan Google Ads.
+
+GOOGLE ANALYTICS - ARTIKEL 4 - EXPLORATIONS DAN INTEGRASI GOOGLE ADS
+Untuk analisis mendalam di luar laporan standar, buka menu "Explore" di bilah kiri untuk membuat laporan kustom dengan metode "Free-form" (tabel pivot dan grafik), "Funnel exploration" (melihat di langkah mana calon pembeli batal checkout), atau "Path exploration" (melihat alur klik halaman pengunjung). Melalui menu "Admin" -> "Product links", properti GA4 juga dapat dihubungkan langsung ke Google Search Console, Google Ads, BigQuery, dan Looker Studio untuk visualisasi dasbor lanjutan.
+
+
+GOOGLE ANALYTICS - ARTIKEL 5 - AUDIENCES SEGMEN DAN REMARKETING
+Melalui menu "Admin" -> "Data display" -> "Audiences", pemasar dapat mengelompokkan pengunjung situs berdasarkan perilaku mereka di GA4 - misalnya pengunjung yang sudah memasukkan produk ke keranjang (`add_to_cart`) tetapi belum membeli (`purchase`) dalam 7 hari terakhir, atau pengunjung dari kota tertentu. Daftar Audiences ini diperbarui otomatis secara real-time dan dapat disinkronkan langsung ke akun Google Ads tertaut untuk menjalankan kampanye iklan remarketing yang sangat relevan.
+
+GOOGLE ANALYTICS - ARTIKEL 6 - PARAMETER KUSTOM CUSTOM DIMENSIONS DAN METRICS
+Secara bawaan, GA4 menangkap parameter standar seperti `page_location` dan `page_title`, tetapi banyak situs membutuhkan data spesifik seperti `kategori_artikel`, `nama_penulis`, atau `metode_pembayaran`. Setelah parameter kustom tersebut dikirim lewat Google Tag Manager atau `gtag.js`, daftarkan di menu "Admin" -> "Data display" -> "Custom definitions" -> "Create custom dimension" (atau metric) dengan menuliskan nama parameter persis seperti yang dikirim agar nilainya muncul di tabel Reports dan Explorations.
+
+GOOGLE ANALYTICS - ARTIKEL 7 - ATTRIBUTION MODELS DAN PATH KONVERSI
+Di bagian menu "Advertising" pada bilah kiri GA4, tim pemasaran dapat menganalisis saluran mana yang paling berkontribusi terhadap penjualan melalui laporan "Attribution paths" dan "Attribution models". Alih-alih hanya memberi kredit 100% ke klik terakhir ("Last click"), GA4 secara bawaan memakai model "Data-driven attribution" berbasis machine learning untuk membagi kredit kontribusi secara proporsional di seluruh titik sentuh pelanggan mulai dari iklan media sosial pertama hingga pencarian organik terakhir.
+
+GOOGLE ANALYTICS - ARTIKEL 8 - DEBUGVIEW FILTER TRAFFIC INTERNAL DAN RETENTION
+Saat baru memasang pelacakan GA4 atau menambahkan event baru, gunakan alat "DebugView" di menu "Admin" -> "Data display" -> "DebugView" (bersama ekstensi Chrome Google Analytics Debugger atau mode Preview GTM) untuk memverifikasi event masuk detik demi detik beserta seluruh parameternya secara langsung. Agar kunjungan tim kantor atau developer tidak mengotori angka laporan, buka pengaturan Data Stream -> "Configure tag settings" -> "Define internal traffic" untuk menyaring alamat IP kantor di menu "Data filters".

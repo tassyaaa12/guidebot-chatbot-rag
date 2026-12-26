@@ -41,3 +41,13 @@ Kapasitas penyimpanan akun Google dipakai bersama oleh Google Drive, Gmail, dan 
 
 GOOGLE DRIVE - ARTIKEL 13 - OPERATOR PENCARIAN TINGKAT LANJUT
 Kolom pencarian di bagian atas Google Drive mendukung berbagai operator pencarian untuk menemukan berkas secara presisi. Operator "type:" menyaring jenis berkas seperti "type:pdf", "type:document", "type:spreadsheet", atau "type:folder". Operator "owner:me" menampilkan berkas milik sendiri, sedangkan "is:starred" mencari berkas berbintang dan "is:trashed" mencari berkas di sampah. Rentang tanggal modifikasi disaring dengan "after:YYYY-MM-DD" atau "before:YYYY-MM-DD", dan beberapa operator dapat digabungkan sekaligus dalam satu kueri.
+
+
+GOOGLE DRIVE - ARTIKEL 14 - SHARED DRIVES UNTUK TIM DAN ORGANISASI
+Pada akun Google Workspace untuk bisnis dan pendidikan, "Shared drives" (Drive Bersama) di panel kiri merupakan ruang penyimpanan milik tim atau departemen, bukan milik satu individu. Berbeda dengan "My Drive" di mana berkas akan ikut hilang jika akun pembuatnya dihapus, seluruh berkas di dalam Shared drive dimiliki bersama oleh organisasi sehingga tetap aman meski anggota tim keluar. Pengelola dapat mengatur peran anggota secara bertingkat mulai dari Manager, Content manager, Contributor, Commenter, hingga Viewer.
+
+GOOGLE DRIVE - ARTIKEL 15 - MENGATUR AKSES PRIORITAS DAN WORKSPACES
+Untuk menemukan berkas yang sedang aktif dikerjakan tanpa menjelajahi banyak folder, buka menu "Home" (atau "Priority") di panel kiri Google Drive yang secara cerdas menampilkan berkas yang baru saja disunting, dibagikan, atau akan dibahas di rapat Google Calendar hari ini. Di dalam halaman Priority, pengguna juga dapat membuat kelompok "Workspaces" pribadi guna mengumpulkan pintasan berkas-berkas terkait satu proyek dari berbagai folder berbeda ke dalam satu kartu akses cepat.
+
+GOOGLE DRIVE - ARTIKEL 16 - APPROVALS DAN PEMINDAIAN DOKUMEN DI PONSEL
+Akun Google Workspace tertentu menyediakan fitur "Approvals" di Google Drive untuk meminta persetujuan resmi dokumen PDF, Docs, atau gambar: buka berkas, klik menu titik tiga -> "Approvals", lalu tentukan peninjau dan tenggat waktu. Sementara itu, di aplikasi Google Drive untuk Android dan iOS, tombol kamera ("Scan") memungkinkan pemindaian dokumen kertas, struk, atau KTP menjadi berkas PDF multi-halaman dengan pemotongan tepi otomatis dan penajaman warna langsung tersimpan ke Drive.

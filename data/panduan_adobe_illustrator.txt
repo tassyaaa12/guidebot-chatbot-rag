@@ -1,0 +1,18 @@
+PANDUAN PENGGUNA APLIKASI ADOBE ILLUSTRATOR
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+ADOBE ILLUSTRATOR - ARTIKEL 1 - GRAFIS VEKTOR ARTBOARDS DAN WORKSPACE
+Adobe Illustrator adalah perangkat lunak desain grafis berbasis vektor standar industri untuk membuat logo, ikon, ilustrasi, dan materi cetak tajam di segala ukuran tanpa pecah. Saat membuat dokumen baru ("File" -> "New", Ctrl+N), tentukan ukuran kanvas serta jumlah "Artboards" (papan gambar yang bisa lebih dari satu dalam satu file) dan pilih mode warna `RGB` untuk tampilan layar digital atau `CMYK` untuk keperluan cetak percetakan. Gunakan "Artboard Tool" (Shift+O) untuk menambah, menggeser, atau mengubah ukuran tiap artboard secara terpisah.
+
+ADOBE ILLUSTRATOR - ARTIKEL 2 - PEN TOOL SHAPES DAN PATHFINDER
+Dua alat utama untuk menggambar bentuk presisi di Illustrator adalah Shape Tools dan Pen Tool. Gunakan Rectangle (M), Ellipse (L), dan Polygon Tool untuk bentuk dasar, lalu klik ikon bulat kecil di sudut bagian dalam untuk membulatkan sudut ("Live Corners"). Untuk membuat kurva dan ilustrasi kustom, tekan P ("Pen Tool"): klik untuk titik sudut tajam, atau klik-dan-seret untuk membuat pegangan lengkungan Bezier. Untuk menggabungkan atau memotong beberapa bentuk menjadi ikon baru, buka panel "Pathfinder" (Window -> Pathfinder) atau gunakan "Shape Builder Tool" (Shift+M) dengan menyeret garis melintasi bentuk yang ingin disatukan atau menahan Alt untuk memotongnya.
+
+ADOBE ILLUSTRATOR - ARTIKEL 3 - WARNA FILL STROKE GRADIENT DAN EYEDROPPER
+Setiap objek vektor memiliki dua atribut warna utama di bagian bawah bilah alat kiri: "Fill" (warna isi bagian dalam, tekan X untuk beralih fokus) dan "Stroke" (warna garis tepi luar). Atur ketebalan garis dan gaya ujungnya di panel "Stroke", atau buat transisi warna halus menggunakan "Gradient Tool" (G). Untuk menyalin warna sekaligus ketebalan garis atau gaya huruf dari satu objek ke objek lain dengan cepat, pilih objek target lalu tekan I ("Eyedropper Tool") dan klik objek sumbernya.
+
+ADOBE ILLUSTRATOR - ARTIKEL 4 - TIPOGRAFI TYPE ON A PATH DAN CREATE OUTLINES
+Tekan huruf T ("Type Tool") lalu klik satu kali di kanvas untuk teks judul pendek ("Point Type") atau klik-dan-seret kotak untuk teks paragraf ("Area Type"). Untuk menulis teks mengikuti garis lengkung atau lingkaran (seperti stempel atau logo), tahan ikon Type Tool lalu pilih "Type on a Path Tool" dan klik garis tepi lingkaran. Sebelum mengirim berkas logo ke percetakan agar font tidak berubah bila komputer percetakan tidak memiliki font tersebut, pilih teks lalu tekan Ctrl+Shift+O ("Type" -> "Create Outlines") untuk mengubah huruf menjadi kurva vektor permanen.
+
+ADOBE ILLUSTRATOR - ARTIKEL 5 - IMAGE TRACE LAYERS DAN EKSPOR SVG PDF PNG
+Jika memiliki sketsa gambar tangan atau logo PNG beresolusi rendah yang ingin diubah menjadi vektor tajam, pilih gambar tersebut lalu klik "Image Trace" pada panel Properties di kanan (pilih preset seperti Black and White Logo atau 16 Colors) diikuti tombol "Expand". Simpan file master kerja dalam format `.ai` (Ctrl+S), dan untuk kebutuhan web atau cetak, gunakan "File" -> "Export" -> "Export for Screens" (Ctrl+Alt+E) guna mengekspor seluruh Artboard sekaligus ke format `SVG`, `PNG` transparan, `JPG`, atau `PDF`.

@@ -1,0 +1,52 @@
+PANDUAN PENGGUNA APLIKASI CLICKUP
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+CLICKUP - ARTIKEL 1 - HIERARKI WORKSPACE SPACE FOLDER DAN LIST
+ClickUp menyusun seluruh pekerjaan dalam hierarki bertingkat dari atas ke bawah: "Workspace" (organisasi utama), "Spaces" (departemen atau area besar seperti Marketing dan Engineering), "Folders" (pengelompokan proyek opsional), "Lists" (daftar tugas spesifik), dan "Tasks" (pekerjaan individu). Setiap Task dapat dipecah lagi menjadi "Subtasks" bertingkat serta dilengkapi "Checklists" sederhana untuk daftar periksa cepat. Struktur hierarki ini membuat tim besar maupun kecil dapat mengatur proyek dari gambaran makro hingga detail harian.
+
+CLICKUP - ARTIKEL 2 - TAMPILAN VIEWS LIST BOARD CALENDAR DAN GANTT
+ClickUp menyediakan lebih dari 15 tampilan ("Views") yang dapat ditambahkan di bilah atas Space, Folder, atau List melalui tombol "+ View". Tampilan "List" menampilkan tugas secara tabular lengkap dengan pengelompokan status dan kolom kustom. Tampilan "Board" menyajikan papan Kanban interaktif yang bisa dikelompokkan berdasarkan Status, Assignee, atau Priority. Tampilan "Calendar" memudahkan penjadwalan tenggat waktu, sedangkan tampilan "Gantt" memvisualisasikan jadwal proyek beserta garis ketergantungan antar tugas dan jalur kritis (Critical Path).
+
+CLICKUP - ARTIKEL 3 - MENGELOLA TASK ASSIGNEE CUSTOM FIELDS DAN TIME TRACKING
+Saat membuka sebuah Task di ClickUp, pengguna dapat menugaskan satu atau beberapa orang sekaligus ("Multiple Assignees"), mengatur tingkat prioritas (Urgent, High, Normal, Low), menentukan tanggal mulai dan jatuh tempo, serta menambahkan "Custom Fields" seperti kolom angka, mata uang, dropdown, atau persentase progres. ClickUp juga memiliki fitur pencatat waktu bawaan ("Time Tracking") dengan tombol Play/Pause langsung di jendela tugas untuk menghitung jam kerja aktual yang dihabiskan pada setiap tugas.
+
+CLICKUP - ARTIKEL 4 - CLICKUP DOCS WIKI DAN KOLABORASI
+Fitur "Docs" di ClickUp memungkinkan pengguna membuat dokumen, SOP perusahaan, atau basis pengetahuan (wiki) langsung di dalam Workspace tanpa perlu aplikasi terpisah. Docs mendukung pemformatan kaya dengan perintah garis miring (/), tabel, banner, serta halaman bertingkat (nested pages). Keunggulan ClickUp Docs adalah kemampuannya menyorot kalimat apa saja di dalam dokumen lalu langsung mengubahnya menjadi Task aktif yang terhubung ke List proyek, serta mendukung penyuntingan kolaboratif secara real-time bersama tim.
+
+CLICKUP - ARTIKEL 5 - DASHBOARDS DAN GOALS UNTUK PELAPORAN
+Menu "Dashboards" menyediakan kanvas berisi berbagai kartu statistik ("Cards") yang dapat dikustomisasi untuk memantau kinerja tim, seperti grafik tugas selesai per anggota, beban kerja ("Workload"), waktu tercatat, hingga ringkasan sprint. Sementara itu, fitur "Goals" membantu tim menetapkan target terukur ("Targets") berbasis angka, mata uang, benar/salah, atau penyelesaian List tugas tertentu sehingga progres pencapaian OKR maupun KPI tim terhitung otomatis saat tugas diselesaikan.
+
+CLICKUP - ARTIKEL 6 - OTOMATISASI AUTOMATIONS DAN RECURRING TASKS
+Untuk tugas rutin yang berulang setiap hari, minggu, atau bulan, buka pengaturan tanggal jatuh tempo pada task lalu klik "Set recurring" agar tugas otomatis dibuat ulang atau dibuka kembali setelah selesai. Untuk logika alur kerja yang lebih kompleks, buka tombol "Automations" di pojok kanan atas List atau Space dan pilih template atau buat aturan kustom dengan pola "When [Trigger] and [Condition], then [Action]", misalnya saat status berubah menjadi "Review", otomatis tugaskan ke manajer dan kirim komentar pengingat.
+
+
+CLICKUP - ARTIKEL 7 - HUBUNGAN ANTAR TUGAS DEPENDENCIES DAN RELATIONSHIPS
+Dalam proyek kompleks, banyak tugas tidak dapat dimulai sebelum tugas lain selesai. Buka detail sebuah Task lalu gulir ke bagian "Relationships" dan klik "+ Add relationship". Pilih "Waiting on" untuk menandai tugas ini tertahan oleh tugas prasyarat, "Blocking" jika tugas ini menghalangi tugas lain, atau "Linked tasks" untuk sekadar menautkan referensi terkait. Jika tampilan Gantt atau Timeline aktif, ketergantungan ini otomatis digambarkan sebagai garis panah penghubung antar batang jadwal dan dapat diatur agar tanggal otomatis bergeser ("Reschedule dependencies").
+
+CLICKUP - ARTIKEL 8 - SPRINT MANAGEMENT UNTUK TIM AGILE
+ClickUp mendukung alur kerja Scrum melalui fitur "Sprints" yang dapat diaktifkan di tingkat Space atau Workspace melalui ClickApps. Buat Folder khusus bernama Sprints yang otomatis menghasilkan List Sprint berjangka waktu tetap (misalnya 1 atau 2 minggu) lengkap dengan perhitungan "Sprint Points", grafik "Burndown" dan "Burnup", serta grafik "Velocity" di Dashboards. Di akhir periode sprint, tugas yang belum selesai dapat dipindahkan secara massal ke sprint berikutnya atau dikembalikan ke Backlog dengan fitur "Move unfinished tasks".
+
+CLICKUP - ARTIKEL 9 - WHITEBOARDS UNTUK BRAINSTORMING VISUAL
+Fitur "Whiteboards" di ClickUp menghadirkan kanvas gambar bebas untuk brainstorming ide, membuat diagram alur, dan memetakan proses tim secara kolaboratif bersama rekan kerja secara real-time. Pengguna dapat menambahkan sticky notes, bentuk geometri, konektor panah, teks, dan gambar. Keunggulan utama ClickUp Whiteboards adalah tombol "Convert to Task" pada setiap sticky note atau bentuk di papan sehingga hasil diskusi ide dapat langsung berubah menjadi tugas proyek nyata di dalam List tanpa menyalin ulang.
+
+CLICKUP - ARTIKEL 10 - CLICKUP FORMS UNTUK PENGUMPULAN DATA
+Tampilan "Form" di ClickUp memudahkan penerimaan laporan bug, permintaan kreatif, atau umpan balik pelanggan dari luar tim. Tambahkan view "Form" di List tujuan lewat "+ View", lalu seret field tugas seperti Name, Description, Attachment, dan Custom Fields ke dalam kanvas formulir. Pengguna dapat menambahkan logika kondisional agar pertanyaan tertentu hanya muncul jika syarat terpenuhi, menyesuaikan warna tema serta logo, lalu menyalin tautan publik formulir; setiap kiriman otomatis masuk sebagai Task baru di List tersebut.
+
+CLICKUP - ARTIKEL 11 - NOTIFIKASI INBOX DAN TRAY TUGAS
+Menu "Inbox" di bilah kiri atas ClickUp mengumpulkan seluruh notifikasi terbaru seperti @mention, penugasan baru, perubahan status, dan komentar tugas dalam satu kotak masuk terstruktur. Pengguna dapat membalas komentar langsung dari Inbox, menunda notifikasi ("Snooze") untuk ditinjau nanti, atau menandainya selesai ("Clear") agar Inbox tetap bersih. Selain itu, fitur "Tray" di pojok kanan bawah layar memungkinkan pengguna menyematkan beberapa tugas atau Docs yang sedang dikerjakan agar mudah dibuka cepat dari halaman mana pun.
+
+CLICKUP - ARTIKEL 12 - EMAIL IN CLICKUP DAN INTEGRASI KALENDER
+ClickUp dapat dihubungkan dengan Gmail atau Microsoft Outlook agar pengguna bisa mengirim dan menerima email langsung dari dalam komentar Task, sehingga seluruh komunikasi dengan klien terdokumentasi di tugas terkait. Untuk penjadwalan, buka "Settings" lalu "Integrations" -> "Calendar" untuk menghubungkan Google Calendar atau Outlook Calendar secara dua arah; tugas yang memiliki tanggal dan jam mulai di ClickUp akan tampil di kalender Anda, dan rapat kalender dapat dipantau langsung di Calendar View ClickUp.
+
+CLICKUP - ARTIKEL 13 - TEMPLATES WORKSPACE SPACE LIST DAN TASK
+Untuk menghemat waktu saat memulai proyek berulang, ClickUp menyediakan "Template Center" yang dapat diakses saat membuat Space, Folder, List, atau Task baru. Pengguna juga dapat menyimpan struktur List atau Task buatan sendiri sebagai template lewat menu titik tiga -> "Templates" -> "Save as Template", lengkap dengan subtasks, checklists, custom fields, dan estimasi waktu. Saat memakai template, tersedia opsi "Remap dates" untuk menggeser seluruh tanggal mulai dan tenggat tugas secara otomatis mengikuti tanggal mulai proyek baru.
+
+CLICKUP - ARTIKEL 14 - CHAT VIEW DAN KOMUNIKASI TIM
+Selain kolom komentar di dalam setiap tugas, ClickUp menyediakan "Chat View" di tingkat Space, Folder, maupun List (serta fitur Chat terpadu di sidebar) untuk diskusi cepat tim secara real-time tanpa berpindah ke aplikasi pesan lain. Di dalam Chat View, anggota dapat mengirim pesan berformat, melampirkan berkas, menyebut tugas dengan tanda pagar atau tautan, menugaskan komentar ("Assign comment") menjadi tindakan nyata, serta menyematkan pesan penting di bagian atas saluran percakapan.
+
+CLICKUP - ARTIKEL 15 - PENGATURAN IZIN GUESTS DAN PRIVASI
+Di ClickUp, admin Workspace dapat mengatur hak akses secara rinci pada setiap level hierarki (Space, Folder, List, hingga Task individu) melalui tombol "Share" -> "Permissions". Ketika bekerja dengan klien atau vendor eksternal, undang mereka sebagai "Guest" dan batasi akses hanya pada Folder atau List tertentu saja dengan peran "View only", "Comment", "Edit", atau "Full" sehingga data internal departemen lain tetap terlindungi dan rahasia.
+
+CLICKUP - ARTIKEL 16 - PINTASAN KEYBOARD DAN COMMAND CENTER
+Tekan Ctrl+K (Windows) atau Cmd+K (Mac) kapan saja untuk membuka "Command Center" (AI & Search bar) guna mencari tugas, melompat ke List lain, atau menjalankan aksi cepat dengan mengetik kata kunci. Pintasan lain yang sangat berguna adalah menekan tombol T untuk membuat tugas baru dari halaman mana saja, tombol R untuk membuka pengingat (Reminders), tombol N untuk membuat catatan cepat di Notepad pribadi di pojok kanan bawah, serta menekan Shift+? untuk melihat panduan lengkap pintasan keyboard ClickUp.

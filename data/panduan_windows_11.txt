@@ -1,0 +1,15 @@
+PANDUAN PENGGUNA APLIKASI WINDOWS 11
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+WINDOWS 11 - ARTIKEL 1 - SNAP LAYOUTS VIRTUAL DESKTOPS DAN MULTITASKING
+Windows 11 mempermudah penataan banyak jendela aplikasi di layar dengan fitur "Snap Layouts". Arahkan kursor mouse ke tombol Maximize (kotak di pojok kanan atas jendela aplikasi) atau tekan Win+Z untuk memilih tata letak pembagian layar dua, tiga, atau empat bagian sekaligus. Untuk memisahkan ruang kerja (misalnya Desktop 1 untuk pekerjaan kantor dan Desktop 2 untuk hiburan), klik ikon "Task View" di taskbar (atau tekan Win+Tab) lalu klik "+ New desktop", dan berpindah cepat antar desktop memakai Ctrl+Win+Panah Kiri/Kanan.
+
+WINDOWS 11 - ARTIKEL 2 - CLIPBOARD HISTORY VOICE TYPING DAN SNIPPING TOOL
+Windows 11 menyimpan riwayat beberapa teks dan gambar yang baru saja Anda salin: aktifkan dan buka "Clipboard history" dengan menekan Win+V (bukan Ctrl+V) untuk memilih tempelan sebelumnya atau menyematkan teks yang sering dipakai. Untuk mengetik teks dengan suara di aplikasi mana saja, tekan Win+H ("Voice typing"). Untuk mengambil tangkapan layar (screenshot) area tertentu maupun merekam video layar ringan tanpa aplikasi tambahan, tekan Win+Shift+S untuk membuka "Snipping Tool".
+
+WINDOWS 11 - ARTIKEL 3 - FILE EXPLORER TABS FOCUS SESSIONS DAN WIDGETS
+File Explorer di Windows 11 mendukung banyak tab dalam satu jendela layaknya browser (tekan Ctrl+T untuk tab baru, Ctrl+W untuk menutup tab) serta panel kanan "Details" untuk melihat pratinjau metadata berkas. Saat butuh konsentrasi penuh, buka aplikasi bawaan "Clock" -> tab "Focus sessions" untuk menyalakan pengatur waktu Pomodoro terintegrasi dengan Microsoft To Do dan mode "Do not disturb" otomatis. Tekan Win+W untuk membuka panel "Widgets" berisi info cuaca, kalender, dan berita singkat.
+
+WINDOWS 11 - ARTIKEL 4 - PENGATURAN TASK MANAGER DAN WINDOWS SECURITY
+Untuk memantau aplikasi mana yang memakan CPU, RAM, atau baterai paling tinggi, tekan Ctrl+Shift+Esc guna langsung membuka "Task Manager" (pada tab "Startup apps", nonaktifkan aplikasi berat yang tidak perlu agar laptop menyala lebih cepat). Untuk perlindungan antivirus bawaan tanpa biaya tambahan, buka "Windows Security" di Start Menu guna menjalankan pemindaian virus ("Virus & threat protection") dan memastikan Firewall aktif.

@@ -1,0 +1,34 @@
+PANDUAN PENGGUNA APLIKASI SALESFORCE
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+SALESFORCE - ARTIKEL 1 - MEMAHAMI LEADS ACCOUNTS CONTACTS DAN OPPORTUNITIES
+Salesforce adalah platform CRM cloud terkemuka yang mengatur data pelanggan dalam beberapa objek inti di bilah navigasi atas ("App Launcher"). "Leads" adalah daftar calon pelanggan awal yang belum terkualifikasi (misalnya dari pameran atau formulir web); ketika prospek dinyatakan potensial, klik tombol "Convert" untuk mengubahnya menjadi "Account" (perusahaan), "Contact" (individu di perusahaan tersebut), dan "Opportunity" (peluang penjualan). Menggunakan struktur objek ini memastikan seluruh tim penjualan dan layanan melihat riwayat interaksi pelanggan yang terpusat.
+
+SALESFORCE - ARTIKEL 2 - MENGELOLA SALES PIPELINE DAN OPPORTUNITIES
+Setiap peluang penjualan di Salesforce dikelola melalui objek "Opportunities" yang dapat dilihat dalam tampilan tabel daftar maupun tampilan Kanban visual ("Display as Kanban"). Di dalam halaman detail Opportunity, baris panah horizontal bernama "Sales Path" di bagian atas menunjukkan tahapan proses penjualan (seperti Qualification, Needs Analysis, Proposal/Price Quote, Negotiation/Review, hingga Closed Won atau Closed Lost) beserta panduan langkah kunci yang harus dilakukan tenaga penjual pada setiap tahap sebelum menggeser peluang ke tahap berikutnya.
+
+SALESFORCE - ARTIKEL 3 - LIST VIEWS PENCARIAN GLOBAL DAN ACTIVITY TIMELINE
+Untuk menyaring ribuan data Leads atau Opportunities dengan cepat, gunakan "List Views" di setiap tab objek (misalnya memilih "My Opportunities" atau membuat tampilan baru lewat ikon roda gigi -> "New" dengan aturan Filter tertentu) serta menyematkannya lewat ikon pin. Di bagian kanan setiap halaman catatan terdapat "Activity Timeline" untuk mencatat panggilan telepon ("Log a Call"), membuat tugas tindak lanjut ("New Task"), mengirim email langsung dari Salesforce, dan menjadwalkan rapat. Gunakan kotak "Global Search" di bagian paling atas untuk mencari nama, email, atau nomor kasus di seluruh objek sekaligus.
+
+SALESFORCE - ARTIKEL 4 - REPORTS DAN DASHBOARDS UNTUK ANALISIS DATA
+Salesforce memungkinkan pengguna membuat laporan bisnis kustom tanpa SQL melalui tab "Reports" -> "New Report". Pilih tipe laporan (misalnya Opportunities atau Cases), tambahkan kolom, terapkan pengelompokan baris/kolom ("Group Rows") dan filter tanggal, lalu jalankan "Run" untuk melihat tabel ringkasan dan grafik bawaan. Beberapa laporan tersebut kemudian dapat disatukan ke dalam satu layar visual interaktif melalui tab "Dashboards" -> "New Dashboard" dengan menambahkan komponen grafik batang, donat, corong penjualan (Funnel), maupun angka metrik KPI.
+
+SALESFORCE - ARTIKEL 5 - SERVICE CLOUD CASES DAN OTOMATISASI FLOW
+Untuk tim dukungan pelanggan, Salesforce Service Cloud memakai objek "Cases" untuk mencatat dan melacak setiap tiket keluhan pelanggan dari email ("Email-to-Case"), formulir web, atau telepon hingga berstatus "Closed". Di balik layar, administrator dapat memanfaatkan "Salesforce Flow" (Setup -> Flows) untuk merancang otomatisasi logika bisnis tanpa kode - seperti otomatis mengirim persetujuan manajer saat diskon melebihi 20%, menugaskan kasus prioritas tinggi ke antrean khusus, atau memperbarui data antar objek terkait.
+
+
+SALESFORCE - ARTIKEL 6 - CHATTER UNTUK KOLABORASI INTERNAL PADA RECORD
+Di dalam halaman detail Account, Opportunity, atau Case pada Salesforce Lightning, tab "Chatter" memungkinkan tim berkolaborasi langsung di konteks catatan tersebut tanpa berpindah ke email terpisah. Anggota tim dapat menulis pembaruan, melampirkan berkas proposal, membuat jajak pendapat cepat ("Poll"), dan menyebut rekan atau manajer menggunakan `@mention` agar mereka langsung menerima notifikasi lonceng di pojok kanan atas untuk meninjau atau menyetujui permintaan diskon.
+
+SALESFORCE - ARTIKEL 7 - QUOTES DAN PRODUCTS DALAM PENJUALAN
+Ketika peluang penjualan di objek "Opportunity" siap diberi penawaran harga resmi, tenaga penjual dapat menambahkan daftar barang dari "Price Books" melalui bagian terkait "Products", lalu membuat dokumen penawaran harga melalui tab "Quotes" -> "New Quote". Di dalam Quote, penjual dapat mengatur harga diskon per item, pajak, dan biaya kirim, lalu menekan "Create PDF" untuk menghasilkan berkas penawaran PDF resmi yang siap dikirim ke klien, serta menyinkronkannya kembali ke nilai Amount Opportunity dengan tombol "Start Sync".
+
+SALESFORCE - ARTIKEL 8 - CAMPAIGNS DAN PELACAKAN ROI PEMASARAN
+Objek "Campaigns" di Salesforce membantu tim pemasaran melacak efektivitas setiap inisiatif promosi seperti webinar, pameran dagang, iklan Google Ads, atau kampanye email. Pemasar dapat menambahkan Leads dan Contacts sebagai "Campaign Members" dengan status "Sent" atau "Responded", mencatat anggaran biaya aktual, dan menghubungkan setiap Opportunity yang berhasil ditutup ke Campaign sumbernya ("Primary Campaign Source") sehingga manajemen langsung melihat Return on Investment (ROI) per kampanye.
+
+SALESFORCE - ARTIKEL 9 - DATA IMPORT WIZARD DAN DATA LOADER
+Untuk memasukkan ribuan data pelanggan atau prospek baru sekaligus ke Salesforce, administrator memiliki dua alat utama. "Data Import Wizard" (di menu Setup) menyediakan antarmuka web langkah-demi-langkah yang ramah pemula untuk mengimpor hingga 50.000 catatan Leads, Accounts, Contacts, atau Custom Objects dari berkas CSV sambil mencegah duplikasi. Untuk migrasi skala besar hingga jutaan baris, ekspor data massal, atau pembaruan/penghapusan terjadwal, gunakan aplikasi desktop "Data Loader".
+
+SALESFORCE - ARTIKEL 10 - KEAMANAN PROFILES PERMISSION SETS DAN SHARING RULES
+Salesforce menerapkan model keamanan berlapis untuk melindungi data bisnis sensitif. "Profiles" dan "Permission Sets" mengatur izin tingkat objek dan kolom (apa yang boleh dibaca, dibuat, diedit, atau dihapus oleh suatu peran pengguna, misalnya Sales Rep vs Finance), sedangkan "Organization-Wide Defaults" (OWD), "Role Hierarchy", dan "Sharing Rules" mengatur siapa saja yang boleh melihat baris catatan tertentu sehingga tenaga penjual cabang A hanya melihat datanya sendiri sementara manajer wilayah melihat seluruh timnya.
