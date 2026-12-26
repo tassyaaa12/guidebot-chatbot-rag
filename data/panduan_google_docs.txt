@@ -25,3 +25,16 @@ Tombol "Share" di pojok kanan atas membuka dialog berbagi yang memungkinkan meng
 
 GOOGLE DOCS - ARTIKEL 8 - UNDUH SEBAGAI PDF DAN DOCX
 Dokumen diunduh melalui menu "File" lalu "Download" lalu memilih format "PDF (.pdf)" atau "Microsoft Word (.docx)". Ekspor PDF juga bisa dilakukan lewat tombol "Print" pada menu "File" dengan memilih "Save as PDF" pada dialog cetak. Ekspor ke berkas Word mempertahankan struktur paragraf dan tabel secara dasar. Konten bisa disalin ke aplikasi lain melalui pintasan Ctrl+C dan Ctrl+V. Format berkas dapat diubah lewat menu "File" lalu "Download" lalu "Microsoft Word (.docx)" agar bisa diedit di aplikasi pengolah kata.
+
+
+GOOGLE DOCS - ARTIKEL 9 - MEMBUAT DAFTAR ISI OTOMATIS
+Daftar isi otomatis memudahkan navigasi dokumen panjang berdasarkan gaya heading yang sudah diterapkan. Terapkan terlebih dahulu gaya "Heading 1", "Heading 2", atau "Heading 3" pada setiap judul bagian melalui menu "Format" lalu "Paragraph styles" (atau pintasan Ctrl+Alt+1 sampai Ctrl+Alt+3). Letakkan kursor di halaman tempat daftar isi akan dipasang, lalu klik menu "Insert" lalu "Table of contents" dan pilih gaya dengan nomor halaman atau tautan biru. Bila ada perubahan judul atau halaman, klik daftar isi lalu tekan tombol "Update table of contents".
+
+GOOGLE DOCS - ARTIKEL 10 - MENAMBAHKAN CATATAN KAKI ATAU FOOTNOTE
+Catatan kaki digunakan untuk mencantumkan sumber referensi atau keterangan tambahan di bagian bawah halaman. Letakkan kursor tepat setelah kata atau kalimat yang ingin diberi catatan kaki. Klik menu "Insert" lalu pilih "Footnote", atau gunakan pintasan keyboard Ctrl+Alt+F. Nomor catatan kaki akan muncul otomatis di teks dan kursor langsung berpindah ke bagian bawah halaman untuk mengetik isi catatan kaki.
+
+GOOGLE DOCS - ARTIKEL 11 - KETIK SUARA ATAU VOICE TYPING
+Google Docs menyediakan fitur Voice typing untuk mendiktekan teks menggunakan mikrofon di browser Google Chrome. Pastikan mikrofon komputer aktif, lalu buka menu "Tools" dan pilih "Voice typing" (atau tekan Ctrl+Shift+S). Kotak ikon mikrofon akan muncul di layar; pilih bahasa dikte dari menu dropdown di atas ikon tersebut, lalu klik mikrofon hingga berwarna merah dan mulailah berbicara dengan jelas. Klik kembali ikon mikrofon untuk menghentikan perekaman suara.
+
+GOOGLE DOCS - ARTIKEL 12 - PEMERIKSAAN EJAAN DAN TATA BAHASA
+Kesalahan ketik dan tata bahasa dapat diperiksa lewat menu "Tools" lalu "Spelling and grammar" dan pilih "Spelling and grammar check" (atau pintasan Ctrl+Alt+X). Panel pemeriksaan akan menyorot kata yang keliru satu per satu beserta saran perbaikannya untuk dipilih "Accept" atau "Ignore". Pengguna juga dapat mengaktifkan "Show spelling suggestions" dan "Show grammar suggestions" pada menu yang sama agar kesalahan langsung digarisbawahi saat mengetik.

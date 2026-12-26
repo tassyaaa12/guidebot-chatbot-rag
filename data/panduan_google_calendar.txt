@@ -1,0 +1,27 @@
+PANDUAN PENGGUNA APLIKASI GOOGLE CALENDAR
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GOOGLE CALENDAR - ARTIKEL 1 - MEMBUAT ACARA BARU
+Acara atau jadwal baru dibuat melalui situs calendar.google.com dengan menekan tombol "Buat" (ikon tambah +) di sisi kiri atas, lalu memilih "Acara". Masukkan judul kegiatan, tanggal, serta jam mulai dan jam selesai. Tambahkan detail lokasi atau deskripsi bila diperlukan, lalu tekan tombol "Simpan". Pada aplikasi seluler Google Calendar, ketuk ikon tambah (+) di pojok kanan bawah, pilih "Acara", isi rincian jadwal, lalu ketuk "Simpan".
+
+GOOGLE CALENDAR - ARTIKEL 2 - MENGUNDANG TAMU DAN MENCARI WAKTU
+Untuk mengundang peserta ke dalam acara, buka atau buat acara lalu ketik nama atau alamat email peserta pada bagian "Tambahkan tamu" ("Add guests"). Fitur "Cari waktu" ("Find a time") membantu melihat jadwal kosong para tamu yang berada dalam organisasi atau kalender yang dibagikan. Setelah selesai, tekan "Simpan" dan pilih "Kirim" pada dialog konfirmasi agar undangan otomatis terkirim ke email tamu. Opsi "Undang melalui link" juga tersedia di detail acara.
+
+GOOGLE CALENDAR - ARTIKEL 3 - MENGATUR NOTIFIKASI DAN PENGINGAT
+Setiap acara dapat dilengkapi pengingat otomatis agar pengguna tidak melewatkan jadwal penting. Pada halaman pembuatan atau pengeditan acara, atur bagian "Notifikasi" untuk memilih waktu pemberitahuan seperti 10 menit, 30 menit, atau 1 hari sebelum acara dimulai. Selain itu, panel "Tugas" ("Tasks") di sisi kanan kalender dapat dipakai untuk mencatat daftar pekerjaan harian dengan tenggat waktu. Google Calendar juga dapat menampilkan acara otomatis dari email konfirmasi Gmail jika setelan tersebut diaktifkan.
+
+GOOGLE CALENDAR - ARTIKEL 4 - MEMBUAT DAN MENYEMBUNYIKAN KALENDER BARU
+Pengguna dapat memisahkan jadwal kerja, kuliah, dan pribadi dengan membuat kalender terpisah melalui browser komputer. Di panel kiri pada bagian "Kalender lain", klik ikon tambah (+) lalu pilih "Buat kalender baru" ("Create new calendar"). Isi nama kalender dan deskripsi, lalu klik "Buat kalender". Untuk menyembunyikan kalender sementara dari tampilan utama, arahkan kursor ke nama kalender di panel kiri, klik ikon titik tiga ("Opsi"), lalu pilih "Sembunyikan dari daftar". Kalender yang disembunyikan dapat ditampilkan kembali lewat menu "Setelan".
+
+GOOGLE CALENDAR - ARTIKEL 5 - BERBAGI KALENDER DENGAN ORANG LAIN
+Seluruh isi kalender dapat dibagikan kepada rekan kerja atau keluarga melalui komputer. Di panel kiri bagian "Kalender saya", arahkan kursor ke kalender yang diinginkan, klik ikon titik tiga lalu pilih "Setelan dan berbagi" ("Settings and sharing"). Gulir ke bagian "Bagikan kepada orang-orang tertentu", klik "Tambahkan orang", lalu masukkan alamat email penerima. Pilih tingkat izin akses seperti "Hanya melihat waktu senggang/sibuk", "Melihat semua detail acara", atau "Membuat perubahan pada acara", kemudian tekan "Kirim".
+
+GOOGLE CALENDAR - ARTIKEL 6 - ACARA BERULANG DAN ZONA WAKTU
+Jadwal rutin seperti rapat mingguan atau kelas dapat diatur sebagai acara berulang. Saat membuat atau mengedit acara, klik dropdown frekuensi yang awalnya bertuliskan "Tidak berulang", lalu pilih "Setiap hari", "Setiap minggu", "Setiap bulan", atau "Kustom" untuk menentukan pola hari dan tanggal berakhirnya pengulangan. Untuk rapat lintas wilayah, klik tombol "Zona waktu" di samping jam acara guna memilih zona waktu khusus untuk waktu mulai dan selesai.
+
+GOOGLE CALENDAR - ARTIKEL 7 - JADWAL JANJI TEMU ATAU APPOINTMENT SCHEDULES
+Fitur Jadwal Janji Temu memungkinkan orang lain memesan slot waktu kosong di kalender secara mandiri melalui halaman pemesanan. Klik tombol "Buat" di kiri atas lalu pilih "Jadwal janji temu" ("Appointment schedules"). Pada panel kiri, atur durasi tiap sesi, ketersediaan jam kerja mingguan, rentang tanggal, serta waktu jeda antar janji temu. Setelah disimpan, salin tautan halaman pemesanan untuk dibagikan kepada klien, mahasiswa, atau rekan kerja.
+
+GOOGLE CALENDAR - ARTIKEL 8 - PINTASAN KEYBOARD GOOGLE CALENDAR
+Navigasi kalender di komputer menjadi lebih cepat dengan pintasan keyboard setelah fitur pintasan diaktifkan di menu Setelan. Tekan tombol C atau Ctrl+N untuk membuat acara baru, Ctrl+E untuk mengedit acara, dan tombol Delete atau Backspace untuk menghapus acara yang dipilih. Untuk berpindah tampilan, gunakan angka 1 (atau Ctrl+1) untuk tampilan hari, 2 untuk minggu, 3 untuk bulan, dan T untuk langsung kembali ke hari ini. Tombol / (garis miring) atau Ctrl+F membuka kolom pencarian kalender.

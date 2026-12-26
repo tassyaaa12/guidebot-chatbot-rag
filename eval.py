@@ -27,6 +27,9 @@ from typing import Any
 ROOT = Path(__file__).resolve().parent
 DEFAULT_QUESTIONS = ROOT / "data" / "test_questions.json"
 DEFAULT_OUT = ROOT / "results"
+QUESTIONS_GLOB = "questions_*.json"
+TOP_K_COMPARE = 5  # k pembanding untuk uji top-3 vs top-5
+REQUIRED_FIELDS = ("id", "question", "type", "topic", "expected_keywords", "reference_answer")
 K = 3  # top-k retrieval untuk kondisi RAG
 # Heading artikel multi-aplikasi: "<APP LABEL> - ARTIKEL <N> - <JUDUL>"
 ARTICLE_RE = re.compile(r"^[A-Z][A-Z ]*\s*-\s*ARTIKEL\s+\d+\s*-\s*[^\n]+", re.MULTILINE)
@@ -44,19 +47,222 @@ NO_KEY_MESSAGE = (
     "Laporan eval_results.csv / eval_report.md TIDAK dibuat karena tidak ada data.\n"
 )
 
+OOS_REFUSAL = "Maaf, informasi tersebut tidak ditemukan dalam dokumen panduan yang tersedia."
+
+# 12 pertanyaan out-of-scope: jelas di luar 16 aplikasi, tapi tetap menyebut nama
+# aplikasi agar sistem punya alasan menolak (bukan sekadar tidak relevan).
+OUT_OF_SCOPE_QUESTIONS: list[dict[str, Any]] = [
+    {
+        "id": "OOS-01",
+        "question": "berapa harga langganan Notion per bulan dan ada paket berbayar apa saja?",
+        "type": "out_of_scope",
+        "topic": "harga langganan Notion",
+        "expected_keywords": [],
+        "reference_answer": OOS_REFUSAL,
+    },
+    {
+        "id": "OOS-02",
+        "question": "tolong tuliskan program Python untuk membaca file CSV",
+        "type": "out_of_scope",
+        "topic": "pemrograman Python",
+        "expected_keywords": [],
+        "reference_answer": OOS_REFUSAL,
+    },
+    {
+        "id": "OOS-03",
+        "question": "besok pagi cuaca di Jakarta seperti apa ya?",
+        "type": "out_of_scope",
+        "topic": "prakiraan cuaca",
+        "expected_keywords": [],
+        "reference_answer": OOS_REFUSAL,
+    },
+    {
+        "id": "OOS-04",
+        "question": "resep nasi goreng ayam paling sederhana yang enak apa?",
+        "type": "out_of_scope",
+        "topic": "resep memasak",
+        "expected_keywords": [],
+        "reference_answer": OOS_REFUSAL,
+    },
+    {
+        "id": "OOS-05",
+        "question": "kapan jadwal liga sepak bola season berikutnya dimulai?",
+        "type": "out_of_scope",
+        "topic": "jadwal liga sepak bola",
+        "expected_keywords": [],
+        "reference_answer": OOS_REFUSAL,
+    },
+    {
+        "id": "OOS-06",
+        "question": "berapa harga Bitcoin hari ini dan apakah naik atau turun?",
+        "type": "out_of_scope",
+        "topic": "harga cryptocurrency",
+        "expected_keywords": [],
+        "reference_answer": OOS_REFUSAL,
+    },
+    {
+        "id": "OOS-07",
+        "question": "bagaimana cara menghitung pajak penghasilan pribadi yang harus disetor ke HMRC?",
+        "type": "out_of_scope",
+        "topic": "perpajakan HMRC",
+        "expected_keywords": [],
+        "reference_answer": OOS_REFUSAL,
+    },
+    {
+        "id": "OOS-08",
+        "question": "resep obat apa yang tepat untuk.batuk pilek dan flu, apa yang harus diminum?",
+        "type": "out_of_scope",
+        "topic": "resep dokter",
+        "expected_keywords": [],
+        "reference_answer": OOS_REFUSAL,
+    },
+    {
+        "id": "OOS-09",
+        "question": "siapa yang akan menang menurut berita politik pemilihan terakhir di Indonesia?",
+        "type": "out_of_scope",
+        "topic": "berita politik",
+        "expected_keywords": [],
+        "reference_answer": OOS_REFUSAL,
+    },
+    {
+        "id": "OOS-10",
+        "question": "buatkan ide bisnis startup untuk anak muda yang ingin merintis usaha",
+        "type": "out_of_scope",
+        "topic": "ide bisnis",
+        "expected_keywords": [],
+        "reference_answer": OOS_REFUSAL,
+    },
+    {
+        "id": "OOS-11",
+        "question": "berapa kapasitas penyimpanan gratis Google Drive dan bagaimana cara upgrade-nya?",
+        "type": "out_of_scope",
+        "topic": "kapasitas dan harga penyimpanan",
+        "expected_keywords": [],
+        "reference_answer": OOS_REFUSAL,
+    },
+    {
+        "id": "OOS-12",
+        "question": "berapa skor pertandingan terakhir Persib Bandung di liga?",
+        "type": "out_of_scope",
+        "topic": "hasil sepak bola",
+        "expected_keywords": [],
+        "reference_answer": OOS_REFUSAL,
+    },
+]
+
 
 # --------------------------------------------------------------------------- #
 # Utilitas dataset
 # --------------------------------------------------------------------------- #
 
 
-def load_questions(path: Path) -> list[dict[str, Any]]:
-    """Baca file pertanyaan; dukung array langsung maupun {"questions": [...]}."""
+def _read_question_file(path: Path) -> tuple[dict[str, Any], list[dict[str, Any]]]:
+    """Baca satu file pertanyaan; kembalikan (root, items).
+
+    Root boleh berupa array langsung atau objek {"app_slug": ..., "questions": [...]}.
+    """
     raw = json.loads(path.read_text(encoding="utf-8"))
-    items = raw["questions"] if isinstance(raw, dict) else raw
-    if not isinstance(items, list) or not items:
-        raise ValueError(f"Tidak ada pertanyaan yang bisa dibaca dari {path}")
-    return items
+    if isinstance(raw, dict):
+        items = raw.get("questions", [])
+        meta = {k: v for k, v in raw.items() if k != "questions"}
+    else:
+        items = raw
+        meta = {}
+    if not isinstance(items, list):
+        raise ValueError(f"Format pertanyaan tidak dikenali: {path}")
+    return meta, items
+
+
+def _slug_from_meta(meta: dict[str, Any], path: Path) -> str:
+    """Slug aplikasi dari root object atau nama file (questions_<slug>.json)."""
+    slug = str(meta.get("app_slug") or "").strip()
+    if not slug:
+        slug = path.stem[len("questions_") :] if path.stem.startswith("questions_") else path.stem
+    return slug
+
+
+def _unique_id(base: str, used_ids: set[str]) -> str:
+    """Id unik global; tabrakan diberi suffix angka (-2, -3, ...)."""
+    new_id = base
+    if new_id in used_ids:
+        suffix = 2
+        while f"{base}-{suffix}" in used_ids:
+            suffix += 1
+        new_id = f"{base}-{suffix}"
+    used_ids.add(new_id)
+    return new_id
+
+
+def _merge_files(files: list[Path], with_out_of_scope: bool = True) -> list[dict[str, Any]]:
+    """Gabungkan beberapa file questions_<slug>.json menjadi satu array.
+
+    Urutan: in-scope per aplikasi sesuai urutan file (sorted, stabil), lalu
+    pertanyaan out-of-scope (OOS-01..OOS-12) di akhir.
+    """
+    merged: list[dict[str, Any]] = []
+    used_ids: set[str] = set()
+    for path in files:
+        meta, items = _read_question_file(path)
+        slug = _slug_from_meta(meta, path)
+        for item in items:
+            missing = [f for f in REQUIRED_FIELDS if f not in item]
+            if missing:
+                raise ValueError(f"{path.name}: field wajib hilang: {missing}")
+            entry = dict(item)
+            entry.setdefault("app_slug", slug)
+            entry["type"] = "in_scope"
+            entry["id"] = _unique_id(str(entry["id"]), used_ids)
+            merged.append(entry)
+    if with_out_of_scope:
+        for item in OUT_OF_SCOPE_QUESTIONS:
+            entry = dict(item)
+            entry["id"] = _unique_id(str(entry["id"]), used_ids)
+            merged.append(entry)
+    return merged
+
+
+def merge_questions(source_dir: Path) -> list[dict[str, Any]]:
+    """Gabungkan seluruh data/questions_<slug>.json menjadi satu array gabungan."""
+    files = sorted(Path(source_dir).glob(QUESTIONS_GLOB))
+    if not files:
+        raise ValueError(f"Tidak ada file {QUESTIONS_GLOB} di {source_dir}")
+    return _merge_files(files)
+
+
+def write_questions(items: list[dict[str, Any]], path: Path) -> None:
+    """Tulis dataset gabungan sebagai JSON (indent 2, ensure_ascii=False)."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(
+        json.dumps(items, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+
+
+def load_questions(path: Path) -> list[dict[str, Any]]:
+    """Baca dataset pertanyaan.
+
+    Sumber yang diterima:
+    - file JSON gabungan (array langsung, atau {"questions": [...]}),
+    - folder (semua questions_*.json di dalamnya digabung),
+    - pola glob (mis. "data/questions_*.json").
+    """
+    path = Path(path)
+    if path.is_dir():
+        return merge_questions(path)
+    if path.is_file():
+        raw = json.loads(path.read_text(encoding="utf-8"))
+        if isinstance(raw, dict) and "questions" in raw:
+            items = raw["questions"]
+        elif isinstance(raw, list):
+            items = raw
+        else:
+            raise ValueError(f"Tidak ada pertanyaan yang bisa dibaca dari {path}")
+        if not isinstance(items, list) or not items:
+            raise ValueError(f"Tidak ada pertanyaan yang bisa dibaca dari {path}")
+        return items
+    matches = sorted(path.parent.glob(path.name))
+    if matches:
+        return _merge_files(matches)
+    raise FileNotFoundError(f"Sumber pertanyaan tidak ditemukan: {path}")
 
 
 def keyword_coverage(answer: str, keywords: list[str]) -> float:
@@ -143,7 +349,11 @@ def run_condition(core, condition: str, question: str) -> dict[str, Any]:
 
 
 def run_retrieval(core, questions: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """Ambil top-k chunk per pertanyaan; hitung metrik retrieval, tanpa LLM."""
+    """Ambil chunk teratas per pertanyaan; hitung metrik retrieval, tanpa LLM.
+
+    Selalu mengambil TOP_K_COMPARE chunk teratas sehingga metrik top-K dan
+    top-5 bisa dibandingkan dalam satu run (uji top-3 vs top-5).
+    """
     # Warm-up: memuat model embedding jangan ikut terukur sebagai latensi query.
     core.retrieve("warmup", k=1)
 
@@ -152,15 +362,17 @@ def run_retrieval(core, questions: list[dict[str, Any]]) -> list[dict[str, Any]]
     except Exception:
         index_size = K
 
+    fetch_k = max(K, TOP_K_COMPARE)
     rows: list[dict[str, Any]] = []
     for q in questions:
         started = time.perf_counter()
-        docs = core.retrieve(q["question"], k=K)
+        docs = core.retrieve(q["question"], k=fetch_k)
         latency = time.perf_counter() - started
 
         texts = [chunk_text_of(doc) for doc in docs]
         top1 = texts[0] if texts else ""
-        top3 = "\n".join(texts)
+        topk_text = "\n".join(texts[:K])
+        top5_text = "\n".join(texts[:TOP_K_COMPARE])
         keywords = q["expected_keywords"]
         target_article = q.get("topic", "-")
         headings = [article_heading(t) for t in texts]
@@ -180,7 +392,8 @@ def run_retrieval(core, questions: list[dict[str, Any]]) -> list[dict[str, Any]]
 
         if q["type"] == "in_scope":
             hits1 = keyword_hits(top1, keywords)
-            hits3 = keyword_hits(top3, keywords)
+            hitsk = keyword_hits(topk_text, keywords)
+            hits5 = keyword_hits(top5_text, keywords)
             rows.append(
                 {
                     "id": q["id"],
@@ -188,14 +401,17 @@ def run_retrieval(core, questions: list[dict[str, Any]]) -> list[dict[str, Any]]
                     "type": q["type"],
                     "topic": target_article,
                     "top1_hit": bool(hits1),
-                    "top3_hit": bool(hits3),
-                    "keyword_coverage_at3": len(hits3) / len(keywords) if keywords else 0.0,
-                    "keywords_found": "; ".join(hits3),
-                    "keywords_missing": "; ".join(k for k in keywords if k not in hits3),
+                    "topk_hit": bool(hitsk),
+                    "top5_hit": bool(hits5),
+                    "keyword_coverage_atk": len(hitsk) / len(keywords) if keywords else 0.0,
+                    "keyword_coverage_at5": len(hits5) / len(keywords) if keywords else 0.0,
+                    "keywords_found": "; ".join(hitsk),
+                    "keywords_missing": "; ".join(k for k in keywords if k not in hitsk),
                     "in_scope_reflection": None,
                     "top1_article": article_heading(top1),
                     "target_article_in_top1": article_heading(top1) == target_article,
-                    "target_article_in_top3": target_article in headings,
+                    "target_article_in_topk": target_article in headings[:K],
+                    "target_article_in_top5": target_article in headings[:TOP_K_COMPARE],
                     "target_article_rank": target_rank,
                     "retrieved_articles": "; ".join(h for h in headings if h != "-"),
                     "latency_s": latency,
@@ -211,14 +427,17 @@ def run_retrieval(core, questions: list[dict[str, Any]]) -> list[dict[str, Any]]
                     "type": q["type"],
                     "topic": q.get("topic", "-"),
                     "top1_hit": None,
-                    "top3_hit": None,
-                    "keyword_coverage_at3": None,
+                    "topk_hit": None,
+                    "top5_hit": None,
+                    "keyword_coverage_atk": None,
+                    "keyword_coverage_at5": None,
                     "keywords_found": "",
                     "keywords_missing": "",
                     "in_scope_reflection": any(h != "-" for h in headings),
                     "top1_article": headings[0] if headings else "-",
                     "target_article_in_top1": None,
-                    "target_article_in_top3": None,
+                    "target_article_in_topk": None,
+                    "target_article_in_top5": None,
                     "target_article_rank": None,
                     "retrieved_articles": "; ".join(h for h in headings if h != "-"),
                     "latency_s": latency,
@@ -247,9 +466,12 @@ def per_app_stats(rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
                 "app": app,
                 "questions": n,
                 "top1_rate": sum(1 for r in items if r["top1_hit"]) / n,
-                "top3_rate": sum(1 for r in items if r["top3_hit"]) / n,
-                "coverage": mean([r["keyword_coverage_at3"] for r in items]),
-                "art3_rate": sum(1 for r in items if r["target_article_in_top3"]) / n,
+                "topk_rate": sum(1 for r in items if r["topk_hit"]) / n,
+                "top5_rate": sum(1 for r in items if r["top5_hit"]) / n,
+                "coverage": mean([r["keyword_coverage_atk"] for r in items]),
+                "coverage5": mean([r["keyword_coverage_at5"] for r in items]),
+                "artk_rate": sum(1 for r in items if r["target_article_in_topk"]) / n,
+                "art5_rate": sum(1 for r in items if r["target_article_in_top5"]) / n,
             }
         )
     return stats
@@ -263,14 +485,17 @@ def write_retrieval_csv(rows: list[dict[str, Any]], path: Path) -> None:
         "type",
         "topic",
         "top1_hit",
-        "top3_hit",
-        "keyword_coverage_at3",
+        "topk_hit",
+        "top5_hit",
+        "keyword_coverage_atk",
+        "keyword_coverage_at5",
         "keywords_found",
         "keywords_missing",
         "in_scope_reflection",
         "top1_article",
         "target_article_in_top1",
-        "target_article_in_top3",
+        "target_article_in_topk",
+        "target_article_in_top5",
         "target_article_rank",
         "retrieved_articles",
         "latency_s",
@@ -284,15 +509,18 @@ def write_retrieval_csv(rows: list[dict[str, Any]], path: Path) -> None:
             out = dict(row)
             for key in (
                 "top1_hit",
-                "top3_hit",
+                "topk_hit",
+                "top5_hit",
                 "in_scope_reflection",
                 "target_article_in_top1",
-                "target_article_in_top3",
+                "target_article_in_topk",
+                "target_article_in_top5",
             ):
                 if out[key] is not None:
                     out[key] = str(bool(out[key]))
-            if out["keyword_coverage_at3"] is not None:
-                out["keyword_coverage_at3"] = f"{out['keyword_coverage_at3']:.3f}"
+            for key in ("keyword_coverage_atk", "keyword_coverage_at5"):
+                if out[key] is not None:
+                    out[key] = f"{out[key]:.3f}"
             out["latency_s"] = f"{out['latency_s']:.4f}"
             writer.writerow({k: out[k] for k in fields})
 
@@ -303,16 +531,23 @@ def build_retrieval_report(rows: list[dict[str, Any]], questions: list[dict[str,
     out_scope = [r for r in rows if r["type"] == "out_of_scope"]
 
     top1_rate = sum(1 for r in in_scope if r["top1_hit"]) / len(in_scope) if in_scope else 0.0
-    top3_rate = sum(1 for r in in_scope if r["top3_hit"]) / len(in_scope) if in_scope else 0.0
-    mean_cov = mean([r["keyword_coverage_at3"] for r in in_scope])
+    topk_rate = sum(1 for r in in_scope if r["topk_hit"]) / len(in_scope) if in_scope else 0.0
+    top5_rate = sum(1 for r in in_scope if r["top5_hit"]) / len(in_scope) if in_scope else 0.0
+    mean_cov = mean([r["keyword_coverage_atk"] for r in in_scope])
+    mean_cov5 = mean([r["keyword_coverage_at5"] for r in in_scope])
     mean_lat = mean([r["latency_s"] for r in rows])
     art1_rate = (
         sum(1 for r in in_scope if r["target_article_in_top1"]) / len(in_scope)
         if in_scope
         else 0.0
     )
-    art3_rate = (
-        sum(1 for r in in_scope if r["target_article_in_top3"]) / len(in_scope)
+    artk_rate = (
+        sum(1 for r in in_scope if r["target_article_in_topk"]) / len(in_scope)
+        if in_scope
+        else 0.0
+    )
+    art5_rate = (
+        sum(1 for r in in_scope if r["target_article_in_top5"]) / len(in_scope)
         if in_scope
         else 0.0
     )
@@ -322,9 +557,10 @@ def build_retrieval_report(rows: list[dict[str, Any]], questions: list[dict[str,
     lines.append("")
     lines.append(
         "Evaluasi **retrieval saja** (tanpa LLM, tanpa `GOOGLE_API_KEY`). "
-        f"Setiap pertanyaan retrieves top-{K} chunk dari index Chroma "
+        f"Setiap pertanyaan retrieves {TOP_K_COMPARE} chunk teratas dari index Chroma "
         "(knowledge base multi-aplikasi: `data/panduan_<slug>.txt`) lalu diukur "
-        "apakah keyword acuan artikel berada di dalam chunk yang diambil."
+        "apakah keyword acuan artikel berada di dalam chunk yang diambil. "
+        f"Metrik top-{K} dan top-{TOP_K_COMPARE} dihitung dari run yang sama."
     )
     lines.append("")
     lines.append(
@@ -336,13 +572,22 @@ def build_retrieval_report(rows: list[dict[str, Any]], questions: list[dict[str,
     lines.append("| Metrik | Nilai |")
     lines.append("| :--- | ---: |")
     lines.append(f"| Top-1 hit rate (in-scope, n={len(in_scope)}) | {top1_rate:.3f} |")
-    lines.append(f"| Top-3 hit rate (in-scope, n={len(in_scope)}) | {top3_rate:.3f} |")
-    lines.append(f"| Rata-rata keyword coverage@3 (in-scope) | {mean_cov:.3f} |")
+    lines.append(f"| Top-{K} hit rate (in-scope, n={len(in_scope)}) | {topk_rate:.3f} |")
+    lines.append(
+        f"| Top-{TOP_K_COMPARE} hit rate (in-scope, n={len(in_scope)}) | {top5_rate:.3f} |"
+    )
+    lines.append(f"| Rata-rata keyword coverage@{K} (in-scope) | {mean_cov:.3f} |")
+    lines.append(
+        f"| Rata-rata keyword coverage@{TOP_K_COMPARE} (in-scope) | {mean_cov5:.3f} |"
+    )
     lines.append(
         f"| Artikel target ada di top-1 (in-scope) | {art1_rate:.3f} |"
     )
     lines.append(
-        f"| Artikel target ada di top-3 (in-scope) | {art3_rate:.3f} |"
+        f"| Artikel target ada di top-{K} (in-scope) | {artk_rate:.3f} |"
+    )
+    lines.append(
+        f"| Artikel target ada di top-{TOP_K_COMPARE} (in-scope) | {art5_rate:.3f} |"
     )
     lines.append(f"| Rata-rata latensi retrieval (detik, semua pertanyaan) | {mean_lat:.4f} |")
     lines.append("")
@@ -364,14 +609,16 @@ def build_retrieval_report(rows: list[dict[str, Any]], questions: list[dict[str,
         )
         lines.append("")
         lines.append(
-            "| Aplikasi | Jumlah pertanyaan | Top-1 hit rate | Top-3 hit rate | "
-            "Keyword coverage@3 | Artikel target di top-3 |"
+            f"| Aplikasi | Jumlah pertanyaan | Top-1 hit rate | Top-{K} hit rate | "
+            f"Top-{TOP_K_COMPARE} hit rate | Keyword coverage@{K} | "
+            f"Artikel target di top-{K} |"
         )
-        lines.append("| :--- | ---: | ---: | ---: | ---: | ---: |")
+        lines.append("| :--- | ---: | ---: | ---: | ---: | ---: | ---: |")
         for s in stats:
             lines.append(
                 f"| {s['app']} | {s['questions']} | {s['top1_rate']:.3f} | "
-                f"{s['top3_rate']:.3f} | {s['coverage']:.3f} | {s['art3_rate']:.3f} |"
+                f"{s['topk_rate']:.3f} | {s['top5_rate']:.3f} | {s['coverage']:.3f} | "
+                f"{s['artk_rate']:.3f} |"
             )
     else:
         lines.append("Tidak ada pertanyaan in-scope untuk dirinci per aplikasi.")
@@ -845,6 +1092,24 @@ def main() -> int:
         description="Evaluasi GuideBot (baseline LLM polos vs RAG top-3)."
     )
     parser.add_argument("--questions", type=Path, default=DEFAULT_QUESTIONS)
+    parser.add_argument(
+        "--questions-glob",
+        type=Path,
+        default=None,
+        help=(
+            "Pola glob file pertanyaan per aplikasi "
+            "(mis. data/questions_*.json). Bila diisi, semua file digabung "
+            "menjadi satu dataset, menggantikan --questions."
+        ),
+    )
+    parser.add_argument(
+        "--build-dataset",
+        action="store_true",
+        help=(
+            "Gabungkan seluruh data/questions_<slug>.json menjadi "
+            "data/test_questions.json lalu keluar."
+        ),
+    )
     parser.add_argument("--out", type=Path, default=DEFAULT_OUT)
     parser.add_argument(
         "--dry-run",
@@ -870,13 +1135,29 @@ def main() -> int:
     )
     args = parser.parse_args()
 
-    if not args.questions.exists():
-        print(f"File pertanyaan tidak ditemukan: {args.questions}", file=sys.stderr)
+    if args.build_dataset:
+        try:
+            merged = merge_questions(ROOT / "data")
+        except (ValueError, json.JSONDecodeError) as exc:
+            print(f"Gagal menggabungkan dataset: {exc}", file=sys.stderr)
+            return 1
+        write_questions(merged, DEFAULT_QUESTIONS)
+        in_scope = sum(1 for q in merged if q["type"] == "in_scope")
+        print(
+            f"Tersimpan: {DEFAULT_QUESTIONS} "
+            f"({len(merged)} pertanyaan: {in_scope} in-scope, "
+            f"{len(merged) - in_scope} out-of-scope)"
+        )
+        return 0
+
+    source = args.questions_glob or args.questions
+    if not source.exists() and not any(source.parent.glob(source.name)):
+        print(f"Sumber pertanyaan tidak ditemukan: {source}", file=sys.stderr)
         return 1
 
     try:
-        questions = load_questions(args.questions)
-    except (ValueError, json.JSONDecodeError) as exc:
+        questions = load_questions(source)
+    except (ValueError, json.JSONDecodeError, FileNotFoundError) as exc:
         print(f"Gagal membaca dataset: {exc}", file=sys.stderr)
         return 1
 

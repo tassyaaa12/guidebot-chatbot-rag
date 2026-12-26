@@ -1,0 +1,21 @@
+PANDUAN PENGGUNA APLIKASI TRELLO
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+TRELLO - ARTIKEL 1 - MEMAHAMI BOARD LIST DAN CARD
+Trello mengorganisasi proyek dalam tiga komponen utama, yaitu Board, List, dan Card. "Board" merupakan papan kerja utama yang mewakili satu proyek atau alur kerja tim. Di dalam board terdapat "List", yaitu kolom vertikal yang biasanya mewakili tahapan kerja seperti "To Do", "In Progress", dan "Done". Setiap tugas atau item di dalam list disebut "Card", yang dapat diseret dan dilepas (drag and drop) antar list sesuai perkembangan status tugas.
+
+TRELLO - ARTIKEL 2 - MEMBUAT BOARD BARU DAN MENAMBAH LIST
+Board baru dibuat dari menu utama Trello dengan menekan tombol "Create" di bilah atas lalu memilih "Create board". Isi judul board, pilih Workspace tempat board berada, serta tentukan latar belakang warna atau foto. Setelah board terbuka, klik tombol "+ Add a list" untuk membuat kolom tahapan baru, ketik nama list lalu tekan Enter. Untuk menambahkan kartu tugas di dalam kolom tersebut, klik "+ Add a card", tulis judul tugas, lalu tekan Enter.
+
+TRELLO - ARTIKEL 3 - MENGELOLA DETAIL CARD DAN ANGGOTA
+Mengeklik sebuah card akan membuka tampilan detail bagian belakang kartu untuk menambahkan deskripsi, komentar, dan lampiran berkas. Untuk menugaskan anggota tim pada card tersebut, klik tombol "Members" di menu sebelah kanan kartu lalu pilih nama anggota yang bertanggung jawab. Anggota yang ditugaskan akan menerima notifikasi setiap kali ada pembaruan atau komentar pada card tersebut.
+
+TRELLO - ARTIKEL 4 - LABEL TANGGAL JATUH TEMPO DAN CHECKLIST
+Agar tugas mudah dikelompokkan dan dipantau tenggat waktunya, gunakan tombol "Labels", "Dates", dan "Checklist" pada detail card. "Labels" memberi penanda berwarna (misalnya merah untuk prioritas tinggi) yang dapat diberi nama kategori. "Dates" menetapkan tanggal jatuh tempo (due date) beserta pengingat; warna penanda tanggal otomatis berubah kuning saat mendekati tenggat dan merah bila sudah lewat. "Checklist" membagi tugas besar menjadi sub-tugas kecil dengan bilah kemajuan persentase otomatis.
+
+TRELLO - ARTIKEL 5 - POWER UPS DAN INTEGRASI EKSTERNAL
+Power-Ups adalah pengaya (add-ons) yang menghubungkan board Trello dengan aplikasi lain atau menambah fitur khusus seperti Calendar View, Custom Fields, dan voting. Untuk mengaktifkannya, klik tombol "Power-Ups" di bilah atas board atau buka menu board lalu pilih "Power-Ups". Pengguna dapat memilih integrasi populer seperti Google Drive, Slack, atau Jira, lalu menekan "Add" untuk menghubungkannya ke board.
+
+TRELLO - ARTIKEL 6 - OTOMATISASI ALUR KERJA DENGAN BUTLER
+Trello memiliki mesin otomatisasi bawaan tanpa kode bernama Butler yang diakses melalui tombol "Automation" (ikon petir) di bilah atas board. Dengan Butler, pengguna dapat membuat "Rules" (aturan otomatis berbasis pemicu), "Buttons" (tombol aksi satu klik pada card atau board), serta "Scheduled commands" untuk tugas berkala. Contoh aturan yang sering dipakai adalah: ketika sebuah card dipindahkan ke list "Done", otomatis tandai due date sebagai selesai dan centang seluruh item checklist.

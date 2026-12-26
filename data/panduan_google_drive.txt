@@ -31,3 +31,13 @@ Shortcut membuat akses cepat ke berkas atau folder tanpa menyalin isinya. Shortc
 
 GOOGLE DRIVE - ARTIKEL 10 - KOMENTAR DAN NOTIFIKASI
 Komentar pada berkas ditambahkan lewat tombol "Comment" di pojok kanan atas lalu menulis pesan pada panel yang muncul. Setiap orang juga dapat replied melalui tombol "Reply" di dalam utas komentar yang sama. Notifikasi aktivitas berkas, komentar, dan berbagi diatur lewat tombol "Settings" di pojok kanan atas lalu "Notifications". Anak berkas dapat diberi tahu lewat checkbox "Notify people" pada panel "Share". Arsip komentar lama tersedia lewat tombol "More" lalu "Show comments" pada berkas tertentu.
+
+
+GOOGLE DRIVE - ARTIKEL 11 - AKSES OFFLINE DI KOMPUTER DAN PONSEL
+Berkas Google Docs, Sheets, dan Slides tetap dapat dilihat serta disunting tanpa koneksi internet setelah akses offline diaktifkan. Di komputer, gunakan browser Google Chrome atau Microsoft Edge (bukan mode penyamaran), buka drive.google.com, klik ikon "Settings" lalu "Settings", dan centang opsi "Offline". Untuk berkas tertentu di komputer atau aplikasi seluler, klik ikon titik tiga di samping nama berkas lalu aktifkan "Available offline". Perubahan yang dibuat saat offline otomatis disinkronkan ketika perangkat kembali terhubung ke internet.
+
+GOOGLE DRIVE - ARTIKEL 12 - KELOLA PENYIMPANAN DAN KOSONGKAN RUANG
+Kapasitas penyimpanan akun Google dipakai bersama oleh Google Drive, Gmail, dan Google Photos. Sisa kuota penyimpanan dapat dilihat di bagian "Storage" pada panel kiri Google Drive. Untuk mengosongkan ruang, buka menu "Storage" guna mengurutkan berkas dari ukuran terbesar dan menghapus file yang tidak diperlukan. Berkas yang dihapus masih memakan ruang di folder "Trash" selama 30 hari, sehingga perlu dibuka folder "Trash" lalu menekan "Empty trash" agar ruang penyimpanan langsung bertambah.
+
+GOOGLE DRIVE - ARTIKEL 13 - OPERATOR PENCARIAN TINGKAT LANJUT
+Kolom pencarian di bagian atas Google Drive mendukung berbagai operator pencarian untuk menemukan berkas secara presisi. Operator "type:" menyaring jenis berkas seperti "type:pdf", "type:document", "type:spreadsheet", atau "type:folder". Operator "owner:me" menampilkan berkas milik sendiri, sedangkan "is:starred" mencari berkas berbintang dan "is:trashed" mencari berkas di sampah. Rentang tanggal modifikasi disaring dengan "after:YYYY-MM-DD" atau "before:YYYY-MM-DD", dan beberapa operator dapat digabungkan sekaligus dalam satu kueri.

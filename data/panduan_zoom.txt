@@ -1,0 +1,30 @@
+PANDUAN PENGGUNA APLIKASI ZOOM
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+ZOOM - ARTIKEL 1 - BERGABUNG KE RAPAT ZOOM
+Untuk bergabung ke rapat melalui aplikasi Zoom Workplace di komputer atau ponsel, buka tab "Home" atau "Meetings" lalu klik tombol "Join". Masukkan Meeting ID dan nama tampilan Anda, lalu ketik Passcode jika diminta oleh host. Cara paling cepat adalah mengeklik tautan undangan rapat yang dikirimkan melalui email atau kalender, yang akan langsung membuka ruang rapat di aplikasi atau browser web. Sebelum masuk, pengguna dapat menguji mikrofon dan kamera pada jendela pratinjau.
+
+ZOOM - ARTIKEL 2 - MENJADWALKAN RAPAT BARU
+Host dapat menjadwalkan rapat satu kali atau rapat berulang lewat aplikasi desktop Zoom maupun portal web. Buka aplikasi Zoom lalu klik ikon "Schedule" pada tab Home, kemudian isi topik rapat, tanggal, waktu mulai, serta durasi. Pada bagian keamanan, host dapat mengaktifkan Passcode atau Waiting Room, serta mengatur preferensi audio dan video saat peserta masuk. Klik "Save" untuk membuat jadwal sekaligus menghasilkan tautan undangan yang siap dibagikan ke peserta.
+
+ZOOM - ARTIKEL 3 - BERBAGI LAYAR ATAU SHARE SCREEN
+Selama rapat berlangsung, host maupun peserta (jika diizinkan) dapat menampilkan layar dengan menekan tombol "Share" atau "Share Screen" di bilah kontrol bagian bawah. Pilih jendela aplikasi tertentu, seluruh layar desktop, whiteboard, atau tab browser yang ingin ditampilkan, lalu klik "Share". Jika ingin membagikan video beserta suaranya, centang opsi "Share sound" di pojok kiri bawah jendela pemilihan layar sebelum menekan "Share". Klik tombol merah "Stop Share" di bagian atas layar untuk mengakhiri presentasi.
+
+ZOOM - ARTIKEL 4 - MEREKAM RAPAT LOKAL DAN CLOUD
+Zoom menyediakan dua metode perekaman rapat, yaitu Local Recording yang menyimpan video langsung ke komputer dan Cloud Recording yang menyimpan rekaman ke penyimpanan awan Zoom (tersedia untuk akun berbayar). Klik tombol "Record" pada bilah kontrol bawah, lalu pilih "Record on this Computer" atau "Record to the Cloud". Rekaman dapat dijeda atau dihentikan kapan saja lewat tombol "Pause/Stop Recording". Untuk rekaman lokal, file video MP4 otomatis dikonversi dan disimpan setelah rapat ditutup.
+
+ZOOM - ARTIKEL 5 - BREAKOUT ROOMS UNTUK DISKUSI KELOMPOK
+Breakout Rooms memungkinkan host membagi peserta rapat menjadi hingga 100 ruang diskusi terpisah secara bersamaan. Klik tombol "Breakout Rooms" di bilah kontrol bawah, tentukan jumlah ruangan, lalu pilih metode pembagian peserta secara otomatis ("Assign automatically"), manual ("Assign manually"), atau membiarkan peserta memilih sendiri ("Let participants choose room"). Klik "Open All Rooms" untuk memulai diskusi. Host dapat berpindah antar ruangan, mengirim pesan siaran ke semua ruangan, dan menekan "Close All Rooms" untuk mengembalikan semua peserta ke ruang utama.
+
+ZOOM - ARTIKEL 6 - WAITING ROOM DAN KONTROL HOST
+Host memiliki kendali penuh atas keamanan dan ketertiban rapat melalui tombol "Security" dan panel "Participants". Fitur "Waiting Room" menahan peserta di ruang tunggu sebelum diizinkan masuk oleh host, baik satu per satu ("Admit") maupun sekaligus ("Admit All"). Melalui panel "Participants", host dapat membisukan mikrofon peserta ("Mute" / "Mute All"), menonaktifkan video peserta, menunjuk "Make Co-Host" untuk membantu pengelolaan rapat, mengunci rapat ("Lock Meeting"), atau mengeluarkan peserta yang mengganggu.
+
+ZOOM - ARTIKEL 7 - LATAR BELAKANG VIRTUAL DAN EFEK VIDEO
+Latar belakang virtual membantu menjaga privasi dengan menampilkan gambar, video, atau efek blur di belakang pembicara. Di aplikasi desktop Zoom, buka menu "Settings" (ikon roda gigi) lalu pilih "Background & Effects" atau klik panah di sebelah ikon "Stop Video" saat rapat dan pilih "Choose Virtual Background". Gambar latar yang didukung adalah format PNG atau JPG (rasio 16:9 disarankan, maksimal 15 MB), sedangkan video mendukung format MP4 atau MOV. Pilih opsi "Blur" bila hanya ingin mengaburkan ruangan di belakang Anda.
+
+ZOOM - ARTIKEL 8 - POLLING CHAT DAN REAKSI PESERTA
+Untuk berinteraksi selama rapat, peserta dapat menggunakan tombol "Chat" guna mengirim pesan teks ke semua orang atau pesan pribadi ke peserta tertentu (sesuai izin host). Tombol "Reactions" di bilah kontrol bawah menyediakan emoji cepat seperti tepuk tangan, jempol, serta tombol "Raise Hand" untuk meminta giliran berbicara tanpa memotong pembicara. Bagi host berbayar yang mengaktifkan fitur Polling di portal web, tombol "Polls/Quizzes" dapat dipakai untuk meluncurkan pertanyaan pilihan ganda dan melihat hasilnya secara langsung.
+
+ZOOM - ARTIKEL 9 - PINTASAN KEYBOARD PENTING ZOOM
+Aplikasi Zoom desktop di Windows menyediakan berbagai pintasan keyboard untuk kontrol cepat selama rapat. Tekan Alt+A untuk membisukan atau menyalakan mikrofon, Alt+V untuk menyalakan atau mematikan kamera, Alt+S untuk memulai atau menghentikan berbagi layar, dan Alt+Y untuk mengangkat atau menurunkan tangan. Untuk membuka atau menutup panel, tekan Alt+H untuk Chat dan Alt+U untuk daftar Participants. Tombol Alt+F1 beralih ke Speaker View, Alt+F2 ke Gallery View, dan Alt+F untuk masuk atau keluar dari mode layar penuh.

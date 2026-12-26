@@ -299,6 +299,12 @@ STOP_WORDS = {
     "di", "ke", "sebagai", "oleh", "akan", "tidak", "juga", "sudah",
 }
 
+# Peningkatan retrieval berbasis label aplikasi (lihat IMPLEMENTATION_GUIDE Section 4).
+# Bobot kecil: label aplikasi yang disebut pertanyaan diberi bonus kecil pada skor
+# hybrid, dan ikut ditambahkan ke teks query embedding (bukan ke query asli).
+APP_LABEL_BOOST = 0.15
+USE_APP_LABEL = True
+
 
 def _tokens(text: str) -> set[str]:
     """Kata kunci unik untuk pencocokan leksikal."""
@@ -309,29 +315,94 @@ def _tokens(text: str) -> set[str]:
     }
 
 
-def retrieve(question: str, k: int = TOP_K) -> list[Document]:
+_ALIAS_CACHE: dict[str, str] | None = None
+# Suku kata terakhir yang terlalu umum untuk dijadikan alias aplikasi.
+GENERIC_ALIASES = {"word", "drive", "docs", "form", "note", "sheet"}
+
+
+def _app_aliases() -> dict[str, str]:
+    """Alias nama aplikasi -> label aplikasi, dibaca dari data/panduan_*.txt.
+
+    Alias: label penuh ("google drive"), label tanpa spasi ("googledrive"), dan
+    untuk label multi-kata juga suku kata terakhir ("drive"). Hasil di-cache
+    karena dipanggil pada setiap retrieval.
+    """
+    global _ALIAS_CACHE
+    if _ALIAS_CACHE is None:
+        aliases: dict[str, str] = {}
+        try:
+            sources = default_sources()
+        except FileNotFoundError:
+            sources = []
+        for path in sources:
+            label = _app_label_from_path(path)
+            if not label:
+                continue
+            base = label.lower()
+            if base in GENERIC_ALIASES:
+                continue  # "word"/"docs" terlalu sering muncul sebagai kata umum
+            aliases[base] = label
+            aliases[base.replace(" ", "")] = label
+            if " " in base:
+                last = base.split(" ")[-1]
+                if last not in GENERIC_ALIASES:
+                    aliases[last] = label
+        _ALIAS_CACHE = aliases
+    return _ALIAS_CACHE
+
+
+def detect_app_label(question: str) -> str:
+    """Label aplikasi yang disebut pertanyaan (mis. "GOOGLE SLIDES"), atau "".
+
+    Kecocokan dibatasi batas kata alfanumerik supaya "meet" tidak cocok dengan
+    "meeting" dan "zoom" tidak cocok dengan "zooming".
+    """
+    text = question.lower()
+    best: tuple[str, str] = ("", "")
+    for alias, label in _app_aliases().items():
+        pattern = r"(?<![a-z0-9])" + re.escape(alias) + r"(?![a-z0-9])"
+        if re.search(pattern, text) and len(alias) > len(best[0]):
+            best = (alias, label)
+    return best[1]
+
+
+def retrieve(
+    question: str, k: int = TOP_K, apps: list[str] | None = None
+) -> list[Document]:
     """Ambil k chunk terbaik untuk pertanyaan.
 
     Hybrid search: skor cosine digabung dengan skor leksikal (tumpang tindih
     kata kunci ternormalisasi). Nilai FUSION_ALPHA=0.5 dipilih dari pengukuran
     pada 24 pertanyaan uji multi-aplikasi + 15 pertanyaan parafrase (lihat
     IMPLEMENTATION_GUIDE.md Section 4.3).
+
+    Peningkatan label aplikasi (opsional, `USE_APP_LABEL`): bila pertanyaan
+    menyebut nama aplikasi, label itu ditambahkan ke teks query embedding dan
+    chunk dari aplikasi tersebut mendapat bonus kecil pada skor hybrid.
+    `apps` membatasi sumber ke beberapa aplikasi (filter sidebar).
     """
     store = build_vectorstore()
-    hits = store.similarity_search_with_score(question, k=max(k * 5, 25))
+    label = detect_app_label(question) if USE_APP_LABEL else ""
+    query_text = f"{label} {question}".strip() if label else question
+    hits = store.similarity_search_with_score(query_text, k=max(k * 5, 25))
     if not hits:
         return []
 
+    wanted = {a.upper() for a in apps} if apps else None
     query_words = _tokens(question)
     scored: list[tuple[float, Document]] = []
     for doc, distance in hits:
+        doc_app = (doc.metadata.get("app") or "").upper()
+        if wanted is not None and doc_app not in wanted:
+            continue
         vector_score = 1.0 - float(distance)
         lexical_score = len(query_words & _tokens(doc.page_content)) / max(
             1, len(query_words)
         )
-        scored.append(
-            (FUSION_ALPHA * vector_score + (1 - FUSION_ALPHA) * lexical_score, doc)
-        )
+        score = FUSION_ALPHA * vector_score + (1 - FUSION_ALPHA) * lexical_score
+        if label and doc_app == label.upper():
+            score += APP_LABEL_BOOST
+        scored.append((score, doc))
     scored.sort(key=lambda item: -item[0])
     return [doc for _, doc in scored[:k]]
 
@@ -482,9 +553,11 @@ def _invoke(llm, prompt: str) -> str:
     raise LLMUnavailable("Panggilan LLM gagal: " + " | ".join(errors))
 
 
-def answer(question: str, k: int = TOP_K) -> dict:
+def answer(
+    question: str, k: int = TOP_K, apps: list[str] | None = None
+) -> dict:
     """Jawab pertanyaan berbasis dokumen; hasilnya memuat sumber & status penolakan."""
-    docs = retrieve(question, k=k)
+    docs = retrieve(question, k=k, apps=apps)
     if not docs:
         return {"answer": REFUSAL_TEXT, "sources": [], "refused": True}
     text = _invoke(get_llm(), build_prompt(question, docs))

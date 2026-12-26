@@ -1,0 +1,30 @@
+PANDUAN PENGGUNA APLIKASI GOOGLE MEET
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GOOGLE MEET - ARTIKEL 1 - MEMBUAT RAPAT INSTAN DAN LINK RAPAT
+Rapat video baru dapat dibuat melalui situs meet.google.com atau aplikasi Google Meet dengan menekan tombol "Rapat Baru" ("New Meeting"). Opsi "Mulai rapat instan" ("Start an instant meeting") langsung membuka ruang rapat saat itu juga. Jika rapat akan diadakan nanti, pilih "Buat rapat untuk nanti" ("Create a meeting for later") lalu salin tautan rapat yang muncul untuk dibagikan kepada peserta. Tautan rapat dapat dikirim melalui email, pesan instan, atau undangan kalender.
+
+GOOGLE MEET - ARTIKEL 2 - MENJADWALKAN RAPAT DI GOOGLE CALENDAR
+Rapat dapat dijadwalkan terlebih dahulu lewat opsi "Jadwalkan di Google Kalender" dari menu "Rapat Baru", atau langsung melalui Google Calendar. Buat acara baru, isi judul, tanggal, serta waktu mulai dan selesai, lalu masukkan alamat email peserta pada kolom "Tambahkan tamu" ("Add guests"). Pastikan konferensi video Google Meet sudah aktif pada acara tersebut, kemudian tekan "Simpan" dan pilih "Kirim" agar undangan beserta tautan rapat terkirim ke seluruh tamu.
+
+GOOGLE MEET - ARTIKEL 3 - BERGABUNG KE RAPAT
+Peserta dapat bergabung ke rapat dengan mengeklik tautan undangan rapat, lalu menekan tombol "Gabung Sekarang" ("Join now") pada halaman pratinjau kamera dan mikrofon. Cara lain adalah membuka meet.google.com, memasukkan kode rapat sepuluh huruf (bagian akhir tautan seperti abc-defg-hij) pada kolom "Masukkan kode atau link", lalu menekan "Gabung". Jika rapat terjadwal di Google Calendar, peserta cukup membuka acara terkait dan menekan tombol "Gabung dengan Google Meet".
+
+GOOGLE MEET - ARTIKEL 4 - BERBAGI LAYAR ATAU PRESENTASI
+Selama rapat berlangsung, layar dapat dibagikan melalui tombol "Presentasikan sekarang" ("Present now") di bilah kontrol bagian bawah. Tersedia tiga pilihan tampilan, yaitu "Seluruh layar Anda" untuk menampilkan seluruh desktop, "Jendela" untuk menampilkan satu jendela aplikasi tertentu, dan "Tab" yang paling optimal untuk membagikan halaman browser beserta audionya. Pilih layar atau tab yang diinginkan lalu klik "Bagikan" ("Share"), dan tekan "Hentikan presentasi" ("Stop presenting") bila sudah selesai.
+
+GOOGLE MEET - ARTIKEL 5 - MEREKAM RAPAT KE GOOGLE DRIVE
+Fitur perekaman rapat tersedia bagi penyelenggara yang menggunakan akun Google Workspace tertentu. Untuk mulai merekam, klik ikon "Aktivitas" atau menu tiga titik ("Opsi lainnya") di sudut kanan bawah layar rapat, pilih "Rekam rapat" ("Record meeting"), lalu klik "Mulai perekaman" ("Start recording"). Semua peserta akan menerima pemberitahuan saat perekaman dimulai. Untuk berhenti, buka menu yang sama dan pilih "Hentikan perekaman" ("Stop recording"). File rekaman otomatis tersimpan di Google Drive penyelenggara dan tautannya dikirim lewat email.
+
+GOOGLE MEET - ARTIKEL 6 - MENGUBAH LATAR BELAKANG DAN EFEK VISUAL
+Latar belakang kamera dapat diburamkan atau diganti sebelum maupun selama rapat berlangsung. Klik ikon "Efek visual" pada tampilan video atau buka menu tiga titik lalu pilih "Terapkan efek visual". Pengguna dapat memilih efek blur ringan atau berat, memilih gambar latar bawaan, atau menekan tombol tambah (+) untuk mengunggah gambar kustom sendiri. Tersedia juga filter warna dan gaya visual yang dapat dinonaktifkan kembali kapan saja dari panel yang sama.
+
+GOOGLE MEET - ARTIKEL 7 - TEKS KETERANGAN TERTUTUP ATAU CAPTIONS
+Google Meet menyediakan fitur teks keterangan tertutup (Closed Captions) untuk menampilkan transkrip ucapan pembicara secara langsung di bagian bawah layar. Untuk mengaktifkannya, klik ikon "CC" ("Teks keterangan") pada bilah kontrol di bagian bawah layar rapat. Bila diminta, pilih bahasa yang digunakan dalam rapat agar pengenalan suara akurat. Klik kembali ikon "CC" untuk menonaktifkan teks keterangan.
+
+GOOGLE MEET - ARTIKEL 8 - ANGKAT TANGAN DAN CHAT PESERTA
+Peserta dapat menggunakan fitur angkat tangan ("Raise Hand") agar tidak memotong pembicaraan dengan menekan ikon telapak tangan pada panel kontrol bawah. Ikon tangan akan muncul di daftar peserta dan layar moderator, lalu dapat diturunkan kembali dengan menekan ikon yang sama. Untuk mengirim pesan teks selama panggilan, buka ikon "Chat" di pojok kanan bawah, ketik pesan pada kolom "Kirim pesan ke semua orang", lalu tekan Enter. Pesan chat hanya terlihat oleh peserta yang sedang bergabung dan hilang setelah rapat berakhir.
+
+GOOGLE MEET - ARTIKEL 9 - KONTROL PENYELENGGARA DAN KEAMANAN RAPAT
+Penyelenggara rapat dapat mengelola ketertiban peserta melalui ikon "Kontrol penyelenggara" (ikon gembok) atau daftar "Orang" ("People") di kanan bawah. Dari daftar peserta, penyelenggara dapat membisukan mikrofon peserta tertentu, menyematkan (pin) video pembicara, atau mengeluarkan peserta dari rapat. Melalui pengaturan "Kontrol penyelenggara", host juga dapat membatasi izin berbagi layar, mengirim pesan chat, atau mengaktifkan akses cepat sehingga tamu di luar undangan harus meminta izin masuk terlebih dahulu.

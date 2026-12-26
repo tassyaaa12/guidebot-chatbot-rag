@@ -1,0 +1,21 @@
+PANDUAN PENGGUNA APLIKASI SLACK
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+SLACK - ARTIKEL 1 - MENGENAL CHANNELS DAN CARA MEMBUATNYA
+Channel adalah ruang percakapan bersama di Slack untuk mengelompokkan diskusi berdasarkan proyek, tim, atau topik tertentu. Channel dapat bersifat "Public" (terlihat dan dapat dimasuki semua anggota workspace) atau "Private" (hanya dapat diakses oleh anggota yang diundang). Untuk membuat channel baru, klik tombol "+" di sebelah bagian "Channels" pada sidebar kiri lalu pilih "Create a channel", isi nama channel serta deskripsi atau topik channel, lalu tentukan jenis visibilitasnya.
+
+SLACK - ARTIKEL 2 - DIRECT MESSAGES DAN GRUP PERCAKAPAN
+Direct Messages (DM) adalah percakapan pribadi di luar channel yang dapat dilakukan antar dua orang atau kelompok kecil hingga sembilan orang. Untuk memulai DM baru, klik ikon tulis pesan (pensil di dalam kotak) di bagian atas sidebar kiri, lalu ketik satu atau beberapa nama rekan kerja pada kolom "To". Jika percakapan grup berkembang menjadi proyek jangka panjang, grup DM tersebut dapat diubah menjadi private channel melalui menu pengaturan percakapan.
+
+SLACK - ARTIKEL 3 - MEMBALAS DENGAN THREADS DAN MENTION
+Threads membantu menjaga tampilan channel tetap rapi dengan mengelompokkan balasan diskusi di bawah satu pesan tertentu. Arahkan kursor ke pesan yang ingin dibalas lalu klik ikon gelembung percakapan "Reply in thread" untuk membuka panel samping; centang opsi "Also send to #channel" jika balasan perlu diketahui semua orang di channel. Untuk menarik perhatian rekan kerja, ketik simbol @ diikuti nama orang (misalnya @Sari), atau gunakan @channel untuk memberi tahu semua anggota channel dan @here hanya untuk anggota yang sedang aktif.
+
+SLACK - ARTIKEL 4 - HUDDLES UNTUK PANGGILAN AUDIO DAN VIDEO CEPAT
+Slack Huddles memungkinkan panggilan audio maupun video singkat langsung di dalam channel atau DM tanpa perlu membuat jadwal rapat terlebih dahulu. Untuk memulai huddle, klik ikon headphone di pojok kiri bawah sidebar atau di sudut kanan atas jendela channel/DM. Selama huddle berlangsung, peserta dapat menyalakan kamera, berbagi layar (screen sharing), serta menulis catatan dan tautan pada thread khusus yang otomatis dibuat untuk sesi huddle tersebut.
+
+SLACK - ARTIKEL 5 - PENCARIAN PESAN DENGAN MODIFIER
+Kotak pencarian di bagian atas Slack dapat menemukan pesan, berkas, dan channel terdahulu dengan cepat. Pencarian dapat dipersempit menggunakan kata kunci khusus (search modifiers), seperti "in:#nama-channel" untuk mencari di channel tertentu, "from:@nama" untuk pesan dari pengirim tertentu, "has:pin" untuk pesan yang disematkan, dan "is:thread" untuk hasil di dalam thread. Rentang tanggal juga dapat disaring memakai operator seperti "before:2026-01-01" atau "during:august".
+
+SLACK - ARTIKEL 6 - PENGINGAT PESAN ATAU REMINDERS
+Pengguna dapat menandai pesan atau berkas penting di Slack agar diingatkan kembali di waktu yang ditentukan. Arahkan kursor ke pesan yang diinginkan, klik ikon titik tiga ("More actions"), lalu pilih "Remind me about this". Pilih jeda waktu yang tersedia seperti dalam 20 menit, 1 jam, besok pagi, atau pilih waktu kustom sesuai kebutuhan. Slackbot akan mengirimkan notifikasi pengingat tepat pada waktu yang dipilih.

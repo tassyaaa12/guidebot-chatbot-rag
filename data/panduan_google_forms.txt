@@ -1,0 +1,24 @@
+PANDUAN PENGGUNA APLIKASI GOOGLE FORMS
+
+Panduan Dasar Resmi untuk Pengguna Pemula
+
+GOOGLE FORMS - ARTIKEL 1 - MEMBUAT FORMULIR BARU DAN MENAMBAH PERTANYAAN
+Formulir baru dibuat melalui forms.google.com dengan menekan tombol "Kosong" (+) atau memilih template yang tersedia. Beri judul dan deskripsi pada bagian atas formulir, lalu klik tombol "+" ("Tambahkan pertanyaan") pada panel mengambang di sebelah kanan untuk menambah soal baru. Di sebelah kanan kolom judul pertanyaan, pilih jenis jawaban yang dibutuhkan seperti "Pilihan ganda", "Kotak centang", "Dropdown", "Jawaban singkat", atau "Paragraf". Aktifkan sakelar "Wajib" di bagian bawah pertanyaan agar responden tidak dapat melewatkannya.
+
+GOOGLE FORMS - ARTIKEL 2 - MEMBUAT KUIS DAN KUNCI JAWABAN
+Google Forms dapat diubah menjadi kuis dengan penilaian otomatis. Buka tab "Setelan" ("Settings") di bagian atas editor, lalu aktifkan opsi "Jadikan ini sebagai kuis" ("Make this a quiz"). Kembali ke tab "Pertanyaan", klik teks "Kunci jawaban" ("Answer key") di sudut kiri bawah kotak soal. Pilih jawaban yang benar, tentukan bobot poin di sudut kanan atas, dan tambahkan masukan jawaban bila perlu, lalu klik "Selesai". Nilai total dapat langsung ditampilkan kepada responden setelah pengiriman atau ditinjau secara manual terlebih dahulu.
+
+GOOGLE FORMS - ARTIKEL 3 - BAGIAN BERCABANG ATAU ALUR BERSYARAT
+Formulir yang panjang dapat dibagi menjadi beberapa halaman menggunakan tombol "Tambahkan bagian" (ikon dua persegi panjang) di panel kanan. Alur bersyarat memungkinkan responden diarahkan ke bagian tertentu berdasarkan jawabannya pada soal "Pilihan ganda" atau "Dropdown". Klik ikon titik tiga di sudut kanan bawah kotak pertanyaan, lalu pilih "Buka bagian berdasarkan jawaban" ("Go to section based on answer"). Setelah itu, tentukan bagian tujuan untuk masing-masing pilihan jawaban.
+
+GOOGLE FORMS - ARTIKEL 4 - VALIDASI RESPONS DAN PEMBATASAN JAWABAN
+Validasi respons memastikan data yang diketik responden sesuai format yang diharapkan, misalnya angka, panjang karakter, atau alamat email. Pada pertanyaan "Jawaban singkat" atau "Paragraf", klik ikon titik tiga di pojok kanan bawah lalu pilih "Validasi respons" ("Response validation"), kemudian atur aturan serta pesan kesalahan kustomnya. Untuk membatasi agar satu akun hanya bisa mengisi satu kali, buka tab "Setelan", masuk ke bagian "Respons", lalu aktifkan "Batasi ke 1 respons" ("Limit to 1 response").
+
+GOOGLE FORMS - ARTIKEL 5 - MENYESUAIKAN TEMA DAN TAMPILAN
+Tampilan visual formulir dapat disesuaikan melalui ikon palet warna "Sesuaikan tema" ("Customize theme") di bilah atas editor. Pengguna dapat memilih gambar header (banner) bawaan atau mengunggah gambar sendiri, mengubah warna tema serta warna latar belakang formulir, dan mengatur jenis serta ukuran huruf untuk header, pertanyaan, dan teks biasa. Untuk melihat tampilan formulir dari sudut pandang responden sebelum dibagikan, klik ikon mata "Pratinjau" ("Preview") di sebelah ikon tema.
+
+GOOGLE FORMS - ARTIKEL 6 - MENGIRIM FORMULIR DAN BERBAGI KOLABORATOR
+Setelah formulir selesai disusun, klik tombol "Kirim" ("Send") di pojok kanan atas untuk membagikannya melalui email, menyalin tautan URL (dengan opsi perpendek URL), atau menyalin kode HTML untuk disematkan ke situs web. Jika ingin bekerja sama dengan tim untuk mengedit isi formulir, klik ikon titik tiga di samping tombol Kirim lalu pilih "Tambahkan kolaborator" ("Add collaborators"). Masukkan alamat email rekan tim dan atur izinnya sebagai "Editor".
+
+GOOGLE FORMS - ARTIKEL 7 - MELIHAT RESPONS DAN EKSPOR KE SPREADSHEET
+Semua jawaban yang dikirim responden otomatis terkumpul pada tab "Respons" ("Responses") di bagian atas editor. Tab ini menampilkan tiga sub-tampilan, yaitu "Ringkasan" berisi grafik statistik keseluruhan, "Pertanyaan" untuk meninjau per nomor soal, dan "Individual" untuk melihat jawaban per responden. Untuk mengolah data lebih lanjut, klik tombol "Link ke Spreadsheet" ("Link to Sheets") agar seluruh jawaban masuk secara langsung ke file Google Sheets baru atau yang sudah ada. Sakelar "Menerima respons" di tab ini juga dapat dimatikan untuk menutup pengisian formulir.

@@ -25,3 +25,16 @@ Presentasi dimulai dengan tombol "Present" di pojok kanan atas, atau tekan tombo
 
 GOOGLE SLIDES - ARTIKEL 8 - KOLABORASI DAN BERBAGI PRESENTASI
 Tombol "Share" di pojok kanan atas membuka dialog berbagi yang dapatudiantuk undangan, menambahkan email, atau menyalin tautan. Kolaborator diberi peran "Viewer", "Commenter", atau "Editor" melalui tombol "Change". Komentar ditambahkan dengan menekan tombol "Comment" lalu memilih slide dan kotak yang dimaksud. Presentasi dapat disiarkan lewat tombol "Present" lalu "Present to a new window" untuk peserta yang menerima tautan. Menu "File" lalu "Version history" menyimpan riwayat perubahan yang dapat dipulihkan.
+
+
+GOOGLE SLIDES - ARTIKEL 9 - CATATAN PEMBICARA DAN PRESENTER VIEW
+Catatan pembicara membantu presenter mengingat poin penting tanpa terlihat oleh audiens di layar utama. Buka kotak "Click to add speaker notes" di bagian bawah setiap slide (atau aktifkan lewat menu "View" lalu "Show speaker notes") dan ketik catatan Anda. Saat presentasi dimulai, klik panah di sebelah tombol "Slideshow" lalu pilih "Presenter view" untuk membuka jendela terpisah yang menampilkan catatan pembicara sekaligus penghitung waktu.
+
+GOOGLE SLIDES - ARTIKEL 10 - MENGEDIT MASTER SLIDE ATAU THEME BUILDER
+Theme builder (sebelumnya Master slide) berguna mengubah tata letak, jenis huruf, logo, atau latar belakang secara seragam ke seluruh slide sekaligus. Buka menu "Slide" di bilah atas lalu pilih "Edit theme". Perubahan yang dilakukan pada slide utama paling atas ("Theme") akan berlaku ke seluruh presentasi, sedangkan perubahan pada layout di bawahnya hanya memengaruhi slide yang memakai layout tersebut. Tutup panel editor tema dengan tombol silang di pojok kanan atas untuk kembali ke mode edit biasa.
+
+GOOGLE SLIDES - ARTIKEL 11 - PUBLIKASIKAN PRESENTASI KE WEB
+Presentasi dapat dibagikan sebagai halaman web publik atau disematkan (embed) ke situs web lain. Buka menu "File", pilih "Share", lalu klik "Publish to web". Pada tab "Link" atau "Embed", atur interval perpindahan slide otomatis (misalnya setiap 3 detik) serta opsi mulai otomatis saat pemutar dimuat. Tekan tombol "Publish" lalu konfirmasi untuk mendapatkan tautan publik atau kode HTML iframe yang siap disalin.
+
+GOOGLE SLIDES - ARTIKEL 12 - MENYISIPKAN VIDEO DAN AUDIO
+Video dapat dimasukkan ke slide melalui menu "Insert" lalu "Video" dengan mencari langsung di YouTube, menempelkan URL YouTube, atau memilih berkas video dari Google Drive. Untuk menyisipkan audio narasi atau musik berformat MP3 atau WAV, unggah terlebih dahulu berkas audio ke Google Drive lalu klik menu "Insert" lalu "Audio". Setelah video atau ikon speaker audio muncul di slide, buka panel "Format options" di sebelah kanan untuk mengatur pemutaran otomatis ("Automatically") atau saat diklik ("On click") serta volume suara.
